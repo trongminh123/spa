@@ -1454,7 +1454,7 @@
           <p id="quizSubtitle" class="quiz-subtitle">Đang tải dữ liệu...</p>
         </div>
         <div class="header-top-right">
-          <div id="headerScopePill" class="scope-pill">Phạm vi: Tất cả ATA</div>
+          <div id="headerScopePill" class="scope-pill">Phạm vi: Tất cả</div>
           <button type="button" id="btnToggleTheme" class="theme-btn" title="Chuyển giao diện Sáng / Neon">⚡ Neon</button>
         </div>
       </div>
@@ -1539,2501 +1539,1776 @@
 
     const ATA_DATABASE = [
   {
-    "code": "ATA27",
-    "shortLabel": "ATA 27",
-    "label": "ATA 27: Flight Controls",
+    "code": "CFM56",
+    "shortLabel": "CFM56",
+    "label": "CFM56",
     "questions": [
       {
-        "id": "ATA27_q1",
-        "question": "Which flight control surfaces are used to achieve pitch control on aircraft?",
+        "id": "CFM56_q1",
+        "question": "Which component attaches the engine to the lower surface of the wing and provides the interface for electrics, fluids, pneumatics, and mechanical forces?",
         "options": [
           {
-            "id": "ATA27_q1_opt1",
-            "text": "Elevators (for short-term) and THS (for long-term).",
+            "id": "CFM56_q1_opt1",
+            "text": "The pylon",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q1_opt2",
-            "text": "Ailerons (for short-term) and spoilers (for long-term).",
+            "id": "CFM56_q1_opt2",
+            "text": "The nacelle",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q1_opt3",
-            "text": "Rudder (for short-term) and flaps (for long-term).",
+            "id": "CFM56_q1_opt3",
+            "text": "The fan frame",
             "isCorrect": false
           }
         ],
-        "explanation": "Điều khiển góc chúc ngóc (pitch) sử dụng cánh lái độ cao (Elevators) cho các thao tác ngắn hạn/tức thời và cánh đuôi ngang điều chỉnh được (THS) cho cân bằng dài hạn (trim)."
+        "explanation": "Giá treo động cơ (pylon) gắn động cơ vào mặt dưới cánh, truyền tải lực cơ khí và là cầu nối cho toàn bộ hệ thống điện, chất lỏng (nhiên liệu, thủy lực) và khí nén giữa động cơ với máy bay."
       },
       {
-        "id": "ATA27_q2",
-        "question": "What is the purpose of the ground spoiler function during landing?",
+        "id": "CFM56_q2",
+        "question": "What is the purpose of the FADEC on the CFM56?",
         "options": [
           {
-            "id": "ATA27_q2_opt1",
-            "text": "Destroy lift and assist deceleration.",
+            "id": "CFM56_q2_opt1",
+            "text": "Engine control, engine monitoring and help for maintenance and troubleshooting",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q2_opt2",
-            "text": "Increase lift and maintain approach speed.",
+            "id": "CFM56_q2_opt2",
+            "text": "Hydraulic pressure generation, cabin air conditioning and electrical power distribution",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q2_opt3",
-            "text": "Provide roll control and turn coordination.",
+            "id": "CFM56_q2_opt3",
+            "text": "Providing aerodynamic airflow around the engine and protecting external accessories",
             "isCorrect": false
           }
         ],
-        "explanation": "Chức năng tấm cản mặt đất (ground spoilers) khi hạ cánh giúp triệt tiêu lực nâng trên cánh, ép trọng lượng máy bay xuống bánh chính để tăng độ bám phanh và hỗ trợ giảm tốc."
+        "explanation": "Hệ thống điều khiển động cơ kỹ thuật số toàn quyền FADEC trên CFM56 đảm nhiệm 3 mục đích chính: điều khiển động cơ (engine control), giám sát hoạt động (engine monitoring) và hỗ trợ bảo dưỡng, tìm hỏng (maintenance & troubleshooting)."
       },
       {
-        "id": "ATA27_q3",
-        "question": "Which spoiler surfaces are used as ground spoilers?",
+        "id": "CFM56_q3",
+        "question": "Which component changes the available thrust rating of the CFM56-5B?",
         "options": [
           {
-            "id": "ATA27_q3_opt1",
-            "text": "Spoilers 1 through 5 (all 5 surfaces on each wing).",
+            "id": "CFM56_q3_opt1",
+            "text": "A programming plug (engine data programming plug) on the ECU",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q3_opt2",
-            "text": "Spoilers 2, 3, and 4 on each wing.",
+            "id": "CFM56_q3_opt2",
+            "text": "The Hydromechanical Unit (HMU) mounted on the accessory gearbox",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q3_opt3",
-            "text": "Spoilers 1, 3, and 5 on each wing.",
+            "id": "CFM56_q3_opt3",
+            "text": "The Engine Interface Unit (EIU) located in the avionics bay",
             "isCorrect": false
           }
         ],
-        "explanation": "Chức năng ground spoilers sử dụng toàn bộ cả 5 tấm spoiler trên mỗi bên cánh (từ Spoiler 1 đến Spoiler 5)."
+        "explanation": "Phích cắm lập trình dữ liệu động cơ (engine data programming plug) gắn trên khối ECU cho phép thay đổi và định cấu hình cấp lực đẩy khả dụng (thrust rating) tương ứng với từng phiên bản máy bay lắp CFM56-5B."
       },
       {
-        "id": "ATA27_q4",
-        "question": "Which spoiler surfaces are used as speed brakes?",
+        "id": "CFM56_q4",
+        "question": "What share of total thrust is produced by the fan on the CFM56-5B?",
         "options": [
           {
-            "id": "ATA27_q4_opt1",
-            "text": "Spoilers 2, 3, and 4.",
+            "id": "CFM56_q4_opt1",
+            "text": "80%",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q4_opt2",
-            "text": "Spoilers 1, 2, and 5.",
+            "id": "CFM56_q4_opt2",
+            "text": "50%",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q4_opt3",
-            "text": "Spoilers 2, 3, 4, and 5.",
+            "id": "CFM56_q4_opt3",
+            "text": "20%",
             "isCorrect": false
           }
         ],
-        "explanation": "Chức năng phanh khí động trên không (speed brakes) chỉ sử dụng 3 tấm giữa trên mỗi cánh là Spoilers 2, 3 và 4."
+        "explanation": "Trên động cơ phản lực cánh quạt tỷ số đường vòng cao CFM56-5B, luồng khí đi qua quạt (fan) tạo ra khoảng 80% tổng lực đẩy của động cơ (luồng khí lõi chỉ đóng góp khoảng 20%)."
       },
       {
-        "id": "ATA27_q5",
-        "question": "Which spoiler surfaces are used as roll spoilers?",
+        "id": "CFM56_q5",
+        "question": "What is the main function of the nacelle?",
         "options": [
           {
-            "id": "ATA27_q5_opt1",
-            "text": "Spoilers 2, 3, 4, and 5.",
+            "id": "CFM56_q5_opt1",
+            "text": "Protection for the engine/accessories and aerodynamic airflow around the engine",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q5_opt2",
-            "text": "Spoilers 1, 2, and 3.",
+            "id": "CFM56_q5_opt2",
+            "text": "Attaching the engine to the wing and transmitting mechanical forces",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q5_opt3",
-            "text": "Spoilers 1 through 5.",
+            "id": "CFM56_q5_opt3",
+            "text": "Providing thrust rating programming and controlling engine fuel flow",
             "isCorrect": false
           }
         ],
-        "explanation": "Chức năng hỗ trợ điều khiển nghiêng (roll spoilers) sử dụng 4 tấm phía ngoài trên mỗi cánh là Spoilers 2, 3, 4 và 5 (Spoiler 1 không tham gia điều khiển roll)."
+        "explanation": "Vỏ bọc động cơ (nacelle) thực hiện hai chức năng chính: bảo vệ động cơ cùng các phụ kiện gắn ngoài và tạo biên dạng khí động học êm mượt bao quanh động cơ."
       },
       {
-        "id": "ATA27_q6",
-        "question": "What occurs in the THS actuator during a jamming condition?",
+        "id": "CFM56_q6",
+        "question": "On which sides of the nacelle are the oil servicing access door and the starter valve access door located?",
         "options": [
           {
-            "id": "ATA27_q6_opt1",
-            "text": "Both hydraulic supplies are shut off and POB (Pressure-Off Brake) applies to lock the actuator.",
+            "id": "CFM56_q6_opt1",
+            "text": "Oil access door on the left side; starter valve access door on the right side",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q6_opt2",
-            "text": "The electric motor reverses direction and disengages the mechanical linkage.",
+            "id": "CFM56_q6_opt2",
+            "text": "Oil access door on the right side; starter valve access door on the left side",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q6_opt3",
-            "text": "The actuator automatically switches to damping mode and centers the stabilizer.",
+            "id": "CFM56_q6_opt3",
+            "text": "Both access doors are located on the left fan cowl door",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi bộ truyền động THS bị kẹt (jamming), cả hai nguồn thủy lực cấp đều bị ngắt và phanh mất áp POB (Pressure-Off Brake) tự động đóng để khóa cứng cơ cấu."
+        "explanation": "Trên vỏ động cơ CFM56-5B, cửa tiếp cận châm dầu bôi trơn (oil access door) bố trí ở mặt bên trái (left side), còn cửa tiếp cận van khởi động (starter valve access door) nằm ở mặt bên phải (right side)."
       },
       {
-        "id": "ATA27_q7",
-        "question": "How is the THS actuator operated in normal electric mode?",
+        "id": "CFM56_q7",
+        "question": "What is the bypass ratio of the CFM56-5B?",
         "options": [
           {
-            "id": "ATA27_q7_opt1",
-            "text": "By one electric motor through the EFCS computer with feedback to the handwheel.",
+            "id": "CFM56_q7_opt1",
+            "text": "6.2 to 1",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q7_opt2",
-            "text": "By two electric motors operating simultaneously without handwheel feedback.",
+            "id": "CFM56_q7_opt2",
+            "text": "11 to 1",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q7_opt3",
-            "text": "By direct mechanical cable input from the trim handwheel to the hydraulic motor.",
+            "id": "CFM56_q7_opt3",
+            "text": "2.5 to 1",
             "isCorrect": false
           }
         ],
-        "explanation": "Ở chế độ điện bình thường, bộ truyền động THS được điều khiển bởi 1 mô-tơ điện (trong số các mô-tơ dự phòng) qua máy tính EFCS, đồng thời truyền phản hồi cơ khí làm quay tay quay trim (handwheel) trong buồng lái."
+        "explanation": "Theo thông số thiết kế của dòng CFM56-5B, tỷ số đường vòng (bypass ratio — tỷ lệ giữa lưu lượng khí luồng ngoài và luồng lõi) là 6,2 : 1."
       },
       {
-        "id": "ATA27_q8",
-        "question": "Manual mode of the THS actuator:",
+        "id": "CFM56_q8",
+        "question": "What adjustment is required when a new air intake cowl is installed?",
         "options": [
           {
-            "id": "ATA27_q8_opt1",
-            "text": "Has priority over electric mode.",
+            "id": "CFM56_q8_opt1",
+            "text": "Adjust the fan cowl doors",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q8_opt2",
-            "text": "Is inhibited whenever electric mode is active.",
+            "id": "CFM56_q8_opt2",
+            "text": "Adjust the thrust reverser C-ducts",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q8_opt3",
-            "text": "Can only be used on the ground during maintenance.",
+            "id": "CFM56_q8_opt3",
+            "text": "Calibrate the T12 probe",
             "isCorrect": false
           }
         ],
-        "explanation": "Chế độ điều khiển cơ khí bằng tay quay (manual mode) của THS luôn có mức ưu tiên cao hơn chế độ điều khiển điện (electric mode) để phi công can thiệp trực tiếp khi cần."
+        "explanation": "Khi lắp đặt mới vỏ cửa hút khí (air intake cowl), bắt buộc phải căn chỉnh lại hai cánh cửa vỏ quạt (fan cowl doors) nằm ngay phía sau để đảm bảo khe hở và biên dạng khí động chuẩn."
       },
       {
-        "id": "ATA27_q9",
-        "question": "What happens to the aileron actuator in case of double ELAC failure?",
+        "id": "CFM56_q9",
+        "question": "What is the function of the fan cowl door hold-open rods?",
         "options": [
           {
-            "id": "ATA27_q9_opt1",
-            "text": "Both ELAC-controlled actuators revert to damping mode.",
+            "id": "CFM56_q9_opt1",
+            "text": "To hold the fan cowl doors open at either the 40° or 55° position",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q9_opt2",
-            "text": "Both actuators lock in their last commanded position.",
+            "id": "CFM56_q9_opt2",
+            "text": "To hold the thrust reverser C-ducts open at either the 35° or 45° position",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q9_opt3",
-            "text": "Control automatically transfers to the FAC computers.",
+            "id": "CFM56_q9_opt3",
+            "text": "To lock the fan cowl doors along the bottom centerline during flight",
             "isCorrect": false
           }
         ],
-        "explanation": "Nếu cả hai máy tính ELAC đều hỏng (double ELAC failure), cả hai bộ chấp hành cánh liệng (aileron actuators) sẽ tự động chuyển về chế độ giảm chấn (damping mode) để ngăn rung lắc bề mặt điều khiển."
+        "explanation": "Các thanh chống giữ cửa vỏ quạt (fan cowl door hold-open rods) dùng để cố định an toàn cửa vỏ quạt ở một trong hai góc mở chuẩn là 40° hoặc 55° khi bảo dưỡng."
       },
       {
-        "id": "ATA27_q10",
-        "question": "How does SEC respond to a roll order under normal conditions?",
+        "id": "CFM56_q10",
+        "question": "How is each thrust reverser C-duct half supported and latched?",
         "options": [
           {
-            "id": "ATA27_q10_opt1",
-            "text": "SEC receives the roll order from ELAC and controls pairs of spoilers.",
+            "id": "CFM56_q10_opt1",
+            "text": "Supported by 3 hinges at the pylon and latched along the bottom centerline with 4 latches",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q10_opt2",
-            "text": "SEC generates its own roll order independently and commands the ailerons.",
+            "id": "CFM56_q10_opt2",
+            "text": "Supported by 2 hinges at the fan frame and latched along the bottom centerline with 3 latches",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q10_opt3",
-            "text": "SEC commands all five spoilers on both wings simultaneously.",
+            "id": "CFM56_q10_opt3",
+            "text": "Supported by 4 hinges at the pylon and latched along the top centerline with 3 latches",
             "isCorrect": false
           }
         ],
-        "explanation": "Trong điều kiện bình thường, máy tính SEC nhận lệnh điều khiển nghiêng (roll order) từ ELAC và điều khiển các cặp tấm spoiler tương ứng."
+        "explanation": "Mỗi nửa vỏ đảo chiều lực đẩy (thrust reverser C-duct) được treo trên 3 bản lề (3 hinges) gắn vào pylon và khóa dọc theo đường tâm phía dưới bụng động cơ bằng 4 chốt khóa (4 latches)."
       },
       {
-        "id": "ATA27_q11",
-        "question": "When one speed brake surface is not available on one wing, what happens to symmetry?",
+        "id": "CFM56_q11",
+        "question": "How is each C-duct opened for maintenance?",
         "options": [
           {
-            "id": "ATA27_q11_opt1",
-            "text": "The symmetrical surface on the opposite wing is inhibited.",
+            "id": "CFM56_q11_opt1",
+            "text": "By an opening actuator supplied by a hand pump",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q11_opt2",
-            "text": "The symmetrical surface on the opposite wing doubles its deflection angle.",
+            "id": "CFM56_q11_opt2",
+            "text": "Manually by lifting the door and engaging two hold-open rods",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q11_opt3",
-            "text": "All remaining speed brake surfaces on both wings are automatically retracted.",
+            "id": "CFM56_q11_opt3",
+            "text": "By energizing the HCU directional valve via the aircraft hydraulic system",
             "isCorrect": false
           }
         ],
-        "explanation": "Để tránh tạo lực cản và lực nâng mất cân đối giữa hai cánh, khi một tấm speed brake trên một cánh không khả dụng thì tấm đối xứng ở cánh bên kia sẽ tự động bị khóa ức chế (inhibited)."
+        "explanation": "Mỗi nửa vỏ C-duct có khối lượng lớn nên được mở bằng bộ chấp hành thủy lực mở vỏ (opening actuator) được cấp áp suất từ bơm thủy lực cầm tay (hand pump)."
       },
       {
-        "id": "ATA27_q12",
-        "question": "How is rudder yaw damping and turn coordination provided during manual flight?",
+        "id": "CFM56_q12",
+        "question": "Where is the engine drain collector assembly located?",
         "options": [
           {
-            "id": "ATA27_q12_opt1",
-            "text": "ELAC sends yaw command to FAC, which controls rudder movement.",
+            "id": "CFM56_q12_opt1",
+            "text": "Attached to the aft side of the accessory gearbox",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q12_opt2",
-            "text": "SEC sends yaw command directly to the rudder trim actuator.",
+            "id": "CFM56_q12_opt2",
+            "text": "Mounted on the left side of the fan case near the oil tank",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q12_opt3",
-            "text": "FMGC bypasses FAC and commands the yaw damper servo actuators directly.",
+            "id": "CFM56_q12_opt3",
+            "text": "Located at the rear part of the pylon behind the aft mount",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi bay thủ công, máy tính ELAC tính toán và gửi lệnh hướng (yaw command) cho máy tính FAC, sau đó FAC điều khiển bánh lái đuôi (rudder) thực hiện giảm chấn lệch hướng và phối hợp vòng lượn."
+        "explanation": "Cụm ống góp xả chất lỏng động cơ (engine drain collector assembly) được gắn ở mặt phía sau của hộp số phụ kiện (aft side of the accessory gearbox - AGB) để gom và dẫn xả các đường thoát chất lỏng."
       },
       {
-        "id": "ATA27_q13",
-        "question": "What happens when autopilot is engaged and yaw control is required?",
+        "id": "CFM56_q13",
+        "question": "What is the function of the center-vent tube?",
         "options": [
           {
-            "id": "ATA27_q13_opt1",
-            "text": "FMGC sends yaw command to FAC and activates feel stiffening.",
+            "id": "CFM56_q13_opt1",
+            "text": "To vent the forward and aft engine bearing sumps to ambient pressure",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q13_opt2",
-            "text": "ELAC takes priority over FMGC and disables feel stiffening.",
+            "id": "CFM56_q13_opt2",
+            "text": "To supply pressurized booster air to the labyrinth oil seals",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q13_opt3",
-            "text": "FAC disconnects the rudder pedals and transfers control to SEC.",
+            "id": "CFM56_q13_opt3",
+            "text": "To route scavenged oil from the aft sump back to the oil tank",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi lái tự động (Autopilot) đang bật, máy tính FMGC gửi lệnh điều khiển hướng (yaw) tới FAC đồng thời kích hoạt cơ cấu tăng độ cứng cảm giác bàn đạp (feel stiffening)."
+        "explanation": "Ống thông hơi trung tâm (center-vent tube) có chức năng thông hơi cân bằng áp suất cho các khoang ổ bi trước và sau động cơ ra áp suất khí quyển bên ngoài."
       },
       {
-        "id": "ATA27_q14",
-        "question": "What enables the aileron servo control to enter active mode?",
+        "id": "CFM56_q14",
+        "question": "Which rotor drives the engine accessories, and how is the power extracted?",
         "options": [
           {
-            "id": "ATA27_q14_opt1",
-            "text": "ELAC energizes the solenoid valve, allowing hydraulic pressure to actuate the mode selector valve.",
+            "id": "CFM56_q14_opt1",
+            "text": "The N2 (HP) rotor, through a system of gearboxes (IGB-TGB-AGB) and shafts",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q14_opt2",
-            "text": "FAC de-energizes the solenoid valve, allowing spring force to center the mode selector valve.",
+            "id": "CFM56_q14_opt2",
+            "text": "The N1 (LP) rotor, directly via the fan shaft and center-vent tube",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q14_opt3",
-            "text": "SEC applies electrical power directly to the bypass valve to lock the actuator.",
+            "id": "CFM56_q14_opt3",
+            "text": "The N1 (LP) rotor, through a hydraulic torque converter mounted on the turbine frame",
             "isCorrect": false
           }
         ],
-        "explanation": "Để đưa bộ chấp hành cánh liệng (aileron servo control) vào chế độ hoạt động (active mode), ELAC cấp điện cho van điện từ (solenoid valve), cho phép áp suất thủy lực dịch chuyển van chọn chế độ (mode selector valve)."
+        "explanation": "Các phụ kiện động cơ được dẫn động từ trục rô-to cao áp N2 (HP rotor) thông qua hệ thống trục truyền động và chuỗi 3 hộp số: hộp số đầu vào (IGB) → hộp số trung gian (TGB) → hộp số phụ kiện (AGB)."
       },
       {
-        "id": "ATA27_q15",
-        "question": "What is the function of the LVDT in the aileron servo control?",
+        "id": "CFM56_q15",
+        "question": "What is the function of the No. 1 and 2 bearing support module?",
         "options": [
           {
-            "id": "ATA27_q15_opt1",
-            "text": "Provide feedback to ELAC about actuator position.",
+            "id": "CFM56_q15_opt1",
+            "text": "To support the fan and booster (LP) rotor and transmit the load to the structural frame",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q15_opt2",
-            "text": "Supply electrical power to the solenoid valve during active mode.",
+            "id": "CFM56_q15_opt2",
+            "text": "To house the horizontal and radial bevel gears along with the forward N2 rotor bearings",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q15_opt3",
-            "text": "Measure hydraulic fluid pressure inside the damping chamber.",
+            "id": "CFM56_q15_opt3",
+            "text": "To hold the engine forward mounts and support the transfer gearbox (TGB)",
             "isCorrect": false
           }
         ],
-        "explanation": "Cảm biến dịch chuyển tuyến tính LVDT bên trong bộ chấp hành cánh liệng đo vị trí thực tế của cần piston và gửi tín hiệu phản hồi về cho máy tính ELAC."
+        "explanation": "Cụm giá đỡ ổ bi số 1 và số 2 có nhiệm vụ đỡ trục quạt và máy nén tăng áp (rô-to thấp áp LP) đồng thời truyền tải trọng cơ khí từ rô-to ra khung kết cấu chính."
       },
       {
-        "id": "ATA27_q16",
-        "question": "What is the role of the LVDT in the spoiler servo control during active mode?",
+        "id": "CFM56_q16",
+        "question": "Where are the part number, serial number, and momentum weight marked on the fan blades?",
         "options": [
           {
-            "id": "ATA27_q16_opt1",
-            "text": "It sends feedback to the control computer about spoiler surface position.",
+            "id": "CFM56_q16_opt1",
+            "text": "Underneath the blade root",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q16_opt2",
-            "text": "It regulates hydraulic flow to prevent surface over-speed.",
+            "id": "CFM56_q16_opt2",
+            "text": "On the mid-span shroud of the fan blade",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q16_opt3",
-            "text": "It locks the actuator mechanically when hydraulic pressure is lost.",
+            "id": "CFM56_q16_opt3",
+            "text": "On the outer surface of the fan disk rim near the dovetail recess",
             "isCorrect": false
           }
         ],
-        "explanation": "Trong chế độ hoạt động (active mode), cảm biến LVDT của bộ chấp hành spoiler gửi tín hiệu phản hồi vị trí bề mặt tấm spoiler về máy tính điều khiển (SEC)."
+        "explanation": "Mã bộ phận (part number), số sê-ri (serial number) và thông số mô-men trọng lượng (momentum weight — dùng để cân bằng khi thay lá) được đánh dấu ở mặt dưới chân lá quạt (underneath the blade root)."
       },
       {
-        "id": "ATA27_q17",
-        "question": "What conditions must be met before a spoiler surface can be manually raised for inspection?",
+        "id": "CFM56_q17",
+        "question": "Which HPC stages have variable geometry?",
         "options": [
           {
-            "id": "ATA27_q17_opt1",
-            "text": "The actuator must be depressurized and the maintenance unlock device engaged.",
+            "id": "CFM56_q17_opt1",
+            "text": "Inlet Guide Vanes (IGV) and Variable Stator Vanes (VSV) stages 1, 2 and 3",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q17_opt2",
-            "text": "The hydraulic system must be pressurized and the speed brake lever set to FULL.",
+            "id": "CFM56_q17_opt2",
+            "text": "Variable Stator Vanes (VSV) stages 4, 5, and 6",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q17_opt3",
-            "text": "SEC 1 and SEC 3 must be switched off while the actuator remains pressurized.",
+            "id": "CFM56_q17_opt3",
+            "text": "Inlet Guide Vanes (IGV) and all 9 stages of the HPC stator",
             "isCorrect": false
           }
         ],
-        "explanation": "Trước khi nâng tấm spoiler bằng tay để kiểm tra bảo dưỡng, hệ thống thủy lực của bộ chấp hành phải được xả áp (depressurized) và gài cơ cấu mở khóa bảo dưỡng (maintenance unlock device)."
+        "explanation": "Trên máy nén cao áp (HPC) của CFM56-5B, hệ thống hình học biến thiên gồm tầng cánh hướng dòng đầu vào (IGV) và 3 tầng cánh tĩnh biến thiên (VSV) ở tầng 1, tầng 2 và tầng 3."
       },
       {
-        "id": "ATA27_q18",
-        "question": "In the locked mode of spoiler servo control:",
+        "id": "CFM56_q18",
+        "question": "What is the primary purpose of the combustion section?",
         "options": [
           {
-            "id": "ATA27_q18_opt1",
-            "text": "The surface can only move towards the retracted position and is pushed by aerodynamic forces.",
+            "id": "CFM56_q18_opt1",
+            "text": "Controlled release of fuel/air combustion energy to drive the turbine rotors",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q18_opt2",
-            "text": "The surface can move freely in both directions to follow wing flexure.",
+            "id": "CFM56_q18_opt2",
+            "text": "Increasing primary airflow pressure before entering the high pressure turbine",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q18_opt3",
-            "text": "The surface is held at its maximum 50-degree deflection by hydraulic pressure.",
+            "id": "CFM56_q18_opt3",
+            "text": "Converting secondary bypass airflow directly into forward thrust",
             "isCorrect": false
           }
         ],
-        "explanation": "Ở chế độ khóa (locked mode) của bộ chấp hành spoiler, cơ cấu van ngăn không cho tấm spoiler bung lên; bề mặt chỉ có thể dịch chuyển theo chiều thu gọn xuống dưới tác dụng của lực khí động."
+        "explanation": "Mục đích chính của buồng đốt (combustion section) là giải phóng năng lượng đốt cháy hỗn hợp nhiên liệu/không khí một cách có kiểm soát nhằm tạo dòng khí năng lượng cao dẫn động các rô-to tua-bin."
       },
       {
-        "id": "ATA27_q19",
-        "question": "How is the rudder trim actuator controlled during autopilot operation?",
+        "id": "CFM56_q19",
+        "question": "What is the primary function of the High Pressure Turbine (HPT)?",
         "options": [
           {
-            "id": "ATA27_q19_opt1",
-            "text": "By FMGC through FAC to provide engine failure compensation.",
+            "id": "CFM56_q19_opt1",
+            "text": "To convert exhaust gas velocity into drive torque for the HPC and the accessory gearbox",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q19_opt2",
-            "text": "By manual rotation of the rudder trim switch on the pedestal.",
+            "id": "CFM56_q19_opt2",
+            "text": "To convert kinetic energy from turbine gases into drive torque for the fan and booster rotor",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q19_opt3",
-            "text": "By ELAC through SEC to assist roll-yaw turn coordination.",
+            "id": "CFM56_q19_opt3",
+            "text": "To compress incoming primary air before it enters the combustion chamber",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi lái tự động đang bật, bộ chấp hành cân bằng bánh lái đuôi (rudder trim actuator) do FMGC điều khiển thông qua FAC nhằm tự động bù lệch hướng (ví dụ khi hỏng một động cơ)."
+        "explanation": "Tua-bin cao áp (HPT) chuyển đổi động năng/vận tốc dòng khí xả nóng từ buồng đốt thành mô-men xoắn để dẫn động máy nén cao áp (HPC) và hộp số phụ kiện (AGB)."
       },
       {
-        "id": "ATA27_q20",
-        "question": "What component provides rudder trim actuator position feedback to FAC?",
+        "id": "CFM56_q20",
+        "question": "What is the function of the Low Pressure Turbine (LPT)?",
         "options": [
           {
-            "id": "ATA27_q20_opt1",
-            "text": "Four RVDTs (Rotary Variable Differential Transducers).",
+            "id": "CFM56_q20_opt1",
+            "text": "To convert kinetic energy from HPT gases into drive torque for the fan and booster (LP) rotor",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q20_opt2",
-            "text": "Two LVDTs (Linear Variable Differential Transducers).",
+            "id": "CFM56_q20_opt2",
+            "text": "To convert exhaust gas velocity into drive torque for the HPC and the accessory gearbox (AGB)",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q20_opt3",
-            "text": "One pressure switch and a torque limiter.",
+            "id": "CFM56_q20_opt3",
+            "text": "To bleed 9th stage compressor air into the turbine cavity to improve the stall margin",
             "isCorrect": false
           }
         ],
-        "explanation": "Bộ chấp hành cân bằng bánh lái đuôi sử dụng 4 cảm biến góc quay RVDT (Rotary Variable Differential Transducers) để cung cấp tín hiệu phản hồi vị trí về máy tính FAC."
+        "explanation": "Tua-bin thấp áp (LPT) tiếp nhận dòng khí sau khi qua HPT và chuyển đổi động năng thành mô-men xoắn để dẫn động trục quạt (fan) và máy nén tăng áp (booster — rô-to LP)."
       },
       {
-        "id": "ATA27_q21",
-        "question": "How is the output shaft of the rudder trim actuator driven and monitored?",
+        "id": "CFM56_q21",
+        "question": "What is the function of the LPT shaft?",
         "options": [
           {
-            "id": "ATA27_q21_opt1",
-            "text": "By one of two DC motors via a torque limiter with position feedback from four RVDTs.",
+            "id": "CFM56_q21_opt1",
+            "text": "Coupling the fan/booster rotor with the LPT rotor",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q21_opt2",
-            "text": "By two hydraulic motors working in parallel with feedback from two LVDTs.",
+            "id": "CFM56_q21_opt2",
+            "text": "Driving the accessory gearbox (AGB) via the radial drive shaft",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q21_opt3",
-            "text": "By a single AC motor connected directly to the rudder pedals without a torque limiter.",
+            "id": "CFM56_q21_opt3",
+            "text": "Connecting the HPC front shaft to the inlet gearbox",
             "isCorrect": false
           }
         ],
-        "explanation": "Trục đầu ra của bộ chấp hành rudder trim được dẫn động bởi 1 trong 2 mô-tơ điện một chiều (DC motors) qua bộ giới hạn mô-men xoắn (torque limiter) và được giám sát vị trí bởi 4 cảm biến RVDT."
+        "explanation": "Trục tua-bin thấp áp (LPT shaft) có chức năng liên kết cơ khí giữa rô-to tua-bin thấp áp (LPT) ở phía sau với cụm rô-to quạt và booster ở phía trước."
       },
       {
-        "id": "ATA27_q22",
-        "question": "Rudder can get full travel range when aircraft speed is:",
+        "id": "CFM56_q22",
+        "question": "How many fan blades does the CFM56-5B have?",
         "options": [
           {
-            "id": "ATA27_q22_opt1",
-            "text": "Under 160 knots.",
+            "id": "CFM56_q22_opt1",
+            "text": "36",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q22_opt2",
-            "text": "Above 250 knots.",
+            "id": "CFM56_q22_opt2",
+            "text": "24",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q22_opt3",
-            "text": "Between 180 and 300 knots.",
+            "id": "CFM56_q22_opt3",
+            "text": "40",
             "isCorrect": false
           }
         ],
-        "explanation": "Bánh lái đuôi (rudder) chỉ đạt toàn bộ biên độ hành trình tối đa khi tốc độ máy bay dưới 160 knots; ở tốc độ cao hơn, bộ giới hạn hành trình (RTLU) tự động thu hẹp góc lệch để bảo vệ kết cấu đuôi."
+        "explanation": "Động cơ CFM56-5B được trang bị tổng cộng 36 lá quạt (fan blades) lắp quanh đĩa quạt."
       },
       {
-        "id": "ATA27_q23",
-        "question": "What is the maximum rudder deflection on the A320?",
+        "id": "CFM56_q23",
+        "question": "Why must you wait at least 5 minutes after engine shutdown before oil servicing?",
         "options": [
           {
-            "id": "ATA27_q23_opt1",
-            "text": "25 degrees.",
+            "id": "CFM56_q23_opt1",
+            "text": "Allow residual pressure in the oil tank to decrease",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q23_opt2",
-            "text": "15 degrees.",
+            "id": "CFM56_q23_opt2",
+            "text": "Allow the anti-siphon device to drain all oil from the tank back into the gearbox",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q23_opt3",
-            "text": "35 degrees.",
+            "id": "CFM56_q23_opt3",
+            "text": "Wait for the ECAM OIL CLOG warning to reset automatically",
             "isCorrect": false
           }
         ],
-        "explanation": "Theo tài liệu đề cương huấn luyện, góc lệch tối đa của bánh lái đuôi (rudder) trên A320 là 25° (lưu ý: một số tài liệu/cấu hình tàu bay ghi giới hạn ±30° ở tốc độ thấp — cần đối chiếu AMM cụ thể theo MSN khi thực hành)."
+        "explanation": "Sau khi tắt động cơ cần chờ tối thiểu 5 phút trước khi phục vụ dầu bôi trơn để áp suất dư trong bình dầu (oil tank) giảm xuống, tránh mở nắp gây phun trào dầu nóng và đảm bảo đọc mức dầu chính xác."
       },
       {
-        "id": "ATA27_q24",
-        "question": "Which yaw damper servo actuator is controlled and monitored by FAC 1?",
+        "id": "CFM56_q24",
+        "question": "What does an extended red pop-out indicator on the Electrical Master Chip Detector (EMCD) indicate?",
         "options": [
           {
-            "id": "ATA27_q24_opt1",
-            "text": "Green servo actuator.",
+            "id": "CFM56_q24_opt1",
+            "text": "EMCD is contaminated and the probe must be checked",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q24_opt2",
-            "text": "Blue servo actuator.",
+            "id": "CFM56_q24_opt2",
+            "text": "Differential pressure across the main oil filter has reached 29 to 33 psig",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q24_opt3",
-            "text": "Yellow servo actuator.",
+            "id": "CFM56_q24_opt3",
+            "text": "Residual pressure inside the oil tank has not yet bled down after engine shutdown",
             "isCorrect": false
           }
         ],
-        "explanation": "Máy tính FAC 1 chịu trách nhiệm điều khiển và giám sát bộ chấp hành giảm chấn lệch hướng (yaw damper servo actuator) thuộc hệ thống thủy lực Green (FAC 2 quản lý bộ chấp hành hệ thống Yellow)."
+        "explanation": "Chốt chỉ thị màu đỏ nhô ra (extended red pop-out indicator) trên đầu dò mạt kim loại chính (EMCD) báo hiệu đầu dò đã bị bám bẩn/mạt kim loại và bắt buộc phải kiểm tra đầu dò."
       },
       {
-        "id": "ATA27_q25",
-        "question": "How does the yaw damper servo actuator operate in active mode?",
+        "id": "CFM56_q25",
+        "question": "What is the effect of moving the HCU deactivation lever to the inhibit position?",
         "options": [
           {
-            "id": "ATA27_q25_opt1",
-            "text": "Both solenoid valves are energized and servo valve outputs are connected to the selector valve.",
+            "id": "CFM56_q25_opt1",
+            "text": "Prevents the pressurizing valve from supplying hydraulic pressure to the thrust reverser actuators",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q25_opt2",
-            "text": "Only one solenoid valve is energized while the selector valve remains bypassed to return.",
+            "id": "CFM56_q25_opt2",
+            "text": "Mechanically locks the pivoting blocker doors directly to the thrust reverser cowl structure",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q25_opt3",
-            "text": "Both solenoid valves are de-energized to isolate hydraulic pressure from the piston.",
+            "id": "CFM56_q25_opt3",
+            "text": "Isolates the green or yellow aircraft hydraulic supply upstream of the shut-off valve (SOV)",
             "isCorrect": false
           }
         ],
-        "explanation": "Ở chế độ hoạt động (active mode) của bộ chấp hành yaw damper, cả hai van điện từ (solenoid valves) đều được cấp điện và đầu ra của van servo được kết nối tới van chuyển mạch (selector valve)."
+        "explanation": "Gạt cần vô hiệu hóa trên khối điều khiển thủy lực HCU về vị trí INHIBIT sẽ ngăn van tạo áp (pressurizing valve) cấp áp suất thủy lực tới các bộ chấp hành đảo chiều lực đẩy."
       },
       {
-        "id": "ATA27_q26",
-        "question": "What is the function of the pressure switch in the yaw damper actuator?",
+        "id": "CFM56_q26",
+        "question": "What is the MEL dispatch condition when the OIL CLOG ECAM warning is inoperative?",
         "options": [
           {
-            "id": "ATA27_q26_opt1",
-            "text": "It senses any difference in position between the two selector valves.",
+            "id": "CFM56_q26_opt1",
+            "text": "The scavenge filter must be changed once each day",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q26_opt2",
-            "text": "It regulates system hydraulic pressure before entering the servo valve.",
+            "id": "CFM56_q26_opt2",
+            "text": "The oil differential pressure switch must be replaced prior to every flight",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q26_opt3",
-            "text": "It measures the aerodynamic load acting on the rudder surface.",
+            "id": "CFM56_q26_opt3",
+            "text": "The oil tank must be drained and refilled after each flight leg",
             "isCorrect": false
           }
         ],
-        "explanation": "Công tắc áp suất (pressure switch) trong bộ chấp hành yaw damper có nhiệm vụ phát hiện sự sai khác vị trí giữa hai van chuyển mạch (selector valves) để báo lỗi giám sát."
+        "explanation": "Theo điều kiện MEL khi cảnh báo tắc lọc dầu (OIL CLOG) trên ECAM không hoạt động, bộ lọc dầu hồi (scavenge filter) phải được thay mới mỗi ngày một lần (once each day)."
       },
       {
-        "id": "ATA27_q27",
-        "question": "Which flight control computers command speed brake function in flight?",
+        "id": "CFM56_q27",
+        "question": "How does the ECU control the HMU and the fuel return valve?",
         "options": [
           {
-            "id": "ATA27_q27_opt1",
-            "text": "SEC 1 and SEC 3.",
+            "id": "CFM56_q27_opt1",
+            "text": "By sending electrical signals to their torque motor servo valves",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q27_opt2",
-            "text": "ELAC 1 and ELAC 2.",
+            "id": "CFM56_q27_opt2",
+            "text": "By modulating pneumatic bleed pressure from the 9th stage of the HPC",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q27_opt3",
-            "text": "FAC 1 and FAC 2.",
+            "id": "CFM56_q27_opt3",
+            "text": "By mechanically linking the throttle control lever rods directly to the fuel metering valve",
             "isCorrect": false
           }
         ],
-        "explanation": "Chức năng phanh khí động trên không (speed brakes — dùng Spoilers 2, 3 và 4) do hai máy tính SEC 1 (điều khiển Spoilers 3, 4) và SEC 3 (điều khiển Spoiler 2) chỉ huy."
+        "explanation": "Máy tính ECU điều khiển khối thủy cơ HMU và van hồi nhiên liệu (fuel return valve) bằng cách cấp tín hiệu điện điều khiển trực tiếp tới các van servo mô-tơ mô-men (torque motor servo valves) của chúng."
       },
       {
-        "id": "ATA27_q28",
-        "question": "What happens when both roll and speed brake orders exceed a surface maximum deflection limit?",
+        "id": "CFM56_q28",
+        "question": "At what engine oil temperature does the ECU open the Fuel Return Valve?",
         "options": [
           {
-            "id": "ATA27_q28_opt1",
-            "text": "The symmetrical spoiler surface is retracted to maintain roll control.",
+            "id": "CFM56_q28_opt1",
+            "text": "Above 90°C",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q28_opt2",
-            "text": "The roll order is inhibited to maintain full speed brake effectiveness.",
+            "id": "CFM56_q28_opt2",
+            "text": "Above 120°C",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q28_opt3",
-            "text": "Both spoiler surfaces lock at the maximum limit until the speed brake lever is stowed.",
+            "id": "CFM56_q28_opt3",
+            "text": "Below 60°C",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi tổng lệnh nghiêng (roll) và phanh khí động (speed brake) vượt quá góc lệch tối đa của một tấm spoiler, tấm spoiler đối xứng bên cánh kia sẽ tự thu bớt xuống để duy trì đủ hiệu quả điều khiển roll."
+        "explanation": "Khi nhiệt độ dầu bôi trơn động cơ vượt trên 90°C, ECU sẽ mở van hồi nhiên liệu (Fuel Return Valve - FRV) để hồi một phần nhiên liệu ấm về thùng cánh, tăng hiệu quả làm mát dầu động cơ."
       },
       {
-        "id": "ATA27_q29",
-        "question": "When all conditions are met, ground spoilers deflect to a maximum angle of:",
+        "id": "CFM56_q29",
+        "question": "Which FADEC functions are listed under engine/aircraft integration?",
         "options": [
           {
-            "id": "ATA27_q29_opt1",
-            "text": "50 degrees.",
+            "id": "CFM56_q29_opt1",
+            "text": "Engine maintenance data, automatic/manual starting, thrust reverser control, autothrust and condition monitoring data",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q29_opt2",
-            "text": "25 degrees.",
+            "id": "CFM56_q29_opt2",
+            "text": "Power management control, VBV control, VSV control, TBV control and fuel control regulation",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q29_opt3",
-            "text": "35 degrees.",
+            "id": "CFM56_q29_opt3",
+            "text": "HPTACC, LPTACC, Fuel Return Valve (FRV) control and burner staging valve scheduling",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi đáp ứng đủ các điều kiện kích hoạt trên mặt đất, các tấm ground spoilers mở tối đa tới góc 50°."
+        "explanation": "Nhóm chức năng tích hợp động cơ/máy bay (engine/aircraft integration) của FADEC bao gồm: dữ liệu bảo dưỡng động cơ, khởi động tự động/thủ công, điều khiển đảo chiều lực đẩy, tự động lực đẩy (autothrust) và dữ liệu giám sát tình trạng động cơ."
       },
       {
-        "id": "ATA27_q30",
-        "question": "What triggers the SFCC to generate drive commands for flap extend or retract?",
+        "id": "CFM56_q30",
+        "question": "Above what N2 value is each ECU powered by its permanent magnet alternator?",
         "options": [
           {
-            "id": "ATA27_q30_opt1",
-            "text": "When CSU (Command Sensor Unit) issues a new demand and both SFCC lanes agree on the command signal.",
+            "id": "CFM56_q30_opt1",
+            "text": "N2 > 58%",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q30_opt2",
-            "text": "When LGCIU detects landing gear extension and sends a direct command to the hydraulic motors.",
+            "id": "CFM56_q30_opt2",
+            "text": "N2 > 36%",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q30_opt3",
-            "text": "When only one SFCC lane receives a signal from the flap disconnect sensor.",
+            "id": "CFM56_q30_opt3",
+            "text": "N2 > 18%",
             "isCorrect": false
           }
         ],
-        "explanation": "Máy tính điều khiển cánh tà SFCC chỉ phát lệnh dẫn động thả/thu cánh tà khi khối cảm biến lệnh CSU (Command Sensor Unit) phát ra yêu cầu mới và cả hai kênh của SFCC cùng đồng thuận tín hiệu lệnh đó."
+        "explanation": "Mỗi máy tính ECU được cấp nguồn độc lập từ máy phát nam châm vĩnh cửu chuyên dụng (PMA) khi tốc độ vòng quay trục cao áp N2 vượt trên 58% (theo thông số tài liệu đề cương)."
       },
       {
-        "id": "ATA27_q31",
-        "question": "What is the function of the pressure-off brake (POB) on flaps?",
+        "id": "CFM56_q31",
+        "question": "What are the starter limitations for consecutive start cycles?",
         "options": [
           {
-            "id": "ATA27_q31_opt1",
-            "text": "When hydraulic power is not available, the pressure-off brake applies to lock the flaps.",
+            "id": "CFM56_q31_opt1",
+            "text": "Max 2 min per cycle; 4 consecutive cycles with a 16-second rest between cycles, followed by a 15-minute cooling time",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q31_opt2",
-            "text": "When hydraulic power is lost, the pressure-off brake releases to allow manual flap retraction.",
+            "id": "CFM56_q31_opt2",
+            "text": "Max 5 min per cycle; 3 consecutive cycles with a 30-second rest between cycles, followed by a 20-minute cooling time",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q31_opt3",
-            "text": "It regulates hydraulic flow speed during normal flap extension and retraction.",
+            "id": "CFM56_q31_opt3",
+            "text": "Max 2 min per cycle; 2 consecutive cycles with a 60-second rest between cycles, followed by a 10-minute cooling time",
             "isCorrect": false
           }
         ],
-        "explanation": "Phanh mất áp POB (Pressure-Off Brake) trong cụm dẫn động cánh tà tự động hãm khi mất áp suất thủy lực nhằm khóa cố định vị trí cánh tà, không để lực khí động đẩy lệch."
+        "explanation": "Giới hạn vận hành liên tiếp của máy khởi động (starter) là: tối đa 2 phút mỗi chu kỳ; tối đa 4 chu kỳ liên tiếp với 16 giây nghỉ giữa các chu kỳ, sau đó phải chờ làm mát 15 phút."
       },
       {
-        "id": "ATA27_q32",
-        "question": "What occurs when only the green hydraulic motor operates during flap extension due to SFCC 2 flap failure?",
+        "id": "CFM56_q32",
+        "question": "Which incidents does the ECU abort the start sequence?",
         "options": [
           {
-            "id": "ATA27_q32_opt1",
-            "text": "The green motor provides full torque at half speed via the differential gearbox.",
+            "id": "CFM56_q32_opt1",
+            "text": "Start valve failure, ignition failure, HP fuel SOV failure, high EGT or engine stall",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q32_opt2",
-            "text": "The green motor provides half torque at double speed via the T-gearbox.",
+            "id": "CFM56_q32_opt2",
+            "text": "Low oil pressure, VBV position discrepancy or thrust reverser stow switch fault",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q32_opt3",
-            "text": "Flap extension is completely inhibited until the yellow hydraulic motor takes over.",
+            "id": "CFM56_q32_opt3",
+            "text": "IDG oil high temperature, Fuel Return Valve (FRV) failure or LPTACC valve fault",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi chỉ còn mô-tơ thủy lực hệ thống Green hoạt động (do hỏng kênh flap của SFCC 2 / hệ thống Yellow), thông qua hộp số vi sai (differential gearbox), mô-tơ Green vẫn cấp đủ mô-men xoắn toàn phần nhưng tốc độ di chuyển cánh tà giảm còn một nửa."
+        "explanation": "ECU tự động hủy bỏ (abort) quy trình khởi động động cơ khi phát hiện các sự cố: hỏng van khởi động (start valve), lỗi đánh lửa (ignition), hỏng van khóa nhiên liệu cao áp (HP fuel SOV), quá nhiệt EGT hoặc hiện tượng stall động cơ."
       },
       {
-        "id": "ATA27_q33",
-        "question": "Which gearbox in the slat system changes torque shaft alignment by 90 degrees?",
+        "id": "CFM56_q33",
+        "question": "What is the maximum duration of wet cranking (wet motoring)?",
         "options": [
           {
-            "id": "ATA27_q33_opt1",
-            "text": "T-gearbox located in each wing.",
+            "id": "CFM56_q33_opt1",
+            "text": "15 seconds",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q33_opt2",
-            "text": "Differential gearbox inside the PCU.",
+            "id": "CFM56_q33_opt2",
+            "text": "30 seconds",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q33_opt3",
-            "text": "Angle gearbox mounted at the wing tip brake.",
+            "id": "CFM56_q33_opt3",
+            "text": "60 seconds",
             "isCorrect": false
           }
         ],
-        "explanation": "Hộp số chữ T (T-gearbox) lắp trong mỗi bên cánh có nhiệm vụ đổi hướng trục truyền mô-men xoắn đi một góc 90° trong hệ thống truyền động cánh tà trước (slats)."
+        "explanation": "Thời gian tối đa cho phép thực hiện quay ướt động cơ (wet cranking / wet motoring) là 15 giây nhằm tránh tích tụ nhiên liệu chưa cháy trong buồng đốt và ống xả."
       },
       {
-        "id": "ATA27_q34",
-        "question": "What is the function of slat tracks T1 and T4 on slat 1?",
+        "id": "CFM56_q34",
+        "question": "What is the purpose of the Variable Bleed Valve (VBV) system?",
         "options": [
           {
-            "id": "ATA27_q34_opt1",
-            "text": "They prevent slat loss in case of attachment failure.",
+            "id": "CFM56_q34_opt1",
+            "text": "Increase booster mass flow and improve booster/HPC matching at low speed and transient operations",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q34_opt2",
-            "text": "They provide electrical feedback to the SFCC for slat position monitoring.",
+            "id": "CFM56_q34_opt2",
+            "text": "Vary the angle of the HPC inlet guide vanes and first three stator stages to prevent engine surge",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q34_opt3",
-            "text": "They drive the rotary actuators during asymmetric slat operation.",
+            "id": "CFM56_q34_opt3",
+            "text": "Discharge 9th stage HPC bleed air into the LPT cavity during engine starting and rapid acceleration",
             "isCorrect": false
           }
         ],
-        "explanation": "Các thanh ray T1 và T4 trên tấm Slat 1 đóng vai trò ray giữ an toàn, ngăn không cho tấm slat bị rơi mất nếu xảy ra hỏng/gãy liên kết gắn chính."
+        "explanation": "Hệ thống van xả khí biến thiên (VBV) có nhiệm vụ tăng lưu lượng khối không khí qua booster và cải thiện sự phối hợp lưu lượng giữa booster với máy nén cao áp (HPC) ở tốc độ thấp và giai đoạn chuyển tiếp."
       },
       {
-        "id": "ATA27_q35",
-        "question": "What is the function of the wing tip brake?",
+        "id": "CFM56_q35",
+        "question": "How are the Variable Stator Vane (VSV) actuators operated?",
         "options": [
           {
-            "id": "ATA27_q35_opt1",
-            "text": "Stop and lock transmission during detected abnormal events.",
+            "id": "CFM56_q35_opt1",
+            "text": "By fuel pressure delivered by the HMU dedicated servo valve",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q35_opt2",
-            "text": "Synchronize the rotation speed of the green and yellow hydraulic motors.",
+            "id": "CFM56_q35_opt2",
+            "text": "By pneumatic pressure bled from the 9th stage of the HPC through the TBV",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q35_opt3",
-            "text": "Absorb aerodynamic flutter at the wing tip during high-speed flight.",
+            "id": "CFM56_q35_opt3",
+            "text": "By aircraft green hydraulic pressure routed through the HCU directional valve",
             "isCorrect": false
           }
         ],
-        "explanation": "Phanh đầu mút cánh (Wing Tip Brake - WTB) có chức năng dừng khẩn cấp và khóa cứng hệ thống trục truyền động khi SFCC phát hiện tình trạng bất thường (bất đối xứng, vượt tốc, trôi không lệnh hoặc đứt trục)."
+        "explanation": "Các bộ chấp hành cánh tĩnh biến thiên (VSV actuators) được dẫn động bằng áp suất nhiên liệu (servo fuel pressure) cấp từ van servo chuyên dụng bên trong khối HMU."
       },
       {
-        "id": "ATA27_q36",
-        "question": "What is the purpose of the Asymmetry Position Pick-Off Unit (APPU) in the slat system?",
+        "id": "CFM56_q36",
+        "question": "When does the engaged Autothrust (A/THR) function become active after take-off?",
         "options": [
           {
-            "id": "ATA27_q36_opt1",
-            "text": "To give actual slat position to SFCC for asymmetry detection.",
+            "id": "CFM56_q36_opt1",
+            "text": "When the throttle levers are set to the CLIMB detent",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q36_opt2",
-            "text": "To transmit flap lever demand from the cockpit to the PCU.",
+            "id": "CFM56_q36_opt2",
+            "text": "When the throttle levers are advanced to the FLX/MCT detent",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q36_opt3",
-            "text": "To measure hydraulic pressure differential between left and right wing actuators.",
+            "id": "CFM56_q36_opt3",
+            "text": "When the throttle levers are retarded to the IDLE stop",
             "isCorrect": false
           }
         ],
-        "explanation": "Khối cảm biến vị trí bất đối xứng APPU (Asymmetry Position Pick-Off Unit) gửi giá trị vị trí thực tế của slats (tại đầu mút hai cánh) về SFCC để so sánh phát hiện bất đối xứng trái/phải."
+        "explanation": "Sau khi cất cánh (A/THR đã vào trạng thái armed), chức năng tự động điều chỉnh lực đẩy A/THR chuyển sang hoạt động chủ động (active) khi tổ lái đặt cần ga vào nấc CLIMB (CLB detent)."
       },
       {
-        "id": "ATA27_q37",
-        "question": "What is the purpose of the flap disconnect sensor installed in the flap interconnecting strut?",
+        "id": "CFM56_q37",
+        "question": "What is the source of engine inlet condition data for the ECU?",
         "options": [
           {
-            "id": "ATA27_q37_opt1",
-            "text": "Detect disconnection between the inner and outer flap.",
+            "id": "CFM56_q37_opt1",
+            "text": "The Air Data/Inertial Reference System (ADIRS)",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q37_opt2",
-            "text": "Measure the angle of deflection of the inner flap relative to the fuselage.",
+            "id": "CFM56_q37_opt2",
+            "text": "The Engine Interface Unit (EIU)",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q37_opt3",
-            "text": "Monitor the mechanical wear of the flap track rollers.",
+            "id": "CFM56_q37_opt3",
+            "text": "The Flight Management and Guidance Computer (FMGC)",
             "isCorrect": false
           }
         ],
-        "explanation": "Cảm biến phát hiện tách rời cánh tà (flap disconnect sensor) gắn trên thanh nối trung gian (interconnecting strut) có nhiệm vụ phát hiện sự ngắt kết nối cơ khí giữa cánh tà trong (inner flap) và cánh tà ngoài (outer flap)."
+        "explanation": "Hệ thống tham chiếu dữ liệu khí động và quán tính ADIRS là nguồn cung cấp dữ liệu điều kiện khí quyển đầu vào động cơ (như áp suất tổng, áp suất tĩnh, nhiệt độ tổng) cho máy tính ECU."
       },
       {
-        "id": "ATA27_q38",
-        "question": "What is the role of the LGCIU in the slat/flap control system?",
+        "id": "CFM56_q38",
+        "question": "What is the purpose of the thrust reverser pivoting doors?",
         "options": [
           {
-            "id": "ATA27_q38_opt1",
-            "text": "Send proximity sensor signals to SFCC for logic processing.",
+            "id": "CFM56_q38_opt1",
+            "text": "Turn the engine airflow forward and provide a braking effect on the ground",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q38_opt2",
-            "text": "Directly command the hydraulic motors inside the flap PCU.",
+            "id": "CFM56_q38_opt2",
+            "text": "Divert hot primary exhaust gases through the LPT case cooling manifold",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q38_opt3",
-            "text": "Reset the wing tip brakes automatically after landing.",
+            "id": "CFM56_q38_opt3",
+            "text": "Seal the fan cowl compartment against ram air during high-altitude cruise",
             "isCorrect": false
           }
         ],
-        "explanation": "Trong hệ thống điều khiển slat/flap, máy tính LGCIU thu nhận và chuyển các tín hiệu từ cảm biến tiệm cận (proximity sensors) tới SFCC để phục vụ xử lý logic điều khiển và giám sát."
+        "explanation": "Các cánh cửa xoay của bộ đảo chiều lực đẩy (thrust reverser pivoting doors) khi mở ra sẽ đổi hướng dòng khí luồng ngoài hắt về phía trước để tạo lực hãm phanh hỗ trợ giảm tốc trên mặt đất."
       },
       {
-        "id": "ATA27_q39",
-        "question": "Where can the wing tip brake be reset?",
+        "id": "CFM56_q39",
+        "question": "What device is used to hold the HCU deactivation lever in the inhibit position and indicate the reverser is unserviceable?",
         "options": [
           {
-            "id": "ATA27_q39_opt1",
-            "text": "Only on ground via CFDS.",
+            "id": "CFM56_q39_opt1",
+            "text": "A safety pin with a streamer",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q39_opt2",
-            "text": "In flight via the SFCC reset pushbutton on the overhead panel.",
+            "id": "CFM56_q39_opt2",
+            "text": "A safety sleeve installed on the hydraulic actuator rod",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q39_opt3",
-            "text": "Automatically when the slat/flap lever is returned to position 0.",
+            "id": "CFM56_q39_opt3",
+            "text": "A red lock plate secured by a lockout bolt on the pivoting door",
             "isCorrect": false
           }
         ],
-        "explanation": "Phanh đầu mút cánh (Wing Tip Brake) chỉ được phép mở khóa cài đặt lại (reset) trên mặt đất thông qua hệ thống kiểm tra bảo dưỡng CFDS để đảm bảo an toàn sau khi đã kiểm tra nguyên nhân lỗi."
+        "explanation": "Kỹ thuật viên dùng chốt an toàn có gắn dải cờ cảnh báo (safety pin with a streamer) để khóa giữ cần vô hiệu hóa HCU ở vị trí INHIBIT, đồng thời báo hiệu trực quan bộ đảo chiều lực đẩy đang ngừng khai thác."
       },
       {
-        "id": "ATA27_q40",
-        "question": "Signals from flap disconnect sensors fitted on interconnecting struts between inner and outer flaps are sent to:",
+        "id": "CFM56_q40",
+        "question": "What happens to the sealing (pressurization) air once inside the oil sump cavity?",
         "options": [
           {
-            "id": "ATA27_q40_opt1",
-            "text": "LGCIU (Landing Gear Control and Interface Unit).",
+            "id": "CFM56_q40_opt1",
+            "text": "It becomes vent air",
             "isCorrect": true
           },
           {
-            "id": "ATA27_q40_opt2",
-            "text": "ELAC (Elevator Aileron Computer).",
+            "id": "CFM56_q40_opt2",
+            "text": "It is scavenged with the hot oil back",
             "isCorrect": false
           },
           {
-            "id": "ATA27_q40_opt3",
-            "text": "FAC (Flight Augmentation Computer).",
+            "id": "CFM56_q40_opt3",
+            "text": "It is routed back to the booster discharge duct",
             "isCorrect": false
           }
         ],
-        "explanation": "Tín hiệu từ các cảm biến phát hiện tách rời cánh tà (flap disconnect sensors) lắp trên thanh nối giữa cánh tà trong và cánh tà ngoài được gửi trực tiếp về khối LGCIU (Landing Gear Control and Interface Unit)."
+        "explanation": "Khí nén làm kín (sealing/pressurization air) sau khi đi qua các phớt vào bên trong khoang chứa dầu ổ bi (oil sump cavity) sẽ trở thành khí thông hơi (vent air) để thoát ra ngoài qua đường thông hơi trung tâm."
       }
     ]
   },
   {
-    "code": "ATA36",
-    "shortLabel": "ATA 36",
-    "label": "ATA 36: Pneumatic",
+    "code": "LEAP1A",
+    "shortLabel": "LEAP 1A",
+    "label": "LEAP 1A",
     "questions": [
       {
-        "id": "ATA36_q1",
-        "question": "What is the main purpose of the aircraft pneumatic system?",
+        "id": "LEAP1A_q1",
+        "question": "What type of engine is the CFM LEAP-1A?",
         "options": [
           {
-            "id": "ATA36_q1_opt1",
-            "text": "Supply high-pressure air for air conditioning and engine start.",
+            "id": "LEAP1A_q1_opt1",
+            "text": "An axial flow, dual-rotor, variable stator, high bypass ratio power plant",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q1_opt2",
-            "text": "Supply hydraulic pressure for flight control surfaces and landing gear.",
+            "id": "LEAP1A_q1_opt2",
+            "text": "A centrifugal flow, single-rotor, fixed stator, low bypass ratio turbojet",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q1_opt3",
-            "text": "Supply electrical power for avionics and cabin lighting.",
+            "id": "LEAP1A_q1_opt3",
+            "text": "An axial flow, triple-spool, geared turbofan with fixed compressor vane",
             "isCorrect": false
           }
         ],
-        "explanation": "Hệ thống khí nén (ATA 36) cung cấp không khí cao áp (bleed air) cho hệ thống điều hòa không khí (air conditioning), khởi động động cơ (engine start), chống băng cánh (wing anti-ice), tạo áp bình nước sạch và bình thủy lực."
+        "explanation": "CFM LEAP-1A là động cơ phản lực cánh quạt dòng hướng trục (axial flow), 2 trục đồng tâm (dual-rotor), có cánh tĩnh biến thiên (variable stator) và tỷ số đường vòng cao (high bypass ratio 11:1)."
       },
       {
-        "id": "ATA36_q2",
-        "question": "Which valve supplies bleed air from the HP stage when engines are at low power?",
+        "id": "LEAP1A_q2",
+        "question": "How is the LEAP-1A engine attached to the wing structure?",
         "options": [
           {
-            "id": "ATA36_q2_opt1",
-            "text": "High Pressure Bleed Valve (HPV).",
+            "id": "LEAP1A_q2_opt1",
+            "text": "Attached to the pylon by forward and aft mounts",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q2_opt2",
-            "text": "Intermediate Pressure Check Valve (IPCV).",
+            "id": "LEAP1A_q2_opt2",
+            "text": "Bolted directly to the wing front spar via three thrust links on the fan case",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q2_opt3",
-            "text": "Overpressure Valve (OPV).",
+            "id": "LEAP1A_q2_opt3",
+            "text": "Suspended from the wing rear spar using four shear pins on the LPT casing alone",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi động cơ hoạt động ở chế độ công suất thấp (như chạy không tải hoặc giảm độ cao) khiến áp suất tầng trung áp (IP) không đủ, van trích khí cao áp HPV (High Pressure Bleed Valve) sẽ mở để lấy khí nén từ tầng cao áp (HP)."
+        "explanation": "Động cơ LEAP-1A được treo vào giá treo (pylon) bên dưới cánh máy bay thông qua cụm gối treo trước (forward mount) và gối treo sau (aft mount)."
       },
       {
-        "id": "ATA36_q3",
-        "question": "What happens to the HPV when intermediate pressure (IP) is sufficient?",
+        "id": "LEAP1A_q3",
+        "question": "What components make up the Low Pressure (LP) system on the LEAP-1A?",
         "options": [
           {
-            "id": "ATA36_q3_opt1",
-            "text": "It closes to prevent unnecessary use of HP air.",
+            "id": "LEAP1A_q3_opt1",
+            "text": "18 fan blades, a 3-stage booster and a 7-stage Low Pressure Turbine (LPT)",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q3_opt2",
-            "text": "It opens fully to increase total bleed air temperature.",
+            "id": "LEAP1A_q3_opt2",
+            "text": "36 fan blades, a 4-stage booster and a 4-stage Low Pressure Turbine (LPT)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q3_opt3",
-            "text": "It transfers control directly to the Fan Air Valve (FAV).",
+            "id": "LEAP1A_q3_opt3",
+            "text": "24 fan blades, a 10-stage HPC and a 2-stage High Pressure Turbine (HPT)",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi áp suất từ tầng trung áp (IP) đã đủ đáp ứng nhu cầu, van HPV tự động đóng lại để tránh trích khí không cần thiết từ tầng cao áp (HP), giúp tiết kiệm nhiên liệu và giảm tải nhiệt cho động cơ."
+        "explanation": "Cụm rô-to thấp áp (LP system - N1) của LEAP-1A gồm 18 lá quạt (fan blades), máy nén tăng áp 3 tầng (3-stage booster) và tua-bin thấp áp 7 tầng (7-stage LPT)."
       },
       {
-        "id": "ATA36_q4",
-        "question": "What is the function of the PRV (Pressure Regulating Valve) in the engine bleed system?",
+        "id": "LEAP1A_q4",
+        "question": "Which component meters the fuel supplied to the fuel nozzles?",
         "options": [
           {
-            "id": "ATA36_q4_opt1",
-            "text": "Regulate and shut off bleed air supply.",
+            "id": "LEAP1A_q4_opt1",
+            "text": "The Fuel Metering Unit (FMU)",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q4_opt2",
-            "text": "Measure bleed air temperature at the precooler outlet.",
+            "id": "LEAP1A_q4_opt2",
+            "text": "The Fuel Return Valve (FRV)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q4_opt3",
-            "text": "Vent excess air from the APU directly overboard.",
+            "id": "LEAP1A_q4_opt3",
+            "text": "The Main Heat Exchanger (MHX)",
             "isCorrect": false
           }
         ],
-        "explanation": "Van điều áp PRV (Pressure Regulating Valve) đảm nhiệm hai chức năng chính: điều chỉnh ổn định áp suất khí trích xuống mức quy định trước khi cấp vào hệ thống và đóng ngắt hoàn toàn nguồn khí trích khi cần thiết."
+        "explanation": "Khối định lượng nhiên liệu FMU (Fuel Metering Unit) có chức năng đo lường và điều tiết chính xác lưu lượng nhiên liệu cấp tới các vòi phun nhiên liệu (fuel nozzles) theo lệnh từ EEC."
       },
       {
-        "id": "ATA36_q5",
-        "question": "What regulates the temperature of engine bleed air?",
+        "id": "LEAP1A_q5",
+        "question": "What is the function of the Start Bleed/Booster Anti-Ice (SB/BAI) system?",
         "options": [
           {
-            "id": "ATA36_q5_opt1",
-            "text": "Fan Air Valve (FAV) and precooler.",
+            "id": "LEAP1A_q5_opt1",
+            "text": "Ease starting and avoid icing on the booster inlet using 7th-stage HPC air discharge",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q5_opt2",
-            "text": "Crossbleed valve and Overpressure Valve (OPV).",
+            "id": "LEAP1A_q5_opt2",
+            "text": "Unload the HPC during rapid decelerations using 10th-stage HPC air discharge",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q5_opt3",
-            "text": "High Pressure Bleed Valve (HPV) and IP check valve.",
+            "id": "LEAP1A_q5_opt3",
+            "text": "Cool the Turbine Center Frame (TCF) and struts using 4th-stage HPC air discharge",
             "isCorrect": false
           }
         ],
-        "explanation": "Nhiệt độ khí trích động cơ được điều hòa nhờ bộ trao đổi nhiệt làm mát sơ bộ (precooler) kết hợp với van khí quạt FAV (Fan Air Valve) điều tiết lượng khí mát từ quạt động cơ đi qua precooler."
+        "explanation": "Hệ thống trích khí khởi động / chống băng máy nén tăng áp SB/BAI lấy khí trích từ tầng 7 máy nén cao áp (7th-stage HPC) để hỗ trợ giảm tải khi khởi động và chống đóng băng ở cửa vào booster."
       },
       {
-        "id": "ATA36_q6",
-        "question": "Where is APU bleed air connected in the pneumatic system?",
+        "id": "LEAP1A_q6",
+        "question": "What is the function of the oil vent circuit?",
         "options": [
           {
-            "id": "ATA36_q6_opt1",
-            "text": "Left side of the crossbleed valve.",
+            "id": "LEAP1A_q6_opt1",
+            "text": "Balance internal air pressures and vent overboard the excess sealing air from the bearing compartments",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q6_opt2",
-            "text": "Right side of the crossbleed valve.",
+            "id": "LEAP1A_q6_opt2",
+            "text": "Scavenge hot lubrication oil from the A, B, and C sumps directly to the Main Heat Exchanger (MHX)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q6_opt3",
-            "text": "Directly downstream of the right engine PRV.",
+            "id": "LEAP1A_q6_opt3",
+            "text": "Pressurize the contact carbon seals using 10th-stage HPC bleed air during take-off",
             "isCorrect": false
           }
         ],
-        "explanation": "Đường khí nén trích từ APU (qua APU Bleed Valve) được nối trực tiếp vào nhánh bên trái (left side) của van thông khí ngang (crossbleed valve); muốn cấp khí sang nhánh phải cần mở crossbleed valve."
+        "explanation": "Mạch thông hơi dầu (oil vent circuit) có nhiệm vụ cân bằng áp suất không khí bên trong các khoang ổ bi và xả lượng khí làm kín dư thừa ra ngoài khí quyển sau khi đã tách dầu."
       },
       {
-        "id": "ATA36_q7",
-        "question": "What is the role of the crossbleed valve?",
+        "id": "LEAP1A_q7",
+        "question": "What is the primary purpose of the FADEC on the LEAP-1A?",
         "options": [
           {
-            "id": "ATA36_q7_opt1",
-            "text": "Connect or isolate the left and right bleed systems.",
+            "id": "LEAP1A_q7_opt1",
+            "text": "Full-range engine control, monitoring, and fault detection, isolation, annunciation and transmission to the aircraft.",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q7_opt2",
-            "text": "Regulate bleed air temperature before entering the air conditioning packs.",
+            "id": "LEAP1A_q7_opt2",
+            "text": "Mechanical governing of the fuel pump speed and manual positioning of the booster inlet guide vanes only",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q7_opt3",
-            "text": "Prevent reverse airflow from the HP stage into the IP stage.",
+            "id": "LEAP1A_q7_opt3",
+            "text": "Supplying 115V AC electrical power from the aircraft normal bus to the hydraulic isolation control unit",
             "isCorrect": false
           }
         ],
-        "explanation": "Van thông khí ngang (crossbleed valve) dùng để nối thông hai nhánh khí nén trái và phải (như khi dùng APU cấp khí cho cả hai bên hoặc khởi động chéo động cơ) hoặc cô lập hai nhánh độc lập với nhau."
+        "explanation": "Hệ thống FADEC trên LEAP-1A đảm nhiệm điều khiển động cơ trên toàn dải hoạt động, giám sát tham số, đồng thời phát hiện, cô lập, cảnh báo và truyền dữ liệu hỏng hóc lên hệ thống máy bay."
       },
       {
-        "id": "ATA36_q8",
-        "question": "For CFM56, which areas of the aircraft are protected by the pneumatic system leak detection loop?",
+        "id": "LEAP1A_q8",
+        "question": "What is the role of the Spoiler Elevator Computers (SECs) in the thrust reverser system?",
         "options": [
           {
-            "id": "ATA36_q8_opt1",
-            "text": "Pylon, wing, and APU supply duct.",
+            "id": "LEAP1A_q8_opt1",
+            "text": "Authorize unlocking of the Electrical Tertiary Locks (ETLs)",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q8_opt2",
-            "text": "Vertical stabilizer, radome, and cargo hold.",
+            "id": "LEAP1A_q8_opt2",
+            "text": "Directly pressurize the Isolation Control Unit (ICU) using green hydraulic power",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q8_opt3",
-            "text": "Main landing gear bay, tail cone, and fuel tanks.",
+            "id": "LEAP1A_q8_opt3",
+            "text": "Transmit LVDT sleeve travel feedback signals from the SLFAs to the ECAM display",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ CFM56, hệ thống vòng dây phát hiện rò rỉ khí nóng (leak detection loop) bảo vệ 3 khu vực chính: giá treo động cơ (pylon — vòng kép), cánh (wing — vòng kép) và ống dẫn khí cấp từ APU (APU supply duct — vòng đơn)."
+        "explanation": "Trong hệ thống đảo chiều lực đẩy (thrust reverser), các máy tính điều khiển bay SEC đóng vai trò cấp tín hiệu cho phép mở khóa các chốt khóa điện bậc ba ETL (Electrical Tertiary Locks) như một lớp bảo vệ độc lập."
       },
       {
-        "id": "ATA36_q9",
-        "question": "What is the function of the leak detection loop in the pneumatic system?",
+        "id": "LEAP1A_q9",
+        "question": "Which engine controls are installed on the center pedestal?",
         "options": [
           {
-            "id": "ATA36_q9_opt1",
-            "text": "To detect leaks along hot air supply ducts and send signals to the BMC.",
+            "id": "LEAP1A_q9_opt1",
+            "text": "The throttle control levers and the engine starting and shutdown controls",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q9_opt2",
-            "text": "To regulate bleed air pressure during engine start.",
+            "id": "LEAP1A_q9_opt2",
+            "text": "The engine MAN START switches and the FADEC GND PWR pushbutton switches",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q9_opt3",
-            "text": "To automatically open the crossbleed valve during single-pack operation.",
+            "id": "LEAP1A_q9_opt3",
+            "text": "The wing/engine anti-ice pushbuttons and the hydraulic pump depressurization switches",
             "isCorrect": false
           }
         ],
-        "explanation": "Các vòng dây phát hiện rò rỉ (leak detection loops) lắp dọc theo các đường ống dẫn khí nóng nhằm phát hiện quá nhiệt do rò rỉ khí và gửi tín hiệu về máy tính giám sát khí trích BMC (Bleed Monitoring Computer) để cảnh báo và cô lập."
+        "explanation": "Trên bảng điều khiển trung tâm buồng lái (center pedestal) bố trí cụm cần ga điều khiển lực đẩy (throttle control levers) và bảng điều khiển khởi động/tắt động cơ (ENG MASTER levers, ENG MODE selector)."
       },
       {
-        "id": "ATA36_q10",
-        "question": "How is engine bleed air temperature regulated?",
+        "id": "LEAP1A_q10",
+        "question": "Why must the oil tank filler cap not be removed immediately after engine shutdown?",
         "options": [
           {
-            "id": "ATA36_q10_opt1",
-            "text": "By modulating fan discharge air through the precooler.",
+            "id": "LEAP1A_q10_opt1",
+            "text": "Because the oil tank is still pressurized (must wait at least 5 minutes for pressure to bleed off)",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q10_opt2",
-            "text": "By mixing HP bleed air with cabin exhaust air.",
+            "id": "LEAP1A_q10_opt2",
+            "text": "Because the Anti-Leakage Valve (ALV) remains open for 5 minutes and oil will drain by gravity into the Accessory Gearbox (AGB)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q10_opt3",
-            "text": "By throttling the fuel flow to the engine combustion chamber.",
+            "id": "LEAP1A_q10_opt3",
+            "text": "Because the Oil Debris Monitoring Sensor (ODMS) requires 5 minutes to complete its magnetic particle sweep cycle",
             "isCorrect": false
           }
         ],
-        "explanation": "Nhiệt độ khí trích động cơ được điều chỉnh bằng cách điều tiết lưu lượng không khí mát lấy từ luồng xả quạt (fan discharge air) qua van FAV đi qua bộ làm mát sơ bộ (precooler)."
+        "explanation": "Không được mở nắp châm dầu ngay sau khi tắt động cơ vì bình dầu vẫn còn áp suất dư; cần đợi tối thiểu 5 phút để áp suất xả hết nhằm đảm bảo an toàn và tránh dầu nóng phun trào."
       },
       {
-        "id": "ATA36_q11",
-        "question": "For CFM56, the HPV regulates air supply at what pressure?",
+        "id": "LEAP1A_q11",
+        "question": "What is the bypass ratio and spool architecture of the CFM LEAP-1A?",
         "options": [
           {
-            "id": "ATA36_q11_opt1",
-            "text": "Between 8 and 36 PSI.",
+            "id": "LEAP1A_q11_opt1",
+            "text": "High bypass ratio of 11:1, dual-spool turbofan",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q11_opt2",
-            "text": "Between 45 and 75 PSI.",
+            "id": "LEAP1A_q11_opt2",
+            "text": "High bypass ratio of 6:1, triple-spool turbofan",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q11_opt3",
-            "text": "Between 100 and 120 PSI.",
+            "id": "LEAP1A_q11_opt3",
+            "text": "High bypass ratio of 12:1, geared single-spool turbofan",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ CFM56, van trích khí cao áp HPV điều tiết áp suất khí cấp trong dải từ 8 đến 36 PSI khi áp suất tầng IP chưa đủ."
+        "explanation": "Động cơ CFM LEAP-1A có kiến trúc 2 trục (dual-spool turbofan) với tỷ số đường vòng rất cao đạt mức 11:1 (so với khoảng 6,2:1 trên CFM56-5B)."
       },
       {
-        "id": "ATA36_q12",
-        "question": "For CFM56, how is the HPV forced to close?",
+        "id": "LEAP1A_q12",
+        "question": "What components are included in the LEAP-1A power plant installation?",
         "options": [
           {
-            "id": "ATA36_q12_opt1",
-            "text": "Via the sense line between the PRV and HPV.",
+            "id": "LEAP1A_q12_opt1",
+            "text": "The engine, engine inlet, exhaust, fan cowls and thrust reverser assemblies",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q12_opt2",
-            "text": "By an electric solenoid commanded directly by the FADEC.",
+            "id": "LEAP1A_q12_opt2",
+            "text": "The core engine module, the wing front spar, the pylon main front beam, and the center pedestal throttle levers",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q12_opt3",
-            "text": "By a mechanical linkage connected to the thrust lever.",
+            "id": "LEAP1A_q12_opt3",
+            "text": "The 18-blade fan, the 3-stage booster, the Accessory Gearbox (AGB), and the Starter Air Valve (SAV)",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ CFM56, khi van PRV đóng lại, tín hiệu áp suất khí nén truyền qua đường ống cảm nhận (sense line) nối giữa PRV và HPV sẽ cưỡng bức đóng van HPV theo."
+        "explanation": "Cụm lắp đặt động cơ (power plant installation) hoàn chỉnh của LEAP-1A bao gồm thân động cơ (engine), vỏ cửa hút khí (engine inlet), ống xả (exhaust), cửa vỏ quạt (fan cowls) và cụm vỏ đảo chiều lực đẩy (thrust reverser assemblies)."
       },
       {
-        "id": "ATA36_q13",
-        "question": "For CFM56, at what pressure does the OPV (Overpressure Valve) start to close?",
+        "id": "LEAP1A_q13",
+        "question": "At what clock positions are the two igniter plugs and the two ignition exciters installed?",
         "options": [
           {
-            "id": "ATA36_q13_opt1",
-            "text": "75 PSI.",
+            "id": "LEAP1A_q13_opt1",
+            "text": "Igniter plugs at 5 and 7 o'clock on the combustor case; ignition exciters at 6 o'clock on the HP compressor case",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q13_opt2",
-            "text": "36 PSI.",
+            "id": "LEAP1A_q13_opt2",
+            "text": "Igniter plugs at 3 and 9 o'clock on the turbine center frame; ignition exciters at 12 o'clock on the fan case",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q13_opt3",
-            "text": "42 PSI.",
+            "id": "LEAP1A_q13_opt3",
+            "text": "Igniter plugs at 6 o'clock on the HP compressor case; ignition exciters at 4 and 8 o'clock on the AGB",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ CFM56, van chống quá áp OPV (Overpressure Valve) lắp phía sau PRV sẽ bắt đầu đóng khi áp suất hạ lưu tăng tới 75 PSI để bảo vệ hệ thống khí nén khỏi quá áp."
+        "explanation": "Hai bugi đánh lửa (igniter plugs) lắp ở vị trí 5 giờ và 7 giờ trên vỏ buồng đốt (combustor case); hai hộp kích lửa (ignition exciters) lắp ở vị trí 6 giờ trên vỏ máy nén cao áp (HP compressor case)."
       },
       {
-        "id": "ATA36_q14",
-        "question": "For CFM56, the Fan Air Valve regulates fan flow to the precooler for bleed temperature regulation at what value?",
+        "id": "LEAP1A_q14",
+        "question": "What is the purpose of the LEAP-1A power plant drain system?",
         "options": [
           {
-            "id": "ATA36_q14_opt1",
-            "text": "200°C.",
+            "id": "LEAP1A_q14_opt1",
+            "text": "To provide a controlled leak path exit to the 6 o'clock position of the nacelle for hydraulic, oil and fuel systems",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q14_opt2",
-            "text": "120°C.",
+            "id": "LEAP1A_q14_opt2",
+            "text": "To scavenge hot lubrication oil from the C-sump and return it to the oil tank via the deaerator",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q14_opt3",
-            "text": "300°C.",
+            "id": "LEAP1A_q14_opt3",
+            "text": "To vent excess ram air from the 12 o'clock inlet cowl ventilation scoop into the core compartment",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ CFM56, van khí quạt FAV điều tiết lượng khí mát qua precooler để duy trì nhiệt độ khí trích đầu ra ổn định ở mức 200°C."
+        "explanation": "Hệ thống xả dẫn rò rỉ (drain system) của LEAP-1A gom và dẫn các chất lỏng rò rỉ từ hệ thống thủy lực, dầu bôi trơn và nhiên liệu thoát ra ngoài một cách có kiểm soát tại cột xả ở vị trí 6 giờ dưới bụng vỏ động cơ."
       },
       {
-        "id": "ATA36_q15",
-        "question": "For CFM56, how is the Fan Air Valve controlled?",
+        "id": "LEAP1A_q15",
+        "question": "What is the function of the ventilation scoop on the inlet cowl?",
         "options": [
           {
-            "id": "ATA36_q15_opt1",
-            "text": "Pneumatically controlled by the Control Thermostat (CT).",
+            "id": "LEAP1A_q15_opt1",
+            "text": "Provide ram air for fan compartment cooling",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q15_opt2",
-            "text": "Electrically driven by an AC motor controlled by the ELAC.",
+            "id": "LEAP1A_q15_opt2",
+            "text": "Supply cooling air directly to the EEC plenums",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q15_opt3",
-            "text": "Hydraulically actuated by the Green hydraulic system.",
+            "id": "LEAP1A_q15_opt3",
+            "text": "Vent excess sealing air from the A-sump overboard",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ CFM56, van khí quạt FAV được điều khiển hoàn toàn bằng khí nén bởi bộ ổn nhiệt điều khiển CT (Control Thermostat) cảm nhận nhiệt độ khí đầu ra precooler."
+        "explanation": "Cửa hút gió thông gió (ventilation scoop) trên vỏ cửa hút khí (inlet cowl) đón luồng khí động (ram air) đưa vào làm mát khoang vỏ quạt (fan compartment)."
       },
       {
-        "id": "ATA36_q16",
-        "question": "For LEAP, the PRV regulates bleed air at what pressure?",
+        "id": "LEAP1A_q16",
+        "question": "On which fan cowl door is the mechanical Cowl Loss Prevention (CLP) flag installed?",
         "options": [
           {
-            "id": "ATA36_q16_opt1",
-            "text": "42 ± 2 PSI.",
+            "id": "LEAP1A_q16_opt1",
+            "text": "On the left-hand Fan Cowl Door",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q16_opt2",
-            "text": "25 ± 2 PSI.",
+            "id": "LEAP1A_q16_opt2",
+            "text": "On the right-hand Fan Cowl Door",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q16_opt3",
-            "text": "75 ± 5 PSI.",
+            "id": "LEAP1A_q16_opt3",
+            "text": "On both the LH and RH Fan Cowl Doors",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ LEAP-1A (A320neo/A321neo), van điều áp PRV điều tiết áp suất khí trích động cơ ổn định ở mức 42 ± 2 PSI."
+        "explanation": "Cờ cảnh báo cơ khí chống rơi mở cửa vỏ quạt CLP (Cowl Loss Prevention flag — thò ra khi chốt chưa khóa) được lắp đặt trên cánh cửa vỏ quạt bên trái (left-hand Fan Cowl Door)."
       },
       {
-        "id": "ATA36_q17",
-        "question": "For LEAP, the HPV regulates air supply at what pressure?",
+        "id": "LEAP1A_q17",
+        "question": "What is the purpose of the HPC Variable Stator Vanes (VSVs), and how do they move with HPC speed?",
         "options": [
           {
-            "id": "ATA36_q17_opt1",
-            "text": "Between 18 and 65 PSI.",
+            "id": "LEAP1A_q17_opt1",
+            "text": "Direct air to the next higher HPC stage; Open as HPC rotor speed increases and tend to close as speed decreases",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q17_opt2",
-            "text": "Between 5 and 15 PSI.",
+            "id": "LEAP1A_q17_opt2",
+            "text": "Bypass booster discharge air into the fan airflow; Open at low N1 speeds and close as HPC speed increases",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q17_opt3",
-            "text": "Between 80 and 110 PSI.",
+            "id": "LEAP1A_q17_opt3",
+            "text": "Discharge 10th-stage HPC air into the turbine exhaust during acceleration; Close when HPC rotor speed increases",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên động cơ LEAP-1A, van trích khí cao áp HPV điều tiết áp suất khí cấp trong khoảng từ 18 đến 65 PSI."
+        "explanation": "Các tầng cánh tĩnh biến thiên VSV hướng luồng khí vào tầng HPC tiếp theo ở góc tới tối ưu; cánh VSV mở rộng dần khi tốc độ rô-to HPC tăng và khép dần lại khi tốc độ giảm để chống hiện tượng stall/surge."
       },
       {
-        "id": "ATA36_q18",
-        "question": "For LEAP, at what pressure does the OPV start to close?",
+        "id": "LEAP1A_q18",
+        "question": "What is the function of the Twin Annular Premixing Swirler (TAPS) fuel nozzles?",
         "options": [
           {
-            "id": "ATA36_q18_opt1",
-            "text": "75 PSI.",
+            "id": "LEAP1A_q18_opt1",
+            "text": "Introduce fuel to the combustion chamber and premix the fuel and air required for combustion",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q18_opt2",
-            "text": "50 PSI.",
+            "id": "LEAP1A_q18_opt2",
+            "text": "Meter servo fuel pressure for operating the HPC Variable Stator Vanes (VSVs) and Variable Bleed Valves (VBVs)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q18_opt3",
-            "text": "95 PSI.",
+            "id": "LEAP1A_q18_opt3",
+            "text": "Inject cooling air from the 7th-stage HPC directly onto the HPT stage 1 rotor blades during take-off",
             "isCorrect": false
           }
         ],
-        "explanation": "Tương tự CFM56, trên động cơ LEAP-1A van chống quá áp OPV bắt đầu đóng khi áp suất đạt ngưỡng 75 PSI để bảo vệ đường ống và thiết bị phía hạ lưu."
+        "explanation": "Vòi phun nhiên liệu kiểu xoáy trộn trước vòng kép TAPS (Twin Annular Premixing Swirler) vừa phun nhiên liệu vào buồng đốt vừa hòa trộn trước nhiên liệu với không khí nhằm đốt cháy hiệu quả và giảm phát thải NOx."
       },
       {
-        "id": "ATA36_q19",
-        "question": "Which BMC is the APU leak detection connected to?",
+        "id": "LEAP1A_q19",
+        "question": "How many fan blades does the LEAP-1A have?",
         "options": [
           {
-            "id": "ATA36_q19_opt1",
-            "text": "BMC 1 only.",
+            "id": "LEAP1A_q19_opt1",
+            "text": "18 wide-chord blades made of 3D woven composite material with a titanium leading edge",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q19_opt2",
-            "text": "BMC 2 only.",
+            "id": "LEAP1A_q19_opt2",
+            "text": "36 narrow-chord blades made of solid forged titanium alloy with nickel-plated tips",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q19_opt3",
-            "text": "Both BMC 1 and BMC 2 simultaneously.",
+            "id": "LEAP1A_q19_opt3",
+            "text": "24 hollow blades made of aluminum-lithium alloy with stainless steel leading edges",
             "isCorrect": false
           }
         ],
-        "explanation": "Vòng dây phát hiện rò rỉ ống dẫn khí APU (vòng đơn — single loop) chỉ kết nối trực tiếp về máy tính BMC 1."
+        "explanation": "Động cơ LEAP-1A chỉ dùng 18 lá quạt bản rộng (wide-chord) chế tạo bằng vật liệu composite sợi carbon dệt 3D kết hợp mép trước bọc titan (titanium leading edge) giúp giảm trọng lượng và tăng độ bền va đập."
       },
       {
-        "id": "ATA36_q20",
-        "question": "The APU bleed valve does NOT close with which leak signal?",
+        "id": "LEAP1A_q20",
+        "question": "Where are the Accessory Gearbox (AGB) and Transfer Gearbox (TGB) located on the LEAP-1A?",
         "options": [
           {
-            "id": "ATA36_q20_opt1",
-            "text": "Right wing leak.",
+            "id": "LEAP1A_q20_opt1",
+            "text": "On the fan frame at the 8 o'clock position (LH side)",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q20_opt2",
-            "text": "Left wing leak.",
+            "id": "LEAP1A_q20_opt2",
+            "text": "On the HP compressor case at the 4 o'clock position (RH side)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q20_opt3",
-            "text": "APU supply duct leak.",
+            "id": "LEAP1A_q20_opt3",
+            "text": "On the Turbine Rear Frame (TRF) at the 6 o'clock position",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi xảy ra rò rỉ ở cánh phải (Right wing leak), van thông khí ngang (crossbleed valve) tự động đóng để cô lập nhánh phải nên van APU bleed (nối ở nhánh trái) không đóng và vẫn cấp khí cho bên trái; còn rò rỉ cánh trái hoặc ống cấp APU sẽ làm đóng APU bleed valve."
+        "explanation": "Hộp số phụ kiện (AGB) và hộp số trung gian (TGB) trên LEAP-1A được bố trí gắn trên khung quạt (fan frame) ở vị trí 8 giờ (mặt bên trái động cơ - LH side)."
       },
       {
-        "id": "ATA36_q21",
-        "question": "On the A320/A321neo, the backup channel of BMC 1 can:",
+        "id": "LEAP1A_q21",
+        "question": "Which components exchange heat between oil and fuel on the LEAP-1A?",
         "options": [
           {
-            "id": "ATA36_q21_opt1",
-            "text": "Fully control the right engine bleed system.",
+            "id": "LEAP1A_q21_opt1",
+            "text": "Three FOHX: Main Heat Exchanger (MHX), IDG Fuel/Oil Heat Exchanger (IDGFOHX) and Servo Fuel Heater (SFH)",
             "isCorrect": true
           },
           {
-            "id": "ATA36_q21_opt2",
-            "text": "Only monitor the APU bleed valve without controlling engine bleed.",
+            "id": "LEAP1A_q21_opt2",
+            "text": "Two FOHX: Surface Air Cooling Oil Cooler (SACOC) and Main Heat Exchanger (MHX)",
             "isCorrect": false
           },
           {
-            "id": "ATA36_q21_opt3",
-            "text": "Automatically open the crossbleed valve during an engine fire.",
+            "id": "LEAP1A_q21_opt3",
+            "text": "Four FOHX: Main Heat Exchanger (MHX), IDG Fuel/Oil Heat Exchanger (IDGFOHX), Servo Fuel Heater (SFH) and the Fuel Return Valve (FRV)",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên dòng A320/A321neo, khi BMC 2 hỏng, kênh dự phòng (backup channel) của BMC 1 có thể đảm nhiệm điều khiển đầy đủ hệ thống khí trích của động cơ phải."
-      }
-    ]
-  },
-  {
-    "code": "ATA21",
-    "shortLabel": "ATA 21",
-    "label": "ATA 21: Air Conditioning",
-    "questions": [
-      {
-        "id": "ATA21_q1",
-        "question": "What action does the pack controller perform to regulate pack outlet temperature?",
-        "options": [
-          {
-            "id": "ATA21_q1_opt1",
-            "text": "It modulates the bypass valve and ram air inlet door.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q1_opt2",
-            "text": "It adjusts the outflow valve and the trim air pressure regulating valve.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q1_opt3",
-            "text": "It shuts off the flow control valve and opens the emergency ram air inlet flap.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Bộ điều khiển Pack (pack controller) điều chỉnh nhiệt độ khí đầu ra của Pack bằng cách điều tiết đồng thời độ mở của van nhánh tắt (bypass valve — pha thêm khí nóng) và cửa nạp khí động làm mát (ram air inlet door — tăng/giảm lượng gió mát qua bộ trao đổi nhiệt)."
-      },
-      {
-        "id": "ATA21_q2",
-        "question": "How does the zone controller regulate warmer temperature in a specific cabin zone?",
-        "options": [
-          {
-            "id": "ATA21_q2_opt1",
-            "text": "It opens the trim air valve to mix hot air with conditioned air.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q2_opt2",
-            "text": "It closes the pack bypass valve to increase cooling through the heat exchanger.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q2_opt3",
-            "text": "It increases the speed of the cabin recirculation fans in the mixer unit.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Để làm ấm một vùng cabin cụ thể, bộ điều khiển vùng (zone controller) ra lệnh mở van khí nóng bổ sung (trim air valve) của vùng đó để pha thêm khí trích nóng vào dòng khí lạnh từ mixer unit."
-      },
-      {
-        "id": "ATA21_q3",
-        "question": "Which component provides automatic control of the outflow valve during normal cabin pressurization operation?",
-        "options": [
-          {
-            "id": "ATA21_q3_opt1",
-            "text": "Two CPCs (Cabin Pressure Controllers), each operating one electric motor.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q3_opt2",
-            "text": "Two AEVCs (Avionics Equipment Ventilation Computers) operating in active/standby mode.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q3_opt3",
-            "text": "A single Cargo Ventilation Controller (CVC) connected to the third motor.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Trong chế độ điều áp tự động bình thường, van xả áp (outflow valve) do 2 bộ điều khiển áp suất cabin CPC (Cabin Pressure Controllers) đảm nhiệm, trong đó mỗi CPC điều khiển một mô-tơ điện riêng (1 hoạt động, 1 dự phòng và tự luân phiên theo từng chuyến bay)."
-      },
-      {
-        "id": "ATA21_q4",
-        "question": "What happens if both automatic pressurization systems fail in flight?",
-        "options": [
-          {
-            "id": "ATA21_q4_opt1",
-            "text": "The outflow valve can be controlled manually using the third motor.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q4_opt2",
-            "text": "The outflow valve automatically locks in the fully open position.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q4_opt3",
-            "text": "The safety device opens the emergency ram air inlet flap to depressurize the cabin.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Nếu cả hai hệ thống điều áp tự động (CPC 1 và CPC 2) cùng hỏng trong khi bay, phi công chuyển sang chế độ thủ công (MAN) để điều khiển trực tiếp van xả áp outflow valve thông qua mô-tơ điện thứ 3."
-      },
-      {
-        "id": "ATA21_q5",
-        "question": "What does the Avionics Equipment Ventilation Computer (AEVC) use to determine ventilation configuration?",
-        "options": [
-          {
-            "id": "ATA21_q5_opt1",
-            "text": "Fuselage skin temperature and flight/ground status.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q5_opt2",
-            "text": "Cabin differential pressure and pack outlet temperature.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q5_opt3",
-            "text": "Engine bleed pressure and crossbleed valve position.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Máy tính thông gió thiết bị điện tử AEVC (Avionics Equipment Ventilation Computer) xác định cấu hình thông gió (mở, đóng hay trung gian) dựa vào nhiệt độ vỏ thân máy bay (fuselage skin temperature) và trạng thái máy bay đang bay hay trên mặt đất (flight/ground status)."
-      },
-      {
-        "id": "ATA21_q6",
-        "question": "What occurs in the closed-circuit configuration of the avionics ventilation system?",
-        "options": [
-          {
-            "id": "ATA21_q6_opt1",
-            "text": "The skin valves close and air is cooled through the skin heat exchanger.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q6_opt2",
-            "text": "The skin valves open fully to vent hot avionics air directly overboard.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q6_opt3",
-            "text": "The extract fan shuts off and conditioned air is supplied directly from Pack 2.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Ở cấu hình mạch kín (closed-circuit — thường khi đang bay hoặc nhiệt độ vỏ thân thấp), các van vỏ (skin inlet và extract valves) đóng lại, luồng khí nóng từ khoang thiết bị điện tử được tuần hoàn và làm mát thông qua bộ trao đổi nhiệt vỏ thân (skin heat exchanger)."
-      },
-      {
-        "id": "ATA21_q7",
-        "question": "How many motors does the outflow valve have?",
-        "options": [
-          {
-            "id": "ATA21_q7_opt1",
-            "text": "Three (3) motors.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q7_opt2",
-            "text": "Two (2) motors.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q7_opt3",
-            "text": "Four (4) motors.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Van xả áp cabin (outflow valve) trên A320/A321 được trang bị tổng cộng 3 mô-tơ điện độc lập: 2 mô-tơ cho điều khiển tự động (từ CPC 1 và CPC 2) và 1 mô-tơ cho điều khiển thủ công (MAN)."
-      },
-      {
-        "id": "ATA21_q8",
-        "question": "At which cabin altitude does the safety device in the outflow valve close the valve?",
-        "options": [
-          {
-            "id": "ATA21_q8_opt1",
-            "text": "15,000 ft.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q8_opt2",
-            "text": "10,000 ft.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q8_opt3",
-            "text": "25,000 ft.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Cơ cấu an toàn tích hợp trên van xả áp (outflow valve) sẽ tự động đóng kín van khi độ cao áp suất cabin đạt ngưỡng 15.000 ft nhằm ngăn cabin tiếp tục mất áp suất quá giới hạn an toàn."
-      },
-      {
-        "id": "ATA21_q9",
-        "question": "What controls the extract fan and isolation valves for cargo compartment ventilation?",
-        "options": [
-          {
-            "id": "ATA21_q9_opt1",
-            "text": "Cargo Ventilation Controller (CVC).",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q9_opt2",
-            "text": "Cabin Pressure Controller (CPC).",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q9_opt3",
-            "text": "Air Conditioning System Controller (ACSC).",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Bộ điều khiển thông gió khoang hàng CVC (Cargo Ventilation Controller) có nhiệm vụ điều khiển quạt hút (extract fan) và các van cô lập (isolation valves) của hệ thống thông gió khoang hàng."
-      },
-      {
-        "id": "ATA21_q10",
-        "question": "Why is it not possible to cool the cargo compartment directly during flight?",
-        "options": [
-          {
-            "id": "ATA21_q10_opt1",
-            "text": "There is no direct air conditioning supply to the cargo compartment.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q10_opt2",
-            "text": "The cargo isolation valves automatically lock closed above 10,000 ft.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q10_opt3",
-            "text": "The extract fan only operates when the aircraft is on the ground.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Không thể làm lạnh trực tiếp khoang hàng trong khi bay vì khoang hàng không có đường cấp khí điều hòa trực tiếp từ Pack (chỉ hút khí từ khu vực cabin thông qua hệ thống thông gió tuần hoàn và quạt hút, hoặc sấy ấm bằng trim air nếu có tùy chọn)."
-      },
-      {
-        "id": "ATA21_q11",
-        "question": "What quantity of cabin air is mixed with the conditioned air from the packs in the mixer unit?",
-        "options": [
-          {
-            "id": "ATA21_q11_opt1",
-            "text": "37% to 51%.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q11_opt2",
-            "text": "10% to 20%.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q11_opt3",
-            "text": "75% to 85%.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Tại buồng trộn (mixer unit), khoảng 37% đến 51% không khí tuần hoàn lọc sạch từ cabin (qua quạt recirculation) được trộn với không khí tươi đã làm lạnh từ các Pack trước khi phân phối lại vào khoang hành khách."
-      },
-      {
-        "id": "ATA21_q12",
-        "question": "What happens to the FCV (Flow Control Valve) during engine start when the crossbleed valve is open?",
-        "options": [
-          {
-            "id": "ATA21_q12_opt1",
-            "text": "It automatically closes and reopens 30 seconds after engine start.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q12_opt2",
-            "text": "It modulates to maximum flow and locks open until takeoff.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q12_opt3",
-            "text": "It remains open and transfers pressure regulation to the trim air valve.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Khi khởi động động cơ trong lúc van thông khí ngang (crossbleed valve) đang mở, van điều khiển lưu lượng Pack (FCV) tự động đóng lại để ưu tiên toàn bộ áp suất khí nén cho khởi động động cơ và tự mở lại sau 30 giây kể từ khi động cơ khởi động xong."
-      },
-      {
-        "id": "ATA21_q13",
-        "question": "How do the ram air inlet flap and bypass valve operate to increase cooling?",
-        "options": [
-          {
-            "id": "ATA21_q13_opt1",
-            "text": "The ram air inlet flap opens more and the bypass valve closes more.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q13_opt2",
-            "text": "The ram air inlet flap closes more and the bypass valve opens more.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q13_opt3",
-            "text": "Both the ram air inlet flap and the bypass valve close completely.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Để tăng hiệu quả làm mát tại Pack, cửa nạp gió làm mát (ram air inlet flap) mở rộng thêm để tăng lưu lượng gió qua các bộ trao đổi nhiệt, đồng thời van nhánh tắt (bypass valve) đóng bớt lại để giảm lượng khí nóng pha vào đầu ra."
-      },
-      {
-        "id": "ATA21_q14",
-        "question": "In case of complete pack controller failure, which component controls the pack outlet temperature at 15°C?",
-        "options": [
-          {
-            "id": "ATA21_q14_opt1",
-            "text": "Anti-ice valve.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q14_opt2",
-            "text": "Trim air pressure regulating valve.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q14_opt3",
-            "text": "Emergency ram air inlet flap.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Khi bộ điều khiển Pack (pack controller) hỏng hoàn toàn, van chống đóng băng khí nén (anti-ice valve) hoạt động ở chế độ dự phòng cơ khí–khí nén để duy trì nhiệt độ khí đầu ra của Pack ở mức xấp xỉ 15°C."
-      },
-      {
-        "id": "ATA21_q15",
-        "question": "In which condition does the FCV automatically close due to internal system protection logic?",
-        "options": [
-          {
-            "id": "ATA21_q15_opt1",
-            "text": "Compressor overheat and low bleed pressure.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q15_opt2",
-            "text": "High cabin altitude and closed outflow valve.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q15_opt3",
-            "text": "Recirculation fan failure and high mixer unit temperature.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Theo logic bảo vệ nội tại, van điều khiển lưu lượng Pack (FCV) tự động đóng lại khi xảy ra quá nhiệt máy nén (compressor overheat) hoặc khi áp suất khí trích đầu vào thấp (low bleed pressure — tránh dòng ngược hoặc mất ổn định)."
-      },
-      {
-        "id": "ATA21_q16",
-        "question": "How does the bypass valve regulate the pack discharge temperature?",
-        "options": [
-          {
-            "id": "ATA21_q16_opt1",
-            "text": "By adding hot bleed air to the pack outlet under pack controller control.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q16_opt2",
-            "text": "By increasing ram air flow through the primary heat exchanger.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q16_opt3",
-            "text": "By venting excess cold air from the turbine outlet overboard.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Van nhánh tắt (bypass valve) điều chỉnh nhiệt độ khí đầu ra của Pack dưới sự điều khiển của pack controller bằng cách dẫn pha thêm một lượng khí trích nóng đi tắt qua máy lạnh tua-bin trực tiếp vào đường đầu ra Pack."
-      },
-      {
-        "id": "ATA21_q17",
-        "question": "Why is a mixer unit flap installed in the air conditioning system?",
-        "options": [
-          {
-            "id": "ATA21_q17_opt1",
-            "text": "To ensure sufficient cockpit airflow when Pack 1 is not operating.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q17_opt2",
-            "text": "To prevent cabin air from flowing back into the cargo compartment.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q17_opt3",
-            "text": "To isolate Pack 2 from the aft cabin zones during single-pack operation.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Cánh chặn bên trong buồng trộn (mixer unit flap) có tác dụng ngăn dòng khí chảy ngược và đảm bảo buồng lái vẫn nhận đủ lưu lượng khí điều hòa từ Pack 2 trong trường hợp Pack 1 ngừng hoạt động."
-      },
-      {
-        "id": "ATA21_q18",
-        "question": "The trim air pressure regulating valve regulates the pressure of the air supplied to the trim air valves to:",
-        "options": [
-          {
-            "id": "ATA21_q18_opt1",
-            "text": "4 PSI above cabin pressure.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q18_opt2",
-            "text": "15 PSI above ambient pressure.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q18_opt3",
-            "text": "42 PSI below engine bleed pressure.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Van điều áp khí trim (trim air pressure regulating valve) duy trì áp suất đường khí nóng cấp cho các van trim air ở mức cao hơn áp suất cabin 4 PSI (4 PSI above cabin pressure) để đảm bảo pha trộn ổn định."
-      },
-      {
-        "id": "ATA21_q19",
-        "question": "Under which condition does the emergency ram air inlet flap open when the RAM AIR pushbutton is selected ON?",
-        "options": [
-          {
-            "id": "ATA21_q19_opt1",
-            "text": "When the DITCHING switch is not selected and both packs are lost.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q19_opt2",
-            "text": "Whenever the aircraft climbs above 25,000 ft with one pack operating.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q19_opt3",
-            "text": "Automatically when the crossbleed valve is selected OPEN on the ground.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Khi tổ lái nhấn nút RAM AIR sang ON, cửa nạp khí động khẩn cấp (emergency ram air inlet flap) sẽ mở ra với điều kiện nút DITCHING không được chọn (để tránh nước tràn vào khi hạ cánh trên mặt nước) và cả hai Pack đều mất (phục vụ thông gió khẩn cấp hoặc xả khói)."
-      },
-      {
-        "id": "ATA21_q20",
-        "question": "For the enhanced system, what does the Air Conditioning System Controller (ACSC) do if the pack compressor outlet temperature exceeds 215°C?",
-        "options": [
-          {
-            "id": "ATA21_q20_opt1",
-            "text": "It starts to reduce flow by regulating the FCV.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q20_opt2",
-            "text": "It immediately closes the bypass valve and opens the emergency ram air flap.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q20_opt3",
-            "text": "It shuts down the affected pack permanently until reset on the ground.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Trên hệ thống điều hòa nâng cao (Enhanced — dùng ACSC), nếu nhiệt độ đầu ra máy nén của Pack vượt quá 215°C, máy tính ACSC sẽ bắt đầu giảm lưu lượng khí vào bằng cách điều tiết đóng bớt van FCV để hạ nhiệt."
-      },
-      {
-        "id": "ATA21_q21",
-        "question": "For the enhanced system, what condition activates the backup mode of the FCV?",
-        "options": [
-          {
-            "id": "ATA21_q21_opt1",
-            "text": "When solenoid 2 is energized by the ACSC and pressure regulation is needed.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q21_opt2",
-            "text": "When both pack controllers fail and the anti-ice valve is fully open.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q21_opt3",
-            "text": "When the crossbleed valve closes during single-pack operation on the ground.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Trên hệ thống điều hòa nâng cao (Enhanced), chế độ dự phòng (backup mode) của van FCV được kích hoạt khi ACSC cấp điện cho cuộn dây điện từ số 2 (solenoid 2) và hệ thống cần thực hiện điều áp dự phòng."
-      },
-      {
-        "id": "ATA21_q22",
-        "question": "How is the temperature of the mixer unit monitored and transmitted to the Air Conditioning System Controller (ACSC)?",
-        "options": [
-          {
-            "id": "ATA21_q22_opt1",
-            "text": "By two sensors with dual thermistors, each connected to different lanes of the ACSC.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q22_opt2",
-            "text": "By a single pneumatic thermostat connected directly to the pack bypass valve.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q22_opt3",
-            "text": "By three thermocouples mounted at the cabin recirculation fan outlets.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Nhiệt độ bên trong buồng trộn (mixer unit) được giám sát và truyền về ACSC bằng 2 cảm biến có nhiệt điện trở kép (dual thermistors), trong đó mỗi nhiệt điện trở kết nối tới các kênh (lanes) khác nhau của ACSC để đảm bảo dự phòng."
-      },
-      {
-        "id": "ATA21_q23",
-        "question": "What is the function of the MAN part of CPC 1?",
-        "options": [
-          {
-            "id": "ATA21_q23_opt1",
-            "text": "To receive feedback signal from motor 3 of the outflow valve.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q23_opt2",
-            "text": "To automatically modulate the trim air pressure regulating valve in flight.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q23_opt3",
-            "text": "To supply backup electrical power to the Cargo Ventilation Controller (CVC).",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Phần thủ công (MAN part) tích hợp bên trong CPC 1 đóng vai trò nhận tín hiệu phản hồi vị trí từ mô-tơ số 3 của van xả áp (outflow valve) để hiển thị vị trí van lên trang ECAM CAB PRESS khi vận hành chế độ tay."
-      },
-      {
-        "id": "ATA21_q24",
-        "question": "Where is the smoke detector of the avionics equipment ventilation system installed?",
-        "options": [
-          {
-            "id": "ATA21_q24_opt1",
-            "text": "Upstream of the extract fan.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA21_q24_opt2",
-            "text": "Downstream of the skin heat exchanger.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA21_q24_opt3",
-            "text": "Inside the aft cargo compartment exhaust duct.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Cảm biến phát hiện khói (smoke detector) của hệ thống thông gió thiết bị điện tử được lắp ở phía thượng nguồn của quạt hút (upstream of the extract fan) nhằm phát hiện kịp thời khói hút ra từ khoang thiết bị điện tử."
-      }
-    ]
-  },
-  {
-    "code": "ATA47",
-    "shortLabel": "ATA 47",
-    "label": "ATA 47: Inert Gas System",
-    "questions": [
-      {
-        "id": "ATA47_q1",
-        "question": "Which component is responsible for reducing ozone content in bleed air before it reaches the IGGS?",
-        "options": [
-          {
-            "id": "ATA47_q1_opt1",
-            "text": "Ozone converter.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q1_opt2",
-            "text": "Dual Ultra Filter.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q1_opt3",
-            "text": "Air Separation Module (ASM).",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Bộ chuyển đổi ôzôn (Ozone converter) lắp trên đường khí trích có nhiệm vụ phân hủy và làm giảm nồng độ khí ôzôn trong khí nén trước khi khí đi vào hệ thống tạo khí trơ IGGS (nhằm bảo vệ màng sợi rỗng của ASM khỏi bị lão hóa do ôzôn)."
-      },
-      {
-        "id": "ATA47_q2",
-        "question": "What is the function of the bypass valve in the CSAS (Conditioned Service Air System)?",
-        "options": [
-          {
-            "id": "ATA47_q2_opt1",
-            "text": "Add hot air downstream of the heat exchanger for temperature control.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q2_opt2",
-            "text": "Divert excess nitrogen-enriched air directly into the center wing tank.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q2_opt3",
-            "text": "Shut off engine bleed air supply when the aircraft is on the ground.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Trong hệ thống khí dịch vụ điều hòa CSAS (Conditioned Service Air System), van nhánh tắt (bypass valve) pha thêm khí nóng vào phía sau bộ trao đổi nhiệt (heat exchanger) để điều chỉnh chính xác nhiệt độ khí cấp cho IGGS."
-      },
-      {
-        "id": "ATA47_q3",
-        "question": "What temperature does the Temperature Control Module (TCM) control the air supplied to the IGGS to?",
-        "options": [
-          {
-            "id": "ATA47_q3_opt1",
-            "text": "60°C.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q3_opt2",
-            "text": "120°C.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q3_opt3",
-            "text": "200°C.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Mô-đun điều khiển nhiệt độ TCM (Temperature Control Module) điều tiết nhiệt độ luồng khí trích cấp vào hệ thống tạo khí trơ IGGS duy trì ổn định ở mức 60°C (mức nhiệt độ tối ưu cho hiệu suất tách khí của ASM)."
-      },
-      {
-        "id": "ATA47_q4",
-        "question": "Where is the CSAS system physically installed on the aircraft?",
-        "options": [
-          {
-            "id": "ATA47_q4_opt1",
-            "text": "Left side (LH side of the aircraft).",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q4_opt2",
-            "text": "Right side (RH side of the aircraft).",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q4_opt3",
-            "text": "Aft cargo compartment ceiling.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Hệ thống khí dịch vụ điều hòa CSAS được lắp đặt vật lý ở phía bên trái thân máy bay (LH side of the aircraft — khu vực khoang điều hòa/bụng cánh trái)."
-      },
-      {
-        "id": "ATA47_q5",
-        "question": "Why must personnel avoid working in confined spaces when FTIS is supplying NEA?",
-        "options": [
-          {
-            "id": "ATA47_q5_opt1",
-            "text": "NEA has low oxygen content and can cause asphyxiation.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q5_opt2",
-            "text": "NEA is highly pressurized and causes immediate thermal burns.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q5_opt3",
-            "text": "NEA contains toxic ozone gas discharged from the ASM.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Khí giàu nitơ NEA (Nitrogen Enriched Air) do FTIS cấp vào thùng nhiên liệu có hàm lượng ôxy rất thấp; do đó nhân viên kỹ thuật phải tránh làm việc trong không gian kín khi hệ thống đang cấp NEA vì nguy cơ ngạt thở (asphyxiation) rất cao."
-      },
-      {
-        "id": "ATA47_q6",
-        "question": "When does the Fuel Tank Inerting System (FTIS) operate?",
-        "options": [
-          {
-            "id": "ATA47_q6_opt1",
-            "text": "In flight when bleed air is supplied.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q6_opt2",
-            "text": "Only on the ground during refueling operations.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q6_opt3",
-            "text": "Continuously from engine start until engine shutdown, both on ground and in flight.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Hệ thống làm trơ thùng nhiên liệu FTIS (Fuel Tank Inerting System) hoạt động tự động trong khi bay (in flight) bất cứ khi nào có nguồn khí trích động cơ (bleed air) được cung cấp."
-      },
-      {
-        "id": "ATA47_q7",
-        "question": "What is the purpose of the Dual Ultra Filter in the IGGS system?",
-        "options": [
-          {
-            "id": "ATA47_q7_opt1",
-            "text": "To clean bleed air before it enters the ASM (Air Separation Module).",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q7_opt2",
-            "text": "To separate oxygen from nitrogen molecules using hollow fiber membranes.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q7_opt3",
-            "text": "To cool down the conditioned service air before entering the heat exchanger.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Bộ lọc siêu mịn kép Dual Ultra Filter nằm trong IGGS dùng để lọc sạch bụi bẩn, hơi ẩm và tạp chất dầu khỏi luồng khí trích trước khi khí đi vào mô-đun tách khí ASM (Air Separation Module) để tránh làm tắc hoặc hỏng màng lọc sợi."
+        "explanation": "Động cơ LEAP-1A có 3 bộ trao đổi nhiệt nhiên liệu–dầu (FOHX): Bộ trao đổi nhiệt chính (MHX), Bộ trao đổi nhiệt dầu IDG (IDGFOHX) và Bộ gia nhiệt nhiên liệu servo (SFH)."
       },
       {
-        "id": "ATA47_q8",
-        "question": "The IGGS isolation valve closes if ASM pressure is less than:",
+        "id": "LEAP1A_q22",
+        "question": "Where is the Low Pressure Shut-Off Valve (LPSOV) installed, and how is it operated?",
         "options": [
           {
-            "id": "ATA47_q8_opt1",
-            "text": "15 PSI.",
+            "id": "LEAP1A_q22_opt1",
+            "text": "Installed on the wing tank front spar in the fuel supply line; controlled by a dual electrical motor and opens when engine MASTER lever is ON",
             "isCorrect": true
           },
           {
-            "id": "ATA47_q8_opt2",
-            "text": "42 PSI.",
+            "id": "LEAP1A_q22_opt2",
+            "text": "Installed above the Accessory Gearbox (AGB) on the LH fan case; hydraulically operated by servo fuel from the SCU/SVA when N2 exceeds 8%",
             "isCorrect": false
           },
           {
-            "id": "ATA47_q8_opt3",
-            "text": "75 PSI.",
+            "id": "LEAP1A_q22_opt3",
+            "text": "Installed inside the Fuel Metering Unit (FMU); operated by the EEC active channel via the Engine Over Speed (EOS) torque motor",
             "isCorrect": false
           }
         ],
-        "explanation": "Van cô lập IGGS (IGGS isolation valve) tự động đóng lại nếu áp suất tại mô-đun tách khí ASM giảm xuống dưới 15 PSI (nhằm ngăn hơi nhiên liệu chảy ngược từ thùng nhiên liệu về hệ thống khí trơ)."
+        "explanation": "Van khóa nhiên liệu thấp áp LPSOV lắp tại xà trước thùng nhiên liệu cánh (wing tank front spar) trên đường cấp nhiên liệu, dẫn động bằng mô-tơ điện kép và mở ra khi gạt cần ENG MASTER sang ON."
       },
       {
-        "id": "ATA47_q9",
-        "question": "What does the oxygen sensor downstream of the ASM monitor during IGGS operation?",
+        "id": "LEAP1A_q23",
+        "question": "How and where are the two EEC units and the PSS box mounted?",
         "options": [
           {
-            "id": "ATA47_q9_opt1",
-            "text": "Oxygen concentration and pressure of NEA (Nitrogen Enriched Air).",
+            "id": "LEAP1A_q23_opt1",
+            "text": "Soft-mounted using vibration isolators on brackets attached to the engine RH fan case",
             "isCorrect": true
           },
           {
-            "id": "ATA47_q9_opt2",
-            "text": "Temperature and flow rate of the Oxygen Enriched Air (OEA).",
+            "id": "LEAP1A_q23_opt2",
+            "text": "Rigidly bolted directly to the Accessory Gearbox (AGB) on the LH fan case at the 8 o'clock position",
             "isCorrect": false
           },
           {
-            "id": "ATA47_q9_opt3",
-            "text": "Differential pressure across the Dual Ultra Filter.",
+            "id": "LEAP1A_q23_opt3",
+            "text": "Mounted inside the aircraft avionics bay (80VU) alongside Engine Interface Units (EIU 1 and EIU 2)",
             "isCorrect": false
           }
         ],
-        "explanation": "Cảm biến ôxy (oxygen sensor) lắp phía hạ lưu của ASM giám sát liên tục nồng độ ôxy và áp suất của dòng khí giàu nitơ NEA (Nitrogen Enriched Air) trước khi cấp vào thùng nhiên liệu trung tâm."
+        "explanation": "Hai khối điều khiển động cơ điện tử EEC và hộp cảm biến áp suất PSS được gắn giảm rung (soft-mounted) qua các đệm cách ly rung động trên giá đỡ gắn vào mặt bên phải vỏ quạt (RH fan case)."
       },
       {
-        "id": "ATA47_q10",
-        "question": "What happens to the Oxygen Enriched Air (OEA) generated by the ASM?",
+        "id": "LEAP1A_q24",
+        "question": "What are the roles of the active and standby EEC channels?",
         "options": [
           {
-            "id": "ATA47_q10_opt1",
-            "text": "Discharged overboard to the atmosphere.",
+            "id": "LEAP1A_q24_opt1",
+            "text": "Only one EEC at a time operates the engine valves, actuators and solenoids, while the other channel remains \"standby\"",
             "isCorrect": true
           },
           {
-            "id": "ATA47_q10_opt2",
-            "text": "Routed into the cabin air conditioning mixer unit.",
+            "id": "LEAP1A_q24_opt2",
+            "text": "EEC A exclusively controls the fuel and ignition systems, while EEC B simultaneously controls the compressor airflow valves and thrust reverser",
             "isCorrect": false
           },
           {
-            "id": "ATA47_q10_opt3",
-            "text": "Stored in a pressurized bottle for emergency crew oxygen.",
+            "id": "LEAP1A_q24_opt3",
+            "text": "Both EEC A and EEC B drive the engine valves and actuators simultaneously at all times to share the electrical load",
             "isCorrect": false
           }
         ],
-        "explanation": "Dòng khí giàu ôxy OEA (Oxygen Enriched Air) được tách ra như sản phẩm phụ từ mô-đun ASM sẽ được xả thẳng ra ngoài khí quyển (discharged overboard)."
+        "explanation": "Trong hai kênh EEC (EEC A và EEC B), tại mỗi thời điểm chỉ có một kênh hoạt động (active) trực tiếp điều khiển các van, bộ chấp hành và cuộn dây điện từ, còn kênh kia ở chế độ dự phòng nóng (standby)."
       },
       {
-        "id": "ATA47_q11",
-        "question": "What is the main function of the Air Separation Module (ASM) in the IGGS?",
+        "id": "LEAP1A_q25",
+        "question": "How are starting igniters A and B electrically supplied?",
         "options": [
           {
-            "id": "ATA47_q11_opt1",
-            "text": "To separate oxygen and nitrogen (remove oxygen from bleed air).",
+            "id": "LEAP1A_q25_opt1",
+            "text": "Independently supplied with 115V AC: Igniter A from the Essential bus, and Igniter B from the Normal bus",
             "isCorrect": true
           },
           {
-            "id": "ATA47_q11_opt2",
-            "text": "To compress ram air before mixing it with engine bleed air.",
+            "id": "LEAP1A_q25_opt2",
+            "text": "Both igniters are supplied with 28V DC from the Permanent Magnet Alternator (PMA) once N2 exceeds 8%",
             "isCorrect": false
           },
           {
-            "id": "ATA47_q11_opt3",
-            "text": "To neutralize ozone and moisture from the fuel tank vent system.",
+            "id": "LEAP1A_q25_opt3",
+            "text": "Both igniters are supplied simultaneously from the 115V AC Essential bus through a single external relay",
             "isCorrect": false
           }
         ],
-        "explanation": "Chức năng chính của mô-đun tách khí ASM (Air Separation Module) trong IGGS là tách riêng ôxy và nitơ (loại bỏ phần lớn ôxy khỏi khí trích) để tạo ra khí giàu nitơ NEA giảm nguy cơ cháy nổ trong thùng nhiên liệu."
+        "explanation": "Hai kênh đánh lửa A và B được cấp nguồn 115V AC độc lập nhau: bộ đánh lửa A lấy nguồn từ thanh cái thiết yếu (Essential bus), còn bộ đánh lửa B lấy nguồn từ thanh cái bình thường (Normal bus)."
       },
-      {
-        "id": "ATA47_q12",
-        "question": "Air Separation Module (ASM):",
-        "options": [
-          {
-            "id": "ATA47_q12_opt1",
-            "text": "Has thousands of very small diameter hollow fiber tubes to divide NEA and OEA streams.",
-            "isCorrect": true
-          },
-          {
-            "id": "ATA47_q12_opt2",
-            "text": "Uses a rotating centrifugal impeller to separate gases by molecular weight.",
-            "isCorrect": false
-          },
-          {
-            "id": "ATA47_q12_opt3",
-            "text": "Contains a chemical catalyst bed that burns off oxygen using fuel vapor.",
-            "isCorrect": false
-          }
-        ],
-        "explanation": "Bên trong mô-đun tách khí ASM chứa hàng nghìn ống màng sợi rỗng đường kính siêu nhỏ (hollow fiber tubes); các phân tử ôxy thẩm thấu nhanh qua thành sợi tạo thành dòng OEA xả ra ngoài, còn nitơ đi dọc lõi sợi thành dòng NEA."
-      }
-    ]
-  },
-  {
-    "code": "ATA38",
-    "shortLabel": "ATA 38",
-    "label": "ATA 38: Water / Waste",
-    "questions": [
       {
-        "id": "ATA38_q1",
-        "question": "What is the capacity of the potable water tank on the A320 family?",
+        "id": "LEAP1A_q26",
+        "question": "What valve malfunction causes the FADEC to abort an automatic start?",
         "options": [
           {
-            "id": "ATA38_q1_opt1",
-            "text": "200 liters.",
+            "id": "LEAP1A_q26_opt1",
+            "text": "High Pressure Fuel Shut-Off Valve (HPSOV) failure",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q1_opt2",
-            "text": "100 liters.",
+            "id": "LEAP1A_q26_opt2",
+            "text": "Transient Bleed Valve (TBV) failure",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q1_opt3",
-            "text": "350 liters.",
+            "id": "LEAP1A_q26_opt3",
+            "text": "Fuel Return Valve (FRV) failure",
             "isCorrect": false
           }
         ],
-        "explanation": "Bình chứa nước sạch (potable water tank) tiêu chuẩn trên dòng máy bay Airbus A320 Family có dung tích 200 lít."
+        "explanation": "Khi xảy ra lỗi ở van khóa nhiên liệu cao áp HPSOV (High Pressure Fuel Shut-Off Valve), hệ thống FADEC sẽ tự động hủy bỏ (abort) quy trình khởi động tự động để đảm bảo an toàn."
       },
       {
-        "id": "ATA38_q2",
-        "question": "Where is the potable water tank installed on the A320?",
+        "id": "LEAP1A_q27",
+        "question": "Which component is used by the EECs to monitor Starter Air Valve (SAV) operation?",
         "options": [
           {
-            "id": "ATA38_q2_opt1",
-            "text": "Aft of the forward cargo compartment.",
+            "id": "LEAP1A_q27_opt1",
+            "text": "A dual pressure sensor",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q2_opt2",
-            "text": "Forward of the forward cargo compartment.",
+            "id": "LEAP1A_q27_opt2",
+            "text": "A dual channel Rotary Variable Differential Transducer (RVDT)",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q2_opt3",
-            "text": "Inside the unpressurized tail cone behind the aft pressure bulkhead.",
+            "id": "LEAP1A_q27_opt3",
+            "text": "A single channel Linear Variable Differential Transducer (LVDT)",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên máy bay A320, bình chứa nước sạch được lắp đặt ở phía sau khoang hàng trước (aft of the forward cargo compartment)."
+        "explanation": "Các khối EEC sử dụng một cảm biến áp suất kép (dual pressure sensor) lắp phía hạ lưu van khởi động khí nén SAV (Starter Air Valve) để giám sát trạng thái đóng/mở và hoạt động của van."
       },
       {
-        "id": "ATA38_q3",
-        "question": "Where is the potable water tank installed on the A321?",
+        "id": "LEAP1A_q28",
+        "question": "What is the effect of pressurizing the head chambers of the VBV actuator pistons?",
         "options": [
           {
-            "id": "ATA38_q3_opt1",
-            "text": "On the LH side, rear of the aft cargo compartment.",
+            "id": "LEAP1A_q28_opt1",
+            "text": "The rods extend and the VBV doors open intrusively into the primary airflow to bypass part of the booster discharge via VBV ducts into the fan airflow",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q3_opt2",
-            "text": "On the RH side, forward of the forward cargo compartment.",
+            "id": "LEAP1A_q28_opt2",
+            "text": "The rods retract and the VBV doors close flush against the fan frame, directing 100% of the booster discharge into the HPC",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q3_opt3",
-            "text": "Directly beneath the forward galley floor in the avionics bay.",
+            "id": "LEAP1A_q28_opt3",
+            "text": "The rods extend to open the Start Bleed/Booster Anti-Ice Valve (SB/BAIV), venting 7th-stage HPC air to the flow splitter leading edge",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên máy bay A321 (thân dài hơn và bố trí khoang hàng khác), bình chứa nước sạch được lắp ở phía bên trái (LH side), phía sau khoang hàng sau (rear of the aft cargo compartment)."
+        "explanation": "Khi cấp áp suất vào khoang đầu piston (head chambers) của bộ chấp hành VBV, cần piston đẩy duỗi ra làm mở các cửa VBV thò vào luồng khí chính để trích bớt khí đầu ra booster qua ống dẫn VBV sang luồng khí quạt."
       },
       {
-        "id": "ATA38_q4",
-        "question": "How is the potable water system pressurized?",
+        "id": "LEAP1A_q29",
+        "question": "What is the Autothrust (A/THR) status in the middle throttle range (0° to 35° TLA)?",
         "options": [
           {
-            "id": "ATA38_q4_opt1",
-            "text": "By bleed air pressure or a ground pressure connection, with an optional air compressor depending on configuration.",
+            "id": "LEAP1A_q29_opt1",
+            "text": "The A/THR function can be active if engaged; MAX CLIMB (25° TLA), MAX CONTINUOUS (35° TLA)",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q4_opt2",
-            "text": "By an electric submersible water pump installed inside the potable water tank.",
+            "id": "LEAP1A_q29_opt2",
+            "text": "The A/THR function is permanently locked out between 0° and 35° TLA and can only activate above 35° TLA",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q4_opt3",
-            "text": "By cabin differential pressure acting directly on a flexible tank bladder.",
+            "id": "LEAP1A_q29_opt3",
+            "text": "The A/THR function automatically engages and commands TOGA thrust whenever the throttle levers are placed between 0° and 35° TLA",
             "isCorrect": false
           }
         ],
-        "explanation": "Hệ thống nước sạch được tạo áp bằng khí trích từ hệ thống khí nén (bleed air) hoặc từ nguồn khí nén mặt đất qua đầu nối dịch vụ; tùy cấu hình tàu bay có thể lắp thêm máy nén khí phụ trợ (optional air compressor)."
+        "explanation": "Trong dải hành trình giữa của cần ga từ 0° đến 35° TLA, chức năng tự động điều chỉnh lực đẩy A/THR có thể ở trạng thái hoạt động (active) nếu đã kích hoạt; trong đó nấc MAX CLIMB ở 25° TLA và MAX CONTINUOUS ở 35° TLA."
       },
       {
-        "id": "ATA38_q5",
-        "question": "What is the function of the manual shut-off valve at each lavatory?",
+        "id": "LEAP1A_q30",
+        "question": "What are the main thrust monitoring parameter and main thrust demand parameter?",
         "options": [
           {
-            "id": "ATA38_q5_opt1",
-            "text": "To isolate the lavatory from the potable water distribution system, such as in the event of a local leak.",
+            "id": "LEAP1A_q30_opt1",
+            "text": "Main thrust monitoring parameter: N1 speed (LP shaft); main thrust demand parameter: engine Fuel Flow (FF)",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q5_opt2",
-            "text": "To regulate the water heater temperature between 45°C and 51.7°C.",
+            "id": "LEAP1A_q30_opt2",
+            "text": "Main thrust monitoring parameter: Exhaust Gas Temperature (EGT); main thrust demand parameter: N2 speed (HP shaft)",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q5_opt3",
-            "text": "To vent excess air pressure from the potable water tank during filling.",
+            "id": "LEAP1A_q30_opt3",
+            "text": "Main thrust monitoring parameter: Engine Pressure Ratio (EPR); main thrust demand parameter: Compressor Discharge Pressure (PS3)",
             "isCorrect": false
           }
         ],
-        "explanation": "Van khóa thủ công (manual shut-off valve) tại mỗi nhà vệ sinh cho phép tiếp viên hoặc kỹ thuật viên cô lập riêng nhà vệ sinh đó khỏi mạng phân phối nước sạch, ví dụ khi xảy ra rò rỉ cục bộ."
+        "explanation": "Trên động cơ LEAP-1A, tham số chính dùng để giám sát lực đẩy là tốc độ vòng quay trục thấp áp N1 (LP shaft), còn tham số chính thể hiện lệnh điều khiển lực đẩy là lưu lượng nhiên liệu động cơ (Fuel Flow - FF)."
       },
       {
-        "id": "ATA38_q6",
-        "question": "Which action automatically displays the water and waste quantities on the Forward Attendant Panel (FAP)?",
+        "id": "LEAP1A_q31",
+        "question": "Which inputs are used (with ADIRS data) to control and monitor thrust in auto thrust mode?",
         "options": [
           {
-            "id": "ATA38_q6_opt1",
-            "text": "Opening the service panel.",
+            "id": "LEAP1A_q31_opt1",
+            "text": "Auto Flight System (AFS) inputs via the Engine Interface Unit (EIU)",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q6_opt2",
-            "text": "Pressing the cabin chime inhibit pushbutton.",
+            "id": "LEAP1A_q31_opt2",
+            "text": "Throttle Lever Angle (TLA) position",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q6_opt3",
-            "text": "Turning the manual shut-off valve to the SHUT position.",
+            "id": "LEAP1A_q31_opt3",
+            "text": "Starter Air Valve (SAV) pressure feedback",
             "isCorrect": false
           }
         ],
-        "explanation": "Khi nhân viên mặt đất mở cửa bảng dịch vụ nước/chất thải (service panel), công tắc hành trình kích hoạt hệ thống tự động hiển thị lượng nước sạch và chất thải lên bảng tiếp viên phía trước FAP."
+        "explanation": "Ở chế độ tự động lực đẩy (auto thrust mode), EEC sử dụng tín hiệu lệnh từ hệ thống bay tự động AFS truyền qua khối giao tiếp động cơ EIU (kết hợp cùng dữ liệu khí động từ ADIRS) để điều khiển và giám sát lực đẩy."
       },
       {
-        "id": "ATA38_q7",
-        "question": "How does the cabin crew display the water quantity on the Forward Attendant Panel (FAP)?",
+        "id": "LEAP1A_q32",
+        "question": "Which sensors monitor the thrust reverser translating sleeve position and the locks?",
         "options": [
           {
-            "id": "ATA38_q7_opt1",
-            "text": "Press the INDication ON (IND ON) pushbutton, or select Water/Waste on the Enhanced FAP.",
+            "id": "LEAP1A_q32_opt1",
+            "text": "SLFA Linear Variable Differential Transducers (LVDTs) monitor sleeve position; related dual proximity sensors monitor the locks",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q7_opt2",
-            "text": "Pull and rotate the fill/drain control handle to the NORMAL position.",
+            "id": "LEAP1A_q32_opt2",
+            "text": "SMLA Rotary Variable Differential Transducers (RVDTs) monitor sleeve position; single microswitches monitor the locks",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q7_opt3",
-            "text": "Press the RESET pushbutton on the toilet service panel.",
+            "id": "LEAP1A_q32_opt3",
+            "text": "SNLA pressure switches monitor sleeve position; the TCU resolvers monitor the primary and tertiary locks",
             "isCorrect": false
           }
         ],
-        "explanation": "Tiếp viên kiểm tra lượng nước sạch trên bảng FAP bằng cách nhấn nút IND ON (trên cấu hình Classic FAP) hoặc chọn trang Water/Waste (trên cấu hình Enhanced FAP)."
+        "explanation": "Vị trí ống trượt đảo chiều lực đẩy (translating sleeve) được giám sát bởi cảm biến tuyến tính LVDT bên trong bộ chấp hành SLFA, còn trạng thái các khóa được giám sát bằng các cảm biến tiệm cận kép (dual proximity sensors)."
       },
       {
-        "id": "ATA38_q8",
-        "question": "Under which condition does the overflow valve on the A320 automatically open?",
+        "id": "LEAP1A_q33",
+        "question": "How are the LH and RH thrust reverser translating sleeves synchronized?",
         "options": [
           {
-            "id": "ATA38_q8_opt1",
-            "text": "When the fill/drain control handle is set to the FILL or DRAIN position.",
+            "id": "LEAP1A_q33_opt1",
+            "text": "Mechanically linked and synchronized by three synchronization flex shafts",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q8_opt2",
-            "text": "Whenever the potable water tank pressure drops below 15 psi in flight.",
+            "id": "LEAP1A_q33_opt2",
+            "text": "Electronically synchronized by the EEC active channel via independent servo valves on the DCU",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q8_opt3",
-            "text": "Automatically when the potable water tank quantity reaches 50%.",
+            "id": "LEAP1A_q33_opt3",
+            "text": "Hydraulically balanced through two separate Isolation Control Units (ICUs) on the LH and RH C-ducts",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên A320, van tràn (overflow valve) liên động cơ khí với tay gạt nạp/xả; van sẽ tự động mở khi tay gạt điều khiển nạp/xả (fill/drain control handle) được đặt ở vị trí FILL hoặc DRAIN để xả khí và báo đầy khi nạp."
+        "explanation": "Hai ống trượt đảo chiều lực đẩy bên trái (LH) và bên phải (RH) được liên kết và đồng bộ chuyển động cơ khí với nhau thông qua 3 trục cáp mềm đồng bộ (three synchronization flex shafts)."
       },
       {
-        "id": "ATA38_q9",
-        "question": "What is the maximum permitted pressure when filling the potable water system?",
+        "id": "LEAP1A_q34",
+        "question": "What final steps must be completed after installing the translating sleeve lockout pin during thrust reverser deactivation for flight?",
         "options": [
           {
-            "id": "ATA38_q9_opt1",
-            "text": "50 psi.",
+            "id": "LEAP1A_q34_opt1",
+            "text": "Check for the Thrust Reverser deactivation warning on the EWD, make the corresponding entry in the logbook and put a warning notice in the cockpit",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q9_opt2",
-            "text": "15 psi.",
+            "id": "LEAP1A_q34_opt2",
+            "text": "Lock the Synchronized Manual Locking Actuator (SMLA) handle for flight, perform a Ground Assisted Stow Sequence (GASS) and reset the EECs",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q9_opt3",
-            "text": "85 psi.",
+            "id": "LEAP1A_q34_opt3",
+            "text": "Disconnect the Electrical Tertiary Lock (ETL) harness, cycle the Isolation Control Unit (ICU) lever back to ACTIVE and close the latch access doors",
             "isCorrect": false
           }
         ],
-        "explanation": "Áp suất nạp nước tối đa cho phép khi phục vụ hệ thống nước sạch là 50 psi nhằm tránh gây quá áp làm hư hỏng bình chứa và đường ống."
+        "explanation": "Sau khi cắm chốt khóa cố định ống trượt (lockout pin) để vô hiệu hóa bộ đảo chiều lực đẩy cho chuyến bay (MEL), cần kiểm tra cảnh báo vô hiệu hóa trên EWD, ghi sổ kỹ thuật (logbook) và đặt bảng nhắc cảnh báo trong buồng lái."
       },
       {
-        "id": "ATA38_q10",
-        "question": "Why are the drain masts electrically heated?",
+        "id": "LEAP1A_q35",
+        "question": "What is the function of the Main Fuel/Oil Heat Exchanger (MHX) in the oil system?",
         "options": [
           {
-            "id": "ATA38_q10_opt1",
-            "text": "To prevent ice formation during flight at high altitude or in cold weather conditions.",
+            "id": "LEAP1A_q35_opt1",
+            "text": "To regulate (cool) engine oil temperature via heat exchange with fuel",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q10_opt2",
-            "text": "To evaporate waste water before it exits the aircraft skin.",
+            "id": "LEAP1A_q35_opt2",
+            "text": "To cool the Integrated Drive Generator (IDG) oil before it returns to the Lubrication Unit",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q10_opt3",
-            "text": "To maintain cabin air pressurization when the drain valves are open.",
+            "id": "LEAP1A_q35_opt3",
+            "text": "To separate air and oil mist from the scavenge lines before returning oil to the tank",
             "isCorrect": false
           }
         ],
-        "explanation": "Các ống xả nước thải ra ngoài thân máy bay (drain masts) được sấy bằng điện nhằm ngăn nước thải đóng băng gây tắc ống khi bay ở độ cao lớn hoặc trong điều kiện thời tiết lạnh."
+        "explanation": "Bộ trao đổi nhiệt nhiên liệu–dầu chính MHX (Main Fuel/Oil Heat Exchanger) làm nhiệm vụ giải nhiệt và điều hòa nhiệt độ dầu bôi trơn động cơ bằng cách truyền nhiệt từ dầu nóng sang dòng nhiên liệu lạnh."
       },
       {
-        "id": "ATA38_q11",
-        "question": "Why does each waste water drain valve remain closed until a certain amount of water is collected?",
+        "id": "LEAP1A_q36",
+        "question": "Where is the Oil Debris Monitoring Sensor (ODMS) installed, and what type of sensor is it?",
         "options": [
           {
-            "id": "ATA38_q11_opt1",
-            "text": "To prevent a permanent loss of cabin air pressurization through the drain lines.",
+            "id": "LEAP1A_q36_opt1",
+            "text": "Installed in the deaerator (static air/oil separator) of the oil tank",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q11_opt2",
-            "text": "To allow the water heater to warm the waste water before overboard discharge.",
+            "id": "LEAP1A_q36_opt2",
+            "text": "Installed on the Lubrication Unit adjacent to the supply oil filter",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q11_opt3",
-            "text": "To prevent potable water from flowing back into the lavatory wash basin.",
+            "id": "LEAP1A_q36_opt3",
+            "text": "Installed on the upper front face of the Accessory Gearbox (AGB)",
             "isCorrect": false
           }
         ],
-        "explanation": "Mỗi van xả nước thải (waste water drain valve) từ bồn rửa/bếp luôn giữ trạng thái đóng cho đến khi tích tụ đủ một lượng nước nhất định rồi mới mở xả, giúp ngăn mất áp suất không khí cabin liên tục qua đường ống xả."
+        "explanation": "Cảm biến giám sát mạt kim loại trong dầu ODMS (Oil Debris Monitoring Sensor) được lắp đặt bên trong bộ tách khí–dầu tĩnh (deaerator) của bình chứa dầu (oil tank)."
       },
       {
-        "id": "ATA38_q12",
-        "question": "Under which condition does the vacuum generator operate?",
+        "id": "LEAP1A_q37",
+        "question": "What safety conditions must be verified before opening the LEAP-1A fan cowl doors?",
         "options": [
           {
-            "id": "ATA38_q12_opt1",
-            "text": "When a flush is requested and differential pressure is insufficient to move waste into the holding tank.",
+            "id": "LEAP1A_q37_opt1",
+            "text": "Wing slats must be retracted, ENG MASTER 1(2) lever OFF for at least 5 minutes and wind speed not higher than 74 km/h (40 mph)",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q12_opt2",
-            "text": "Continuously throughout the entire flight regardless of aircraft altitude.",
+            "id": "LEAP1A_q37_opt2",
+            "text": "Wing slats must be extended to the full position, ENG MODE selector in CRANK and wind speed not higher than 55 km/h (30 mph)",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q12_opt3",
-            "text": "Only at high cruise altitude above 25,000 ft when the waste holding tank is full.",
+            "id": "LEAP1A_q37_opt3",
+            "text": "Thrust reverser translating sleeves must be deployed, FADEC GND PWR 1(2) switched ON and ENG MASTER 1(2) lever OFF for at least 60 minutes",
             "isCorrect": false
           }
         ],
-        "explanation": "Máy tạo chân không (vacuum generator) chỉ hoạt động khi có lệnh xả bồn cầu và độ chênh áp giữa cabin với bên ngoài không đủ (thường dưới khoảng 16.000 ft) để hút chất thải vào bình chứa."
+        "explanation": "Trước khi mở cửa vỏ quạt LEAP-1A phải đảm bảo 3 điều kiện an toàn: cánh tà trước (wing slats) đã thu gọn hoàn toàn, cần ENG MASTER đặt ở OFF tối thiểu 5 phút và tốc độ gió không vượt quá 74 km/h (40 mph)."
       },
       {
-        "id": "ATA38_q13",
-        "question": "Which action stops or inhibits the flushing operation of the toilet system?",
+        "id": "LEAP1A_q38",
+        "question": "What is the permitted time window for engine oil servicing after shutdown, and why do both limits exist?",
         "options": [
           {
-            "id": "ATA38_q13_opt1",
-            "text": "Opening the waste servicing panel.",
+            "id": "LEAP1A_q38_opt1",
+            "text": "Not less than 5 minutes and not more than 60 minutes after engine shutdown",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q13_opt2",
-            "text": "Pressing the IND ON pushbutton on the Forward Attendant Panel (FAP).",
+            "id": "LEAP1A_q38_opt2",
+            "text": "Immediately after engine shutdown and up to 15 minutes",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q13_opt3",
-            "text": "Closing the manual shut-off valve at a single galley.",
+            "id": "LEAP1A_q38_opt3",
+            "text": "Not less than 30 minutes and not more than 120 minutes after engine shutdown",
             "isCorrect": false
           }
         ],
-        "explanation": "Việc mở cửa bảng dịch vụ xả chất thải (waste servicing panel) trên mặt đất sẽ ngắt mạch và vô hiệu hóa (inhibit) chức năng xả của toàn bộ bồn cầu để đảm bảo an toàn cho nhân viên phục vụ mặt đất."
+        "explanation": "Khoảng thời gian cho phép phục vụ/kiểm tra mức dầu động cơ là không sớm hơn 5 phút (chờ xả hết áp suất dư và dầu hồi ổn định) và không muộn hơn 60 phút sau khi tắt động cơ (tránh dầu chảy ngược làm sai lệch mức đọc)."
       },
       {
-        "id": "ATA38_q14",
-        "question": "On the Enhanced system, which component provides data to determine whether the vacuum generator needs to operate during climb or descent?",
+        "id": "LEAP1A_q39",
+        "question": "Which ECAM message is generated when the ODMS signal exceeds the threshold?",
         "options": [
           {
-            "id": "ATA38_q14_opt1",
-            "text": "The Cabin Pressure Controller (CPC) via the SDAC, with CIDS performing the control logic.",
+            "id": "LEAP1A_q39_opt1",
+            "text": "ENG X OIL CHIP DETECTED",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q14_opt2",
-            "text": "The Water Pressurization Supply Unit (WPSU) via the potable water quantity transmitter.",
+            "id": "LEAP1A_q39_opt2",
+            "text": "ENG X OIL FILTER CLOG",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q14_opt3",
-            "text": "The Drain Mast Heater (DMH) controller via the forward drain panel.",
+            "id": "LEAP1A_q39_opt3",
+            "text": "ENG X FADEC SYS FAULT",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên hệ thống chất thải nâng cao (Enhanced), bộ điều khiển áp suất cabin CPC gửi dữ liệu độ cao/chênh áp qua khối thu thập dữ liệu SDAC về hệ thống CIDS để CIDS xử lý logic quyết định có chạy máy tạo chân không khi lấy độ cao hay giảm độ cao hay không."
+        "explanation": "Khi cảm biến giám sát mạt dầu ODMS ghi nhận tín hiệu mạt kim loại vượt quá ngưỡng cho phép, hệ thống hiển thị thông báo cảnh báo ECAM \"ENG X OIL CHIP DETECTED\"."
       },
       {
-        "id": "ATA38_q15",
-        "question": "Which function controls and monitors the Enhanced waste system?",
+        "id": "LEAP1A_q40",
+        "question": "What action is required if ferrous oil debris is found on the ODMS magnetic tip?",
         "options": [
           {
-            "id": "ATA38_q15_opt1",
-            "text": "The Vacuum System Controller (VSC) function integrated inside the CIDS Directors.",
+            "id": "LEAP1A_q40_opt1",
+            "text": "Check sump scavenge screen plugs of the A, B, C, Accessory Gearbox (AGB), and Transfer Gearbox (TGB)",
             "isCorrect": true
           },
           {
-            "id": "ATA38_q15_opt2",
-            "text": "The Air Conditioning System Controller (ACSC) connected to the outflow valve.",
+            "id": "LEAP1A_q40_opt2",
+            "text": "Immediately replace the Main Fuel/Oil Heat Exchanger (MHX) and flush the Servo Fuel Heater (SFH)",
             "isCorrect": false
           },
           {
-            "id": "ATA38_q15_opt3",
-            "text": "The Slat Flap Control Computer (SFCC) via the LGCIU.",
+            "id": "LEAP1A_q40_opt3",
+            "text": "Perform an oil debris reset via the MCDU and release the aircraft without inspecting the Lubrication Unit",
             "isCorrect": false
           }
         ],
-        "explanation": "Trên hệ thống chất thải nâng cao (Enhanced), toàn bộ việc điều khiển và giám sát do chức năng bộ điều khiển hệ thống chân không VSC (Vacuum System Controller) tích hợp bên trong các máy tính CIDS Directors đảm nhiệm."
+        "explanation": "Nếu phát hiện có mạt kim loại từ tính (ferrous oil debris) bám trên đầu nam châm của cảm biến ODMS, nhân viên kỹ thuật phải kiểm tra các lưới lọc dầu hồi (sump scavenge screen plugs) của các khoang ổ bi A, B, C, hộp số AGB và hộp số TGB để khoanh vùng nguồn mài mòn."
       }
     ]
   }
@@ -4112,7 +3387,7 @@
 
     function getActiveScopeText() {
       if (state.selectedAta === "all") {
-        return `Tất cả ATA (${ATA_DATABASE.length} chương)`;
+        return "Tất cả";
       }
       const item = getAtaByCode(state.selectedAta);
       return item ? item.label : state.selectedAta;
@@ -4190,13 +3465,13 @@
       elAtaFilterList.innerHTML = "";
       const frag = document.createDocumentFragment();
 
-      // "Tất cả ATA"
+      // "Tất cả"
       const allDotShadow = state.theme === "neon" ? "box-shadow:0 0 8px rgba(0,240,255,0.6);" : "";
       const allBtn = document.createElement("button");
       allBtn.type = "button";
       allBtn.className = "ata-option-btn" + (state.selectedAta === "all" ? " active" : "");
       allBtn.innerHTML =
-        `<span class="ata-option-left"><span class="ata-dot" style="background:linear-gradient(135deg,#00F0FF,#B86BFF);${allDotShadow}"></span><span class="ata-option-label">Tất cả ATA (${ATA_DATABASE.length} chương)</span></span>` +
+        `<span class="ata-option-left"><span class="ata-dot" style="background:linear-gradient(135deg,#00F0FF,#B86BFF);${allDotShadow}"></span><span class="ata-option-label">Tất cả</span></span>` +
         `<span class="ata-count-badge">${getTotalDatabaseQuestions()}</span>`;
       allBtn.addEventListener("click", () => {
         if (state.selectedAta === "all") return;
@@ -4319,7 +3594,7 @@
       if (state.sessionQuestions.length === 0) {
         const empty = document.createElement("div");
         empty.className = "empty-search-card";
-        empty.innerHTML = `<strong>Không tìm thấy câu hỏi phù hợp</strong><p style="margin-top:6px;font-size:13.8px;">Thử xóa từ khóa tìm kiếm hoặc chuyển sang "Tất cả ATA".</p>`;
+        empty.innerHTML = `<strong>Không tìm thấy câu hỏi phù hợp</strong><p style="margin-top:6px;font-size:13.8px;">Thử xóa từ khóa tìm kiếm hoặc chuyển sang "Tất cả".</p>`;
         elQuestionsContainer.appendChild(empty);
         return;
       }
