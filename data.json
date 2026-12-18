@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:31:56.051Z",
+  "updatedAt": "2026-12-18T18:32:06.463Z",
   "days": [
     {
       "id": "day-1",
@@ -129,7 +129,15 @@
           "number": 14,
           "ata": "ATA 20",
           "title": "14. [ATA 20] Handling Precautions for Electrostatic Discharge Sensitive Devices (25')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797618725690_suldk",
+              "name": "20-15-00-910-001-A - Handling Precautions for Electrostatic Discharge Sensitive Devices.pdf",
+              "path": "pdfs/item-14/20-15-00-910-001-A - Handling Precautions for Electrostatic Discharge Sensitive Devices.pdf",
+              "size": 221675,
+              "uploadedAt": "2026-12-18T18:32:05.690Z"
+            }
+          ]
         },
         {
           "id": "item-43",
