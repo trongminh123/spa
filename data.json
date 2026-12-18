@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:23:00.198Z",
+  "updatedAt": "2026-12-18T18:23:27.003Z",
   "days": [
     {
       "id": "day-1",
@@ -118,15 +118,7 @@
           "number": 70,
           "ata": "ATA 52",
           "title": "70. [ATA 52] Passenger door, Cargo door, Access door location (20')",
-          "files": [
-            {
-              "id": "f_1797617276030_ttanw",
-              "name": "52- General.pdf",
-              "path": "pdfs/item-70/52- General.pdf",
-              "size": 683201,
-              "uploadedAt": "2026-12-18T18:07:56.030Z"
-            }
-          ]
+          "files": []
         },
         {
           "id": "item-71",
