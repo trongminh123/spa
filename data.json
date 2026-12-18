@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:06:14.851Z",
+  "updatedAt": "2026-12-18T18:06:37.507Z",
   "days": [
     {
       "id": "day-1",
@@ -84,7 +84,15 @@
           "number": 9,
           "ata": "ATA 10",
           "title": "9. [ATA 10] Installation/Removal of the Aircraft Protection Equipment (30')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797617196842_bscq5",
+              "name": "10-11-00-555-013-A - Installation of the Aircraft Protection Equipment.pdf",
+              "path": "pdfs/item-9/10-11-00-555-013-A - Installation of the Aircraft Protection Equipment.pdf",
+              "size": 1371720,
+              "uploadedAt": "2026-12-18T18:06:36.842Z"
+            }
+          ]
         },
         {
           "id": "item-10",
