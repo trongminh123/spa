@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:09:03.054Z",
+  "updatedAt": "2026-12-18T18:22:18.981Z",
   "days": [
     {
       "id": "day-1",
@@ -69,15 +69,7 @@
           "number": 8,
           "ata": "ATA 09",
           "title": "8. [ATA 09] Towing by the NLG from the front with a towbar (50')",
-          "files": [
-            {
-              "id": "f_1797617174243_82l9m",
-              "name": "09-10-00-584-002-A - Towing By the NLG From the Front With a Towbar.pdf",
-              "path": "pdfs/item-8/09-10-00-584-002-A - Towing By the NLG From the Front With a Towbar.pdf",
-              "size": 1995329,
-              "uploadedAt": "2026-12-18T18:06:14.243Z"
-            }
-          ]
+          "files": []
         },
         {
           "id": "item-9",
