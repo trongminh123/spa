@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:22:27.103Z",
+  "updatedAt": "2026-12-18T18:22:42.571Z",
   "days": [
     {
       "id": "day-1",
@@ -83,15 +83,7 @@
           "number": 10,
           "ata": "ATA 11",
           "title": "10. [ATA 11] Placards and Markings location (15')",
-          "files": [
-            {
-              "id": "f_1797617209584_bkrnv",
-              "name": "11. Paint markings.pdf",
-              "path": "pdfs/item-10/11. Paint markings.pdf",
-              "size": 1096778,
-              "uploadedAt": "2026-12-18T18:06:49.584Z"
-            }
-          ]
+          "files": []
         },
         {
           "id": "item-11",
