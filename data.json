@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:32:17.239Z",
+  "updatedAt": "2026-12-18T18:32:25.789Z",
   "days": [
     {
       "id": "day-1",
@@ -173,7 +173,15 @@
           "number": 71,
           "ata": "ATA 52",
           "title": "71. [ATA 52] Opening/Closing of the Passenger/Crew Door (30')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797618745145_z5hc0",
+              "name": "52-10-00-010-001-A - Opening of the Passenger_Crew Door.pdf",
+              "path": "pdfs/item-71/52-10-00-010-001-A - Opening of the Passenger_Crew Door.pdf",
+              "size": 916213,
+              "uploadedAt": "2026-12-18T18:32:25.145Z"
+            }
+          ]
         },
         {
           "id": "item-72",
