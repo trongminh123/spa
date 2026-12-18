@@ -1,0 +1,833 @@
+{
+  "title": "Tài Liệu OJT - Nhóm 3",
+  "updatedAt": "2026-12-18T18:06:14.851Z",
+  "days": [
+    {
+      "id": "day-1",
+      "label": "Ngày 1",
+      "date": "27/12",
+      "fullDate": "27/12/2026",
+      "items": [
+        {
+          "id": "d1-top-1",
+          "number": null,
+          "ata": "",
+          "title": "Practical course opening & aircraft electrical power safety briefing (40')",
+          "files": []
+        },
+        {
+          "id": "item-1",
+          "number": 1,
+          "ata": "ATA 00",
+          "title": "1. [ATA 00] Cockpit general familiarization (45')",
+          "files": []
+        },
+        {
+          "id": "item-2",
+          "number": 2,
+          "ata": "ATA 00",
+          "title": "2. [ATA 00] General external familiarization (40')",
+          "files": []
+        },
+        {
+          "id": "item-3",
+          "number": 3,
+          "ata": "ATA 00",
+          "title": "3. [ATA 00] General cabin internal familiarization (35')",
+          "files": []
+        },
+        {
+          "id": "item-4",
+          "number": 4,
+          "ata": "ATA 05",
+          "title": "4. [ATA 05] Identify Aircraft Zones (20')",
+          "files": []
+        },
+        {
+          "id": "item-5",
+          "number": 5,
+          "ata": "ATA 06",
+          "title": "5. [ATA 06] Station number location (20')",
+          "files": []
+        },
+        {
+          "id": "item-6",
+          "number": 6,
+          "ata": "ATA 07",
+          "title": "6. [ATA 07] Jacking location (20')",
+          "files": []
+        },
+        {
+          "id": "item-7",
+          "number": 7,
+          "ata": "ATA 08",
+          "title": "7. [ATA 08] Leveling the aircraft location (20')",
+          "files": []
+        },
+        {
+          "id": "item-8",
+          "number": 8,
+          "ata": "ATA 09",
+          "title": "8. [ATA 09] Towing by the NLG from the front with a towbar (50')",
+          "files": [
+            {
+              "id": "f_1797617174243_82l9m",
+              "name": "09-10-00-584-002-A - Towing By the NLG From the Front With a Towbar.pdf",
+              "path": "pdfs/item-8/09-10-00-584-002-A - Towing By the NLG From the Front With a Towbar.pdf",
+              "size": 1995329,
+              "uploadedAt": "2026-12-18T18:06:14.243Z"
+            }
+          ]
+        },
+        {
+          "id": "item-9",
+          "number": 9,
+          "ata": "ATA 10",
+          "title": "9. [ATA 10] Installation/Removal of the Aircraft Protection Equipment (30')",
+          "files": []
+        },
+        {
+          "id": "item-10",
+          "number": 10,
+          "ata": "ATA 11",
+          "title": "10. [ATA 11] Placards and Markings location (15')",
+          "files": []
+        },
+        {
+          "id": "item-11",
+          "number": 11,
+          "ata": "ATA 12",
+          "title": "11. [ATA 12] Ground Service Connections location (15')",
+          "files": []
+        },
+        {
+          "id": "item-14",
+          "number": 14,
+          "ata": "ATA 20",
+          "title": "14. [ATA 20] Handling Precautions for Electrostatic Discharge Sensitive Devices (25')",
+          "files": []
+        },
+        {
+          "id": "item-43",
+          "number": 43,
+          "ata": "ATA 30",
+          "title": "43. [ATA 30] Ice and rain system component location (CFM56) (15')",
+          "files": []
+        },
+        {
+          "id": "item-44",
+          "number": 44,
+          "ata": "ATA 30",
+          "title": "44. [ATA 30] Ice and rain system component location (LEAP 1A) (15')",
+          "files": []
+        },
+        {
+          "id": "item-70",
+          "number": 70,
+          "ata": "ATA 52",
+          "title": "70. [ATA 52] Passenger door, Cargo door, Access door location (20')",
+          "files": []
+        },
+        {
+          "id": "item-71",
+          "number": 71,
+          "ata": "ATA 52",
+          "title": "71. [ATA 52] Opening/Closing of the Passenger/Crew Door (30')",
+          "files": []
+        },
+        {
+          "id": "item-72",
+          "number": 72,
+          "ata": "ATA 52",
+          "title": "72. [ATA 52] Open/Close the FWD or AFT Cargo-Compartment Door with the Hand Pump (25')",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Ngày 2",
+      "date": "28/12",
+      "fullDate": "28/12/2026",
+      "items": [
+        {
+          "id": "item-15",
+          "number": 15,
+          "ata": "ATA 21",
+          "title": "15. [ATA 21] System component location (30')",
+          "files": []
+        },
+        {
+          "id": "item-16",
+          "number": 16,
+          "ata": "ATA 21",
+          "title": "16. [ATA 21] Operational Test of the Pack Temperature-Control System (50')",
+          "files": []
+        },
+        {
+          "id": "item-17",
+          "number": 17,
+          "ata": "ATA 21",
+          "title": "17. [ATA 21] Operational Test of the Trim Air Check-Valves (45')",
+          "files": []
+        },
+        {
+          "id": "item-33",
+          "number": 33,
+          "ata": "ATA 27",
+          "title": "33. [ATA 27] System component location (30')",
+          "files": []
+        },
+        {
+          "id": "item-34",
+          "number": 34,
+          "ata": "ATA 27",
+          "title": "34. [ATA 27] Extension/Retraction of the Flaps on the Ground (45')",
+          "files": []
+        },
+        {
+          "id": "item-39",
+          "number": 39,
+          "ata": "ATA 29",
+          "title": "39. [ATA 29] Hydraulic system component location (40')",
+          "files": []
+        },
+        {
+          "id": "item-40",
+          "number": 40,
+          "ata": "ATA 29",
+          "title": "40. [ATA 29] Depressurization of the Hydraulic Reservoirs (35')",
+          "files": []
+        },
+        {
+          "id": "item-41",
+          "number": 41,
+          "ata": "ATA 29",
+          "title": "41. [ATA 29] Pressurization of the Hydraulic Reservoirs with the APU (45')",
+          "files": []
+        },
+        {
+          "id": "item-42",
+          "number": 42,
+          "ata": "ATA 29",
+          "title": "42. [ATA 29] Drain the Water Separator (25')",
+          "files": []
+        },
+        {
+          "id": "item-45",
+          "number": 45,
+          "ata": "ATA 30",
+          "title": "45. [ATA 30] Inspection/Check of the Operation of the Windshield Wipers (25')",
+          "files": []
+        },
+        {
+          "id": "item-61",
+          "number": 61,
+          "ata": "ATA 36",
+          "title": "61. [ATA 36] Pneumatic system component location (CFM56) (10')",
+          "files": []
+        },
+        {
+          "id": "item-62",
+          "number": 62,
+          "ata": "ATA 36",
+          "title": "62. [ATA 36] Pneumatic system component location (LEAP 1A) (10')",
+          "files": []
+        },
+        {
+          "id": "item-67",
+          "number": 67,
+          "ata": "ATA 49",
+          "title": "67. [ATA 49] APU component location (30')",
+          "files": []
+        },
+        {
+          "id": "item-68",
+          "number": 68,
+          "ata": "ATA 49",
+          "title": "68. [ATA 49] APU Start by Batteries (35')",
+          "files": []
+        },
+        {
+          "id": "item-69",
+          "number": 69,
+          "ata": "ATA 49",
+          "title": "69. [ATA 49] APU Shutdown by Batteries (25')",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Ngày 3",
+      "date": "29/12",
+      "fullDate": "29/12/2026",
+      "items": [
+        {
+          "id": "item-35",
+          "number": 35,
+          "ata": "ATA 28",
+          "title": "35. [ATA 28] Fuel system component location (45')",
+          "files": []
+        },
+        {
+          "id": "item-36",
+          "number": 36,
+          "ata": "ATA 28",
+          "title": "36. [ATA 28] Operational Test of the Defuel/Refuel System (60')",
+          "files": []
+        },
+        {
+          "id": "item-37",
+          "number": 37,
+          "ata": "ATA 28",
+          "title": "37. [ATA 28] Fuel Transfer (40')",
+          "files": []
+        },
+        {
+          "id": "item-38",
+          "number": 38,
+          "ata": "ATA 28",
+          "title": "38. [ATA 28] Visual Check of Vent Surge Tank Burst Disc (External) (25')",
+          "files": []
+        },
+        {
+          "id": "item-50",
+          "number": 50,
+          "ata": "ATA 32",
+          "title": "50. [ATA 32] Landing gear system component location (40')",
+          "files": []
+        },
+        {
+          "id": "item-51",
+          "number": 51,
+          "ata": "ATA 32",
+          "title": "51. [ATA 32] Removal/Installation of the MLG Wheel (70')",
+          "files": []
+        },
+        {
+          "id": "item-52",
+          "number": 52,
+          "ata": "ATA 32",
+          "title": "52. [ATA 32] Open/Close the Main Gear Doors for Access (40')",
+          "files": []
+        },
+        {
+          "id": "item-59",
+          "number": 59,
+          "ata": "ATA 35",
+          "title": "59. [ATA 35] Oxygen system component location (25')",
+          "files": []
+        },
+        {
+          "id": "item-60",
+          "number": 60,
+          "ata": "ATA 35",
+          "title": "60. [ATA 35] Special Precautions When Working on a Gaseous Oxygen System (25')",
+          "files": []
+        },
+        {
+          "id": "item-63",
+          "number": 63,
+          "ata": "ATA 38",
+          "title": "63. [ATA 38] Water and waste system component location (20')",
+          "files": []
+        },
+        {
+          "id": "item-64",
+          "number": 64,
+          "ata": "ATA 38",
+          "title": "64. [ATA 38] Deactivation/Reactivation of the Lavatory Water Supply (30')",
+          "files": []
+        },
+        {
+          "id": "item-73",
+          "number": 73,
+          "ata": "ATA 53",
+          "title": "73. [ATA 53] General layout and major component location of fuselage (12')",
+          "files": []
+        },
+        {
+          "id": "item-74",
+          "number": 74,
+          "ata": "ATA 54",
+          "title": "74. [ATA 54] General layout and major component location of Nacelles/Pylons (12')",
+          "files": []
+        },
+        {
+          "id": "item-75",
+          "number": 75,
+          "ata": "ATA 55",
+          "title": "75. [ATA 55] General layout and major component location of Stabilizers (12')",
+          "files": []
+        },
+        {
+          "id": "item-76",
+          "number": 76,
+          "ata": "ATA 56",
+          "title": "76. [ATA 56] Aircraft cockpit/cabin windows description and operation (12')",
+          "files": []
+        },
+        {
+          "id": "item-77",
+          "number": 77,
+          "ata": "ATA 57",
+          "title": "77. [ATA 57] General layout and major component location of Wings (12')",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "day-4",
+      "label": "Ngày 4",
+      "date": "30/12",
+      "fullDate": "30/12/2026",
+      "items": [
+        {
+          "id": "item-78",
+          "number": 78,
+          "ata": "ATA 70 CFM56",
+          "title": "78. [ATA 70 CFM56] Interpret engine data plate (15')",
+          "files": []
+        },
+        {
+          "id": "item-79",
+          "number": 79,
+          "ata": "ATA 71 CFM56",
+          "title": "79. [ATA 71 CFM56] Powerplant components: Nacelles, Mounting, Drain location (30')",
+          "files": []
+        },
+        {
+          "id": "item-80",
+          "number": 80,
+          "ata": "ATA 72 CFM56",
+          "title": "80. [ATA 72 CFM56] Engine bearings and major modules (20')",
+          "files": []
+        },
+        {
+          "id": "item-81",
+          "number": 81,
+          "ata": "ATA 72 CFM56",
+          "title": "81. [ATA 72 CFM56] Accessory gearbox mounted components (20')",
+          "files": []
+        },
+        {
+          "id": "item-82",
+          "number": 82,
+          "ata": "ATA 73 CFM56",
+          "title": "82. [ATA 73 CFM56] Fuel and control system component location (20')",
+          "files": []
+        },
+        {
+          "id": "item-83",
+          "number": 83,
+          "ata": "ATA 74 CFM56",
+          "title": "83. [ATA 74 CFM56] Ignition system component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-84",
+          "number": 84,
+          "ata": "ATA 75 CFM56",
+          "title": "84. [ATA 75 CFM56] Engine air system component location (20')",
+          "files": []
+        },
+        {
+          "id": "item-85",
+          "number": 85,
+          "ata": "ATA 76 CFM56",
+          "title": "85. [ATA 76 CFM56] Engine control component location (20')",
+          "files": []
+        },
+        {
+          "id": "item-86",
+          "number": 86,
+          "ata": "ATA 77 CFM56",
+          "title": "86. [ATA 77 CFM56] Engine indicating system location (Power, Temperature, Analyzers) (15')",
+          "files": []
+        },
+        {
+          "id": "item-87",
+          "number": 87,
+          "ata": "ATA 78 CFM56",
+          "title": "87. [ATA 78 CFM56] Engine exhaust system components (incl. Controls & Indications) location (15')",
+          "files": []
+        },
+        {
+          "id": "item-88",
+          "number": 88,
+          "ata": "ATA 79 CFM56",
+          "title": "88. [ATA 79 CFM56] Engine oil system components incl. Indication location (20')",
+          "files": []
+        },
+        {
+          "id": "item-89",
+          "number": 89,
+          "ata": "ATA 79 CFM56",
+          "title": "89. [ATA 79 CFM56] Oil filter clogging warning system component location (10')",
+          "files": []
+        },
+        {
+          "id": "item-90",
+          "number": 90,
+          "ata": "ATA 80 CFM56",
+          "title": "90. [ATA 80 CFM56] Engine starting system component location (20')",
+          "files": []
+        },
+        {
+          "id": "item-91",
+          "number": 91,
+          "ata": "ATA 70 LEAP 1A",
+          "title": "91. [ATA 70 LEAP 1A] Interpret engine data plate (10')",
+          "files": []
+        },
+        {
+          "id": "item-92",
+          "number": 92,
+          "ata": "ATA 71 LEAP 1A",
+          "title": "92. [ATA 71 LEAP 1A] Powerplant component location: Nacelles, Mounting, Drain (15')",
+          "files": []
+        },
+        {
+          "id": "item-93",
+          "number": 93,
+          "ata": "ATA 71 LEAP 1A",
+          "title": "93. [ATA 71 LEAP 1A] Opening/Closing of the Fan Cowl Doors (35')",
+          "files": []
+        },
+        {
+          "id": "item-94",
+          "number": 94,
+          "ata": "ATA 72 LEAP 1A",
+          "title": "94. [ATA 72 LEAP 1A] Engine bearings and major module location (15')",
+          "files": []
+        },
+        {
+          "id": "item-95",
+          "number": 95,
+          "ata": "ATA 72 LEAP 1A",
+          "title": "95. [ATA 72 LEAP 1A] Accessory gearbox mounted component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-96",
+          "number": 96,
+          "ata": "ATA 73 LEAP 1A",
+          "title": "96. [ATA 73 LEAP 1A] Fuel and control system component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-97",
+          "number": 97,
+          "ata": "ATA 74 LEAP 1A",
+          "title": "97. [ATA 74 LEAP 1A] Ignition system component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-98",
+          "number": 98,
+          "ata": "ATA 75 LEAP 1A",
+          "title": "98. [ATA 75 LEAP 1A] Engine air system component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-99",
+          "number": 99,
+          "ata": "ATA 76 LEAP 1A",
+          "title": "99. [ATA 76 LEAP 1A] Engine control component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-100",
+          "number": 100,
+          "ata": "ATA 77 LEAP 1A",
+          "title": "100. [ATA 77 LEAP 1A] Engine indicating system location (Power, Temperature, Analyzers) (15')",
+          "files": []
+        },
+        {
+          "id": "item-101",
+          "number": 101,
+          "ata": "ATA 78 LEAP 1A",
+          "title": "101. [ATA 78 LEAP 1A] Engine exhaust system components (incl. Controls & Indications) location (15')",
+          "files": []
+        },
+        {
+          "id": "item-102",
+          "number": 102,
+          "ata": "ATA 79 LEAP 1A",
+          "title": "102. [ATA 79 LEAP 1A] Engine oil system components incl. Indications location (15')",
+          "files": []
+        },
+        {
+          "id": "item-103",
+          "number": 103,
+          "ata": "ATA 79 LEAP 1A",
+          "title": "103. [ATA 79 LEAP 1A] Oil Debris Monitoring System component location (10')",
+          "files": []
+        },
+        {
+          "id": "item-104",
+          "number": 104,
+          "ata": "ATA 80 LEAP 1A",
+          "title": "104. [ATA 80 LEAP 1A] Engine starting system component location (15')",
+          "files": []
+        },
+        {
+          "id": "item-105",
+          "number": 105,
+          "ata": "ATA 80 LEAP 1A",
+          "title": "105. [ATA 80 LEAP 1A] Visual Inspection of the Pneumatic Air Starter to Examine the Oil Leak (20')",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "day-5",
+      "label": "Ngày 5",
+      "date": "02/01",
+      "fullDate": "02/01/2027",
+      "items": [
+        {
+          "id": "item-12",
+          "number": 12,
+          "ata": "ATA 12",
+          "title": "12. [ATA 12] Check of the Engine Oil Level and Replenishing (25')",
+          "files": []
+        },
+        {
+          "id": "item-13",
+          "number": 13,
+          "ata": "ATA 12",
+          "title": "13. [ATA 12] Check engine oil level and replenish; check pop-out indicator of EMCD (20')",
+          "files": []
+        },
+        {
+          "id": "item-18",
+          "number": 18,
+          "ata": "ATA 22",
+          "title": "18. [ATA 22] System component location (30')",
+          "files": []
+        },
+        {
+          "id": "item-22",
+          "number": 22,
+          "ata": "ATA 24",
+          "title": "22. [ATA 24] System component location (40')",
+          "files": []
+        },
+        {
+          "id": "item-23",
+          "number": 23,
+          "ata": "ATA 24",
+          "title": "23. [ATA 24] Check IDG Oil Level and Differential Pressure Indicator (45')",
+          "files": []
+        },
+        {
+          "id": "item-24",
+          "number": 24,
+          "ata": "ATA 24",
+          "title": "24. [ATA 24] Energize the Ground Service Network from the External Power (60')",
+          "files": []
+        },
+        {
+          "id": "item-25",
+          "number": 25,
+          "ata": "ATA 25",
+          "title": "25. [ATA 25] Equipment/Furnishing component location (20')",
+          "files": []
+        },
+        {
+          "id": "item-26",
+          "number": 26,
+          "ata": "ATA 25",
+          "title": "26. [ATA 25] Operational test of the Captain and First Officer seats (20')",
+          "files": []
+        },
+        {
+          "id": "item-27",
+          "number": 27,
+          "ata": "ATA 25",
+          "title": "27. [ATA 25] Cabin emergency equipment check (25')",
+          "files": []
+        },
+        {
+          "id": "item-28",
+          "number": 28,
+          "ata": "ATA 25",
+          "title": "28. [ATA 25] Check Door/Emergency Exit/Off-wing Escape Slide/Raft Inflation Reservoir Pressure (20')",
+          "files": []
+        },
+        {
+          "id": "item-29",
+          "number": 29,
+          "ata": "ATA 26",
+          "title": "29. [ATA 26] Fire Protection System component location (CFM56) (15')",
+          "files": []
+        },
+        {
+          "id": "item-30",
+          "number": 30,
+          "ata": "ATA 26",
+          "title": "30. [ATA 26] Fire Protection System component location (LEAP 1A) (15')",
+          "files": []
+        },
+        {
+          "id": "item-31",
+          "number": 31,
+          "ata": "ATA 26",
+          "title": "31. [ATA 26] Inspection/Check of the Portable Fire Extinguishers (25')",
+          "files": []
+        },
+        {
+          "id": "item-32",
+          "number": 32,
+          "ata": "ATA 26",
+          "title": "32. [ATA 26] Visual Inspection of the Engine Fire-Detection System (25')",
+          "files": []
+        },
+        {
+          "id": "item-46",
+          "number": 46,
+          "ata": "ATA 31",
+          "title": "46. [ATA 31] Indicating/Recording system component location (40')",
+          "files": []
+        },
+        {
+          "id": "item-48",
+          "number": 48,
+          "ata": "ATA 31",
+          "title": "48. [ATA 31] Procedure to Get Access to the SYSTEM REPORT/TEST Menu Page (55')",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "day-6",
+      "label": "Ngày 6",
+      "date": "03/01",
+      "fullDate": "03/01/2027",
+      "items": [
+        {
+          "id": "item-19",
+          "number": 19,
+          "ata": "ATA 23",
+          "title": "19. [ATA 23] System component location (50')",
+          "files": []
+        },
+        {
+          "id": "item-20",
+          "number": 20,
+          "ata": "ATA 23",
+          "title": "20. [ATA 23] Operational Test of the Mechanic Call (45')",
+          "files": []
+        },
+        {
+          "id": "item-21",
+          "number": 21,
+          "ata": "ATA 23",
+          "title": "21. [ATA 23] Operation of the Service Interphone System (45')",
+          "files": []
+        },
+        {
+          "id": "item-47",
+          "number": 47,
+          "ata": "ATA 31",
+          "title": "47. [ATA 31] Procedure to Set the Clock (30')",
+          "files": []
+        },
+        {
+          "id": "item-49",
+          "number": 49,
+          "ata": "ATA 31",
+          "title": "49. [ATA 31] Servicing of the Printer (35')",
+          "files": []
+        },
+        {
+          "id": "item-53",
+          "number": 53,
+          "ata": "ATA 33",
+          "title": "53. [ATA 33] Light system component location (35')",
+          "files": []
+        },
+        {
+          "id": "item-54",
+          "number": 54,
+          "ata": "ATA 33",
+          "title": "54. [ATA 33] Operational Test of the Logo Lights (40')",
+          "files": []
+        },
+        {
+          "id": "item-55",
+          "number": 55,
+          "ata": "ATA 33",
+          "title": "55. [ATA 33] Lubrication of the Retractable Landing Lights (50')",
+          "files": []
+        },
+        {
+          "id": "item-56",
+          "number": 56,
+          "ata": "ATA 34",
+          "title": "56. [ATA 34] Navigation system component location (60')",
+          "files": []
+        },
+        {
+          "id": "item-65",
+          "number": 65,
+          "ata": "ATA 46",
+          "title": "65. [ATA 46] Information system component location (40')",
+          "files": []
+        },
+        {
+          "id": "item-66",
+          "number": 66,
+          "ata": "ATA 46",
+          "title": "66. [ATA 46] VHF 3 Link Test of the ATSU (50')",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "day-7",
+      "label": "Ngày 7",
+      "date": "04/01",
+      "fullDate": "04/01/2027",
+      "items": [
+        {
+          "id": "item-57",
+          "number": 57,
+          "ata": "ATA 34",
+          "title": "57. [ATA 34] ADIRS Start Procedure (90')",
+          "files": []
+        },
+        {
+          "id": "item-58",
+          "number": 58,
+          "ata": "ATA 34",
+          "title": "58. [ATA 34] Visual Check of Pitot probes, Static ports, AOA and TAT sensors (90')",
+          "files": []
+        },
+        {
+          "id": "d7-bot-1",
+          "number": null,
+          "ata": "",
+          "title": "TT-2 re-practice / completion of open tasks (60')",
+          "files": []
+        },
+        {
+          "id": "d7-bot-2",
+          "number": null,
+          "ata": "",
+          "title": "Training Worksheet review",
+          "files": []
+        },
+        {
+          "id": "d7-bot-3",
+          "number": null,
+          "ata": "",
+          "title": "Practical Assessment (4 questions/trainee)",
+          "files": []
+        }
+      ]
+    }
+  ]
+}
