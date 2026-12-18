@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:31:47.110Z",
+  "updatedAt": "2026-12-18T18:31:56.051Z",
   "days": [
     {
       "id": "day-1",
@@ -114,7 +114,15 @@
           "number": 11,
           "ata": "ATA 12",
           "title": "11. [ATA 12] Ground Service Connections location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797618715388_ezsgy",
+              "name": "12. Ground Service Connections.pdf",
+              "path": "pdfs/item-11/12. Ground Service Connections.pdf",
+              "size": 372455,
+              "uploadedAt": "2026-12-18T18:31:55.388Z"
+            }
+          ]
         },
         {
           "id": "item-14",
