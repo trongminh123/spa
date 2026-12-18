@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:23:36.351Z",
+  "updatedAt": "2026-12-18T18:23:41.875Z",
   "days": [
     {
       "id": "day-1",
@@ -132,15 +132,7 @@
           "number": 72,
           "ata": "ATA 52",
           "title": "72. [ATA 52] Open/Close the FWD or AFT Cargo-Compartment Door with the Hand Pump (25')",
-          "files": [
-            {
-              "id": "f_1797617298386_7txgr",
-              "name": "52-30-00-860-003-A - Open the Forward or Aft Cargo-Compartment Door With the Hand Pump.pdf",
-              "path": "pdfs/item-72/52-30-00-860-003-A - Open the Forward or Aft Cargo-Compartment Door With the Hand Pump.pdf",
-              "size": 1218486,
-              "uploadedAt": "2026-12-18T18:08:18.386Z"
-            }
-          ]
+          "files": []
         }
       ]
     },
