@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:39:24.996Z",
+  "updatedAt": "2026-12-20T03:39:56.159Z",
   "days": [
     {
       "id": "day-1",
@@ -692,7 +692,15 @@
           "number": 23,
           "ata": "ATA 24",
           "title": "23. [ATA 24] Check IDG Oil Level and Differential Pressure Indicator (45')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797737995008_p3pa7",
+              "name": "24-21-00-210-808-A - Check IDG Oil Level and Differential Pressure Indicator.pdf",
+              "path": "pdfs/item-23/24-21-00-210-808-A - Check IDG Oil Level and Differential Pressure Indicator.pdf",
+              "size": 1027313,
+              "uploadedAt": "2026-12-20T03:39:55.008Z"
+            }
+          ]
         },
         {
           "id": "item-24",
