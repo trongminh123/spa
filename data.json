@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:44:16.467Z",
+  "updatedAt": "2026-12-20T03:44:56.092Z",
   "days": [
     {
       "id": "day-1",
@@ -942,7 +942,15 @@
           "number": 66,
           "ata": "ATA 46",
           "title": "66. [ATA 46] VHF 3 Link Test of the ATSU (50')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738295523_y7zc9",
+              "name": "46-21-00-710-002-A - VHF 3 Link Test of the ATSU.pdf",
+              "path": "pdfs/item-66/46-21-00-710-002-A - VHF 3 Link Test of the ATSU.pdf",
+              "size": 1586367,
+              "uploadedAt": "2026-12-20T03:44:55.523Z"
+            }
+          ]
         }
       ]
     },
