@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:43:31.557Z",
+  "updatedAt": "2026-12-20T03:43:52.928Z",
   "days": [
     {
       "id": "day-1",
@@ -905,7 +905,15 @@
           "number": 55,
           "ata": "ATA 33",
           "title": "55. [ATA 33] Lubrication of the Retractable Landing Lights (50')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738231889_ah46j",
+              "name": "33-42-00-600-801-A - Lubrication of the Retractable Landing Lights.pdf",
+              "path": "pdfs/item-55/33-42-00-600-801-A - Lubrication of the Retractable Landing Lights.pdf",
+              "size": 502148,
+              "uploadedAt": "2026-12-20T03:43:51.889Z"
+            }
+          ]
         },
         {
           "id": "item-56",
