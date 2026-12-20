@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:39:56.159Z",
+  "updatedAt": "2026-12-20T03:40:16.778Z",
   "days": [
     {
       "id": "day-1",
@@ -707,7 +707,15 @@
           "number": 24,
           "ata": "ATA 24",
           "title": "24. [ATA 24] Energize the Ground Service Network from the External Power (60')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738015877_mt3se",
+              "name": "24-42-00-861-001-A - Energize the Ground Service Network from the External Power.pdf",
+              "path": "pdfs/item-24/24-42-00-861-001-A - Energize the Ground Service Network from the External Power.pdf",
+              "size": 367814,
+              "uploadedAt": "2026-12-20T03:40:15.877Z"
+            }
+          ]
         },
         {
           "id": "item-25",
