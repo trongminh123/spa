@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:43:52.928Z",
+  "updatedAt": "2026-12-20T03:44:16.467Z",
   "days": [
     {
       "id": "day-1",
@@ -920,7 +920,15 @@
           "number": 56,
           "ata": "ATA 34",
           "title": "56. [ATA 34] Navigation system component location (60')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738255588_peyle",
+              "name": "34. General.pdf",
+              "path": "pdfs/item-56/34. General.pdf",
+              "size": 266627,
+              "uploadedAt": "2026-12-20T03:44:15.588Z"
+            }
+          ]
         },
         {
           "id": "item-65",
