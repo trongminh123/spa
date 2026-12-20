@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:41:52.231Z",
+  "updatedAt": "2026-12-20T03:42:10.619Z",
   "days": [
     {
       "id": "day-1",
@@ -838,7 +838,15 @@
           "number": 21,
           "ata": "ATA 23",
           "title": "21. [ATA 23] Operation of the Service Interphone System (45')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738129965_vp4ff",
+              "name": "23-44-00-860-001-A - Operation of the Service Interphone System.pdf",
+              "path": "pdfs/item-21/23-44-00-860-001-A - Operation of the Service Interphone System.pdf",
+              "size": 452369,
+              "uploadedAt": "2026-12-20T03:42:09.965Z"
+            }
+          ]
         },
         {
           "id": "item-47",
