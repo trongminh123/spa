@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-18T18:32:48.717Z",
+  "updatedAt": "2026-12-20T03:39:24.996Z",
   "days": [
     {
       "id": "day-1",
@@ -677,7 +677,15 @@
           "number": 22,
           "ata": "ATA 24",
           "title": "22. [ATA 24] System component location (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797737964229_ot2ge",
+              "name": "24. Main Component Location.pdf",
+              "path": "pdfs/item-22/24. Main Component Location.pdf",
+              "size": 506941,
+              "uploadedAt": "2026-12-20T03:39:24.229Z"
+            }
+          ]
         },
         {
           "id": "item-23",
