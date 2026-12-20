@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:40:44.683Z",
+  "updatedAt": "2026-12-20T03:41:03.413Z",
   "days": [
     {
       "id": "day-1",
@@ -793,7 +793,15 @@
           "number": 48,
           "ata": "ATA 31",
           "title": "48. [ATA 31] Procedure to Get Access to the SYSTEM REPORT/TEST Menu Page (55')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738062614_do1z1",
+              "name": "31-32-00-860-001-A - Procedure to Get Access to the SYSTEM REPORT_TEST Menu Page.pdf",
+              "path": "pdfs/item-48/31-32-00-860-001-A - Procedure to Get Access to the SYSTEM REPORT_TEST Menu Page.pdf",
+              "size": 495555,
+              "uploadedAt": "2026-12-20T03:41:02.614Z"
+            }
+          ]
         }
       ]
     },
