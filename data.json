@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:42:59.342Z",
+  "updatedAt": "2026-12-20T03:43:31.557Z",
   "days": [
     {
       "id": "day-1",
@@ -890,7 +890,15 @@
           "number": 54,
           "ata": "ATA 33",
           "title": "54. [ATA 33] Operational Test of the Logo Lights (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738210900_3hcxx",
+              "name": "33-47-00-710-002-A - Operational Test of the Logo Lights.pdf",
+              "path": "pdfs/item-54/33-47-00-710-002-A - Operational Test of the Logo Lights.pdf",
+              "size": 439196,
+              "uploadedAt": "2026-12-20T03:43:30.900Z"
+            }
+          ]
         },
         {
           "id": "item-55",
