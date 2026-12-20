@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:42:10.619Z",
+  "updatedAt": "2026-12-20T03:42:35.971Z",
   "days": [
     {
       "id": "day-1",
@@ -853,7 +853,15 @@
           "number": 47,
           "ata": "ATA 31",
           "title": "47. [ATA 31] Procedure to Set the Clock (30')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738155099_36svp",
+              "name": "31-21-00-750-002-A - Procedure to Set the Clock.pdf",
+              "path": "pdfs/item-47/31-21-00-750-002-A - Procedure to Set the Clock.pdf",
+              "size": 1084772,
+              "uploadedAt": "2026-12-20T03:42:35.099Z"
+            }
+          ]
         },
         {
           "id": "item-49",
