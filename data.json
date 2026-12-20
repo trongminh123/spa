@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:40:16.778Z",
+  "updatedAt": "2026-12-20T03:40:44.683Z",
   "days": [
     {
       "id": "day-1",
@@ -778,7 +778,15 @@
           "number": 46,
           "ata": "ATA 31",
           "title": "46. [ATA 31] Indicating/Recording system component location (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738043702_4ronb",
+              "name": "31. Electronic Instrument System (EIS).pdf",
+              "path": "pdfs/item-46/31. Electronic Instrument System (EIS).pdf",
+              "size": 1637114,
+              "uploadedAt": "2026-12-20T03:40:43.702Z"
+            }
+          ]
         },
         {
           "id": "item-48",
