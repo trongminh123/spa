@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:45:26.632Z",
+  "updatedAt": "2026-12-20T03:46:01.851Z",
   "days": [
     {
       "id": "day-1",
@@ -980,7 +980,36 @@
           "number": 58,
           "ata": "ATA 34",
           "title": "58. [ATA 34] Visual Check of Pitot probes, Static ports, AOA and TAT sensors (90')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738350565_yjkcf",
+              "name": "34-11-15-200-001-A - Inspection_Check of the Pitot Probe.pdf",
+              "path": "pdfs/item-58/34-11-15-200-001-A - Inspection_Check of the Pitot Probe.pdf",
+              "size": 650773,
+              "uploadedAt": "2026-12-20T03:45:50.565Z"
+            },
+            {
+              "id": "f_1797738354122_8pepy",
+              "name": "34-11-16-200-001-A - Inspection of the Static Port and Standby Static Port.pdf",
+              "path": "pdfs/item-58/34-11-16-200-001-A - Inspection of the Static Port and Standby Static Port.pdf",
+              "size": 560696,
+              "uploadedAt": "2026-12-20T03:45:54.122Z"
+            },
+            {
+              "id": "f_1797738357354_ex46h",
+              "name": "34-11-18-200-002-A - Inspection_Check of the Total Air Temperature (TAT) Sensor.pdf",
+              "path": "pdfs/item-58/34-11-18-200-002-A - Inspection_Check of the Total Air Temperature (TAT) Sensor.pdf",
+              "size": 584990,
+              "uploadedAt": "2026-12-20T03:45:57.354Z"
+            },
+            {
+              "id": "f_1797738361089_2lqhy",
+              "name": "34-11-19-200-001-A - Inspection of the Angle Of Attack (AOA) Sensor.pdf",
+              "path": "pdfs/item-58/34-11-19-200-001-A - Inspection of the Angle Of Attack (AOA) Sensor.pdf",
+              "size": 633224,
+              "uploadedAt": "2026-12-20T03:46:01.089Z"
+            }
+          ]
         },
         {
           "id": "d7-bot-1",
