@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-20T03:44:56.092Z",
+  "updatedAt": "2026-12-20T03:45:26.632Z",
   "days": [
     {
       "id": "day-1",
@@ -965,7 +965,15 @@
           "number": 57,
           "ata": "ATA 34",
           "title": "57. [ATA 34] ADIRS Start Procedure (90')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1797738326051_3lkbb",
+              "name": "34-10-00-860-002-A - ADIRS Start Procedure.pdf",
+              "path": "pdfs/item-57/34-10-00-860-002-A - ADIRS Start Procedure.pdf",
+              "size": 337915,
+              "uploadedAt": "2026-12-20T03:45:26.051Z"
+            }
+          ]
         },
         {
           "id": "item-58",
