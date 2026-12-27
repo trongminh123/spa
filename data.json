@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:46:17.176Z",
+  "updatedAt": "2026-12-27T06:46:28.689Z",
   "days": [
     {
       "id": "day-1",
@@ -491,7 +491,15 @@
           "number": 67,
           "ata": "ATA 49",
           "title": "67. [ATA 49] APU component location (30')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353988093_4ny21",
+              "name": "67. APU component location.pdf",
+              "path": "pdfs/item-67/67. APU component location.pdf",
+              "size": 1495575,
+              "uploadedAt": "2026-12-27T06:46:28.093Z"
+            }
+          ]
         },
         {
           "id": "item-68",
