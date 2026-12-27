@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:54:53.851Z",
+  "updatedAt": "2026-12-27T06:55:05.085Z",
   "days": [
     {
       "id": "day-1",
@@ -1039,7 +1039,15 @@
           "number": 100,
           "ata": "ATA 77 LEAP 1A",
           "title": "100. [ATA 77 LEAP 1A] Engine indicating system location (Power, Temperature, Analyzers) (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354504296_yqmzz",
+              "name": "100. Engine indicating system component location LEAP-1A.pdf",
+              "path": "pdfs/item-100/100. Engine indicating system component location LEAP-1A.pdf",
+              "size": 1962894,
+              "uploadedAt": "2026-12-27T06:55:04.296Z"
+            }
+          ]
         },
         {
           "id": "item-101",
