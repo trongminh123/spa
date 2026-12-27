@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:55:15.469Z",
+  "updatedAt": "2026-12-27T06:55:26.304Z",
   "days": [
     {
       "id": "day-1",
@@ -1069,7 +1069,15 @@
           "number": 102,
           "ata": "ATA 79 LEAP 1A",
           "title": "102. [ATA 79 LEAP 1A] Engine oil system components incl. Indications location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354525274_ih047",
+              "name": "102. Engine oil system component location LEAP-1A.pdf",
+              "path": "pdfs/item-102/102. Engine oil system component location LEAP-1A.pdf",
+              "size": 3216908,
+              "uploadedAt": "2026-12-27T06:55:25.274Z"
+            }
+          ]
         },
         {
           "id": "item-103",
