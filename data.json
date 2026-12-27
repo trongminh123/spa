@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:50:33.202Z",
+  "updatedAt": "2026-12-27T06:50:41.696Z",
   "days": [
     {
       "id": "day-1",
@@ -743,7 +743,15 @@
           "number": 76,
           "ata": "ATA 56",
           "title": "76. [ATA 56] Aircraft cockpit/cabin windows description and operation (12')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354240923_crvy4",
+              "name": "76. Aircraft cockpit_cabin windows description and operation.pdf",
+              "path": "pdfs/item-76/76. Aircraft cockpit_cabin windows description and operation.pdf",
+              "size": 433984,
+              "uploadedAt": "2026-12-27T06:50:40.923Z"
+            }
+          ]
         },
         {
           "id": "item-77",
