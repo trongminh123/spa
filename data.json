@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:46:06.093Z",
+  "updatedAt": "2026-12-27T06:46:17.176Z",
   "days": [
     {
       "id": "day-1",
@@ -476,7 +476,15 @@
           "number": 62,
           "ata": "ATA 36",
           "title": "62. [ATA 36] Pneumatic system component location (LEAP 1A) (10')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353976208_gwybv",
+              "name": "62. Pneumatic system component location LEAP-1A.pdf",
+              "path": "pdfs/item-62/62. Pneumatic system component location LEAP-1A.pdf",
+              "size": 1432635,
+              "uploadedAt": "2026-12-27T06:46:16.208Z"
+            }
+          ]
         },
         {
           "id": "item-67",
