@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:43:22.582Z",
+  "updatedAt": "2026-12-27T06:44:03.599Z",
   "days": [
     {
       "id": "day-1",
@@ -304,7 +304,15 @@
           "number": 15,
           "ata": "ATA 21",
           "title": "15. [ATA 21] System component location (30')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353843005_z7011",
+              "name": "15. Air Cond - Description and Operation.pdf",
+              "path": "pdfs/item-15/15. Air Cond - Description and Operation.pdf",
+              "size": 2084908,
+              "uploadedAt": "2026-12-27T06:44:03.005Z"
+            }
+          ]
         },
         {
           "id": "item-16",
