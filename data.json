@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:45:46.280Z",
+  "updatedAt": "2026-12-27T06:45:56.045Z",
   "days": [
     {
       "id": "day-1",
@@ -446,7 +446,15 @@
           "number": 45,
           "ata": "ATA 30",
           "title": "45. [ATA 30] Inspection/Check of the Operation of the Windshield Wipers (25')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353954686_7maoq",
+              "name": "45 - SPQ - A318 _ A319 _ A320 _ A321 - AMM - FSN_ 009 - 01-Nov-2026 - 30-45-00-200-001-A - Inspection_Check of the Operation of the Windshield Wipers.pdf",
+              "path": "pdfs/item-45/45 - SPQ - A318 _ A319 _ A320 _ A321 - AMM - FSN_ 009 - 01-Nov-2026 - 30-45-00-200-001-A - Inspection_Check of the Operation of the Windshield Wipers.pdf",
+              "size": 330099,
+              "uploadedAt": "2026-12-27T06:45:54.686Z"
+            }
+          ]
         },
         {
           "id": "item-61",
