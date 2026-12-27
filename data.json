@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:40:21.602Z",
+  "updatedAt": "2026-12-27T06:40:33.174Z",
   "days": [
     {
       "id": "day-1",
@@ -35,7 +35,15 @@
           "number": 2,
           "ata": "ATA 00",
           "title": "2. [ATA 00] General external familiarization (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353632176_dvga4",
+              "name": "2. General external familiarization.pdf",
+              "path": "pdfs/item-2/2. General external familiarization.pdf",
+              "size": 895668,
+              "uploadedAt": "2026-12-27T06:40:32.176Z"
+            }
+          ]
         },
         {
           "id": "item-3",
