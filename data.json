@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:43:12.932Z",
+  "updatedAt": "2026-12-27T06:43:22.582Z",
   "days": [
     {
       "id": "day-1",
@@ -236,7 +236,15 @@
           "number": 44,
           "ata": "ATA 30",
           "title": "44. [ATA 30] Ice and rain system component location (LEAP 1A) (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353801986_ty3r0",
+              "name": "44 - ATA30_LEAP-1A_Ice_Rain_Component_Location_Rev1.pdf",
+              "path": "pdfs/item-44/44 - ATA30_LEAP-1A_Ice_Rain_Component_Location_Rev1.pdf",
+              "size": 826020,
+              "uploadedAt": "2026-12-27T06:43:21.986Z"
+            }
+          ]
         },
         {
           "id": "item-70",
