@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:50:51.447Z",
+  "updatedAt": "2026-12-27T06:51:57.433Z",
   "days": [
     {
       "id": "day-1",
@@ -781,7 +781,15 @@
           "number": 78,
           "ata": "ATA 70 CFM56",
           "title": "78. [ATA 70 CFM56] Interpret engine data plate (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354316466_jox15",
+              "name": "78 - CFM56-5B_Interpret_Engine_Data_Plate_Tong_hop_1.pdf",
+              "path": "pdfs/item-78/78 - CFM56-5B_Interpret_Engine_Data_Plate_Tong_hop_1.pdf",
+              "size": 318733,
+              "uploadedAt": "2026-12-27T06:51:56.466Z"
+            }
+          ]
         },
         {
           "id": "item-79",
