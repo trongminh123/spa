@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:54:09.895Z",
+  "updatedAt": "2026-12-27T06:54:44.571Z",
   "days": [
     {
       "id": "day-1",
@@ -1009,7 +1009,15 @@
           "number": 98,
           "ata": "ATA 75 LEAP 1A",
           "title": "98. [ATA 75 LEAP 1A] Engine air system component location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354483974_oxb95",
+              "name": "98. Engine air system component location LEAP-1A.pdf",
+              "path": "pdfs/item-98/98. Engine air system component location LEAP-1A.pdf",
+              "size": 4000804,
+              "uploadedAt": "2026-12-27T06:54:43.974Z"
+            }
+          ]
         },
         {
           "id": "item-99",
