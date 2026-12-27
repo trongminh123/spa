@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:47:54.732Z",
+  "updatedAt": "2026-12-27T06:48:34.333Z",
   "days": [
     {
       "id": "day-1",
@@ -625,7 +625,15 @@
           "number": 52,
           "ata": "ATA 32",
           "title": "52. [ATA 32] Open/Close the Main Gear Doors for Access (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354113511_1ud2n",
+              "name": "52. Open the Main Gear Doors for Access.pdf",
+              "path": "pdfs/item-52/52. Open the Main Gear Doors for Access.pdf",
+              "size": 284934,
+              "uploadedAt": "2026-12-27T06:48:33.511Z"
+            }
+          ]
         },
         {
           "id": "item-59",
