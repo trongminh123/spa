@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T07:00:27.515Z",
+  "updatedAt": "2026-12-27T19:30:27.254Z",
   "days": [
     {
       "id": "day-1",
@@ -1519,7 +1519,15 @@
           "number": null,
           "ata": "",
           "title": "Practical Assessment (4 questions/trainee)",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798399826250_17yy8",
+              "name": "đề thi.pdf",
+              "path": "pdfs/d7-bot-3/đề thi.pdf",
+              "size": 96773,
+              "uploadedAt": "2026-12-27T19:30:26.250Z"
+            }
+          ]
         }
       ]
     }
