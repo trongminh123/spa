@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:46:36.764Z",
+  "updatedAt": "2026-12-27T06:46:44.889Z",
   "days": [
     {
       "id": "day-1",
@@ -521,7 +521,15 @@
           "number": 69,
           "ata": "ATA 49",
           "title": "69. [ATA 49] APU Shutdown by Batteries (25')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354003693_af5px",
+              "name": "69. APU Shutdown by Batteries.pdf",
+              "path": "pdfs/item-69/69. APU Shutdown by Batteries.pdf",
+              "size": 60278,
+              "uploadedAt": "2026-12-27T06:46:43.693Z"
+            }
+          ]
         }
       ]
     },
