@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:48:34.333Z",
+  "updatedAt": "2026-12-27T06:48:42.763Z",
   "days": [
     {
       "id": "day-1",
@@ -632,6 +632,13 @@
               "path": "pdfs/item-52/52. Open the Main Gear Doors for Access.pdf",
               "size": 284934,
               "uploadedAt": "2026-12-27T06:48:33.511Z"
+            },
+            {
+              "id": "f_1798354122161_ezmgw",
+              "name": "52. Close the Main Gear Doors after Access.pdf",
+              "path": "pdfs/item-52/52. Close the Main Gear Doors after Access.pdf",
+              "size": 288192,
+              "uploadedAt": "2026-12-27T06:48:42.161Z"
             }
           ]
         },
