@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:50:41.696Z",
+  "updatedAt": "2026-12-27T06:50:51.447Z",
   "days": [
     {
       "id": "day-1",
@@ -758,7 +758,15 @@
           "number": 77,
           "ata": "ATA 57",
           "title": "77. [ATA 57] General layout and major component location of Wings (12')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354250864_9st5k",
+              "name": "77. General layout and major component location of Wings.pdf",
+              "path": "pdfs/item-77/77. General layout and major component location of Wings.pdf",
+              "size": 791721,
+              "uploadedAt": "2026-12-27T06:50:50.864Z"
+            }
+          ]
         }
       ]
     },
