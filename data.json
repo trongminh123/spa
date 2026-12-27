@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:55:35.720Z",
+  "updatedAt": "2026-12-27T06:55:53.072Z",
   "days": [
     {
       "id": "day-1",
@@ -1099,7 +1099,15 @@
           "number": 104,
           "ata": "ATA 80 LEAP 1A",
           "title": "104. [ATA 80 LEAP 1A] Engine starting system component location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354552258_433aq",
+              "name": "104. Engine starting system component location LEAP-1A.pdf",
+              "path": "pdfs/item-104/104. Engine starting system component location LEAP-1A.pdf",
+              "size": 2355823,
+              "uploadedAt": "2026-12-27T06:55:52.258Z"
+            }
+          ]
         },
         {
           "id": "item-105",
