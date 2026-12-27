@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:52:27.684Z",
+  "updatedAt": "2026-12-27T06:52:42.937Z",
   "days": [
     {
       "id": "day-1",
@@ -826,7 +826,15 @@
           "number": 81,
           "ata": "ATA 72 CFM56",
           "title": "81. [ATA 72 CFM56] Accessory gearbox mounted components (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354362347_yromn",
+              "name": "81 - CFM56_AGB_Mounted_Components_Tong_hop_Rev1.pdf",
+              "path": "pdfs/item-81/81 - CFM56_AGB_Mounted_Components_Tong_hop_Rev1.pdf",
+              "size": 1348186,
+              "uploadedAt": "2026-12-27T06:52:42.347Z"
+            }
+          ]
         },
         {
           "id": "item-82",
