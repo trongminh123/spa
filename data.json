@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:45:56.045Z",
+  "updatedAt": "2026-12-27T06:46:06.093Z",
   "days": [
     {
       "id": "day-1",
@@ -461,7 +461,15 @@
           "number": 61,
           "ata": "ATA 36",
           "title": "61. [ATA 36] Pneumatic system component location (CFM56) (10')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353965521_pgptp",
+              "name": "61. Pneumatic system component location CFM56.pdf",
+              "path": "pdfs/item-61/61. Pneumatic system component location CFM56.pdf",
+              "size": 1710011,
+              "uploadedAt": "2026-12-27T06:46:05.521Z"
+            }
+          ]
         },
         {
           "id": "item-62",
