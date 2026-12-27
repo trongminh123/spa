@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:40:33.174Z",
+  "updatedAt": "2026-12-27T06:40:43.744Z",
   "days": [
     {
       "id": "day-1",
@@ -50,7 +50,15 @@
           "number": 3,
           "ata": "ATA 00",
           "title": "3. [ATA 00] General cabin internal familiarization (35')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353642454_yxbpl",
+              "name": "3. General cabin internal familiarization.pdf",
+              "path": "pdfs/item-3/3. General cabin internal familiarization.pdf",
+              "size": 111752,
+              "uploadedAt": "2026-12-27T06:40:42.454Z"
+            }
+          ]
         },
         {
           "id": "item-4",
