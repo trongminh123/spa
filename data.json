@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:49:03.688Z",
+  "updatedAt": "2026-12-27T06:49:20.870Z",
   "days": [
     {
       "id": "day-1",
@@ -684,7 +684,22 @@
           "number": 64,
           "ata": "ATA 38",
           "title": "64. [ATA 38] Deactivation/Reactivation of the Lavatory Water Supply (30')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354157167_eiiu8",
+              "name": "64. Deactivation of the Lavatory Water Supply.pdf",
+              "path": "pdfs/item-64/64. Deactivation of the Lavatory Water Supply.pdf",
+              "size": 66525,
+              "uploadedAt": "2026-12-27T06:49:17.167Z"
+            },
+            {
+              "id": "f_1798354159833_3v3po",
+              "name": "64. Reactivation of the Lavatory Water Supply.pdf",
+              "path": "pdfs/item-64/64. Reactivation of the Lavatory Water Supply.pdf",
+              "size": 72364,
+              "uploadedAt": "2026-12-27T06:49:19.833Z"
+            }
+          ]
         },
         {
           "id": "item-73",
