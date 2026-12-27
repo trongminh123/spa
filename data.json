@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:52:07.160Z",
+  "updatedAt": "2026-12-27T06:52:27.684Z",
   "days": [
     {
       "id": "day-1",
@@ -811,7 +811,15 @@
           "number": 80,
           "ata": "ATA 72 CFM56",
           "title": "80. [ATA 72 CFM56] Engine bearings and major modules (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354346707_mcivv",
+              "name": "80 - CFM56_Engine_Bearings_Major_Modules_Tong_hop_Rev2.pdf",
+              "path": "pdfs/item-80/80 - CFM56_Engine_Bearings_Major_Modules_Tong_hop_Rev2.pdf",
+              "size": 1757792,
+              "uploadedAt": "2026-12-27T06:52:26.707Z"
+            }
+          ]
         },
         {
           "id": "item-81",
