@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:55:53.072Z",
+  "updatedAt": "2026-12-27T06:56:01.259Z",
   "days": [
     {
       "id": "day-1",
@@ -1114,7 +1114,15 @@
           "number": 105,
           "ata": "ATA 80 LEAP 1A",
           "title": "105. [ATA 80 LEAP 1A] Visual Inspection of the Pneumatic Air Starter to Examine the Oil Leak (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354560298_g7hgm",
+              "name": "105. Visual Inspection of the Pneumatic Air Starter for Oil Leak LEAP-1A.pdf",
+              "path": "pdfs/item-105/105. Visual Inspection of the Pneumatic Air Starter for Oil Leak LEAP-1A.pdf",
+              "size": 418555,
+              "uploadedAt": "2026-12-27T06:56:00.298Z"
+            }
+          ]
         }
       ]
     },
