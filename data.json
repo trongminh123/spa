@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:53:52.885Z",
+  "updatedAt": "2026-12-27T06:54:09.895Z",
   "days": [
     {
       "id": "day-1",
@@ -994,7 +994,15 @@
           "number": 97,
           "ata": "ATA 74 LEAP 1A",
           "title": "97. [ATA 74 LEAP 1A] Ignition system component location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354449299_t90gn",
+              "name": "97. Ignition system component location LEAP-1A.pdf",
+              "path": "pdfs/item-97/97. Ignition system component location LEAP-1A.pdf",
+              "size": 8888312,
+              "uploadedAt": "2026-12-27T06:54:09.299Z"
+            }
+          ]
         },
         {
           "id": "item-98",
