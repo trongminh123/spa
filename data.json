@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:47:07.010Z",
+  "updatedAt": "2026-12-27T06:47:31.870Z",
   "days": [
     {
       "id": "day-1",
@@ -559,7 +559,22 @@
           "number": 36,
           "ata": "ATA 28",
           "title": "36. [ATA 28] Operational Test of the Defuel/Refuel System (60')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354047913_hq63n",
+              "name": "36a. Operational Test of the Defuel System.pdf",
+              "path": "pdfs/item-36/36a. Operational Test of the Defuel System.pdf",
+              "size": 399229,
+              "uploadedAt": "2026-12-27T06:47:27.913Z"
+            },
+            {
+              "id": "f_1798354051277_bl00w",
+              "name": "36b. Operational Test of the Refuel System.pdf",
+              "path": "pdfs/item-36/36b. Operational Test of the Refuel System.pdf",
+              "size": 399949,
+              "uploadedAt": "2026-12-27T06:47:31.277Z"
+            }
+          ]
         },
         {
           "id": "item-37",
