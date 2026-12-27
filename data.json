@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:40:59.109Z",
+  "updatedAt": "2026-12-27T06:41:34.618Z",
   "days": [
     {
       "id": "day-1",
@@ -80,7 +80,36 @@
           "number": 5,
           "ata": "ATA 06",
           "title": "5. [ATA 06] Station number location (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353683926_jtfty",
+              "name": "5. Station number location - Fuselage.pdf",
+              "path": "pdfs/item-5/5. Station number location - Fuselage.pdf",
+              "size": 797631,
+              "uploadedAt": "2026-12-27T06:41:23.926Z"
+            },
+            {
+              "id": "f_1798353687004_w8kz0",
+              "name": "5. Station number location - Nacelle.pdf",
+              "path": "pdfs/item-5/5. Station number location - Nacelle.pdf",
+              "size": 195118,
+              "uploadedAt": "2026-12-27T06:41:27.004Z"
+            },
+            {
+              "id": "f_1798353690313_ufjhp",
+              "name": "5. Station number location - Stabilizers.pdf",
+              "path": "pdfs/item-5/5. Station number location - Stabilizers.pdf",
+              "size": 193308,
+              "uploadedAt": "2026-12-27T06:41:30.313Z"
+            },
+            {
+              "id": "f_1798353693585_jj5cy",
+              "name": "5. Station number location - Wings.pdf",
+              "path": "pdfs/item-5/5. Station number location - Wings.pdf",
+              "size": 232845,
+              "uploadedAt": "2026-12-27T06:41:33.585Z"
+            }
+          ]
         },
         {
           "id": "item-6",
