@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:42:17.497Z",
+  "updatedAt": "2026-12-27T06:43:12.932Z",
   "days": [
     {
       "id": "day-1",
@@ -221,7 +221,15 @@
           "number": 43,
           "ata": "ATA 30",
           "title": "43. [ATA 30] Ice and rain system component location (CFM56) (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353792114_lugs1",
+              "name": "43 - ATA30_CFM56_Ice_Rain_Component_Location_Rev1.pdf",
+              "path": "pdfs/item-43/43 - ATA30_CFM56_Ice_Rain_Component_Location_Rev1.pdf",
+              "size": 977375,
+              "uploadedAt": "2026-12-27T06:43:12.114Z"
+            }
+          ]
         },
         {
           "id": "item-44",
