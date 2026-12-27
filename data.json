@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:49:20.870Z",
+  "updatedAt": "2026-12-27T06:49:32.094Z",
   "days": [
     {
       "id": "day-1",
@@ -706,7 +706,15 @@
           "number": 73,
           "ata": "ATA 53",
           "title": "73. [ATA 53] General layout and major component location of fuselage (12')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354171123_gl9ff",
+              "name": "73. General layout and major component location of Fuselage.pdf",
+              "path": "pdfs/item-73/73. General layout and major component location of Fuselage.pdf",
+              "size": 895959,
+              "uploadedAt": "2026-12-27T06:49:31.123Z"
+            }
+          ]
         },
         {
           "id": "item-74",
