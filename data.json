@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:53:30.773Z",
+  "updatedAt": "2026-12-27T06:53:52.885Z",
   "days": [
     {
       "id": "day-1",
@@ -979,7 +979,15 @@
           "number": 96,
           "ata": "ATA 73 LEAP 1A",
           "title": "96. [ATA 73 LEAP 1A] Fuel and control system component location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354432088_elu0v",
+              "name": "96. Fuel and control system component location LEAP-1A.pdf",
+              "path": "pdfs/item-96/96. Fuel and control system component location LEAP-1A.pdf",
+              "size": 6145635,
+              "uploadedAt": "2026-12-27T06:53:52.088Z"
+            }
+          ]
         },
         {
           "id": "item-97",
