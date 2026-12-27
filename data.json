@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:44:03.599Z",
+  "updatedAt": "2026-12-27T06:44:11.572Z",
   "days": [
     {
       "id": "day-1",
@@ -319,7 +319,15 @@
           "number": 16,
           "ata": "ATA 21",
           "title": "16. [ATA 21] Operational Test of the Pack Temperature-Control System (50')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353850806_h8sv4",
+              "name": "16. Operational Test of the Pack Temperature-Control System.pdf",
+              "path": "pdfs/item-16/16. Operational Test of the Pack Temperature-Control System.pdf",
+              "size": 70175,
+              "uploadedAt": "2026-12-27T06:44:10.806Z"
+            }
+          ]
         },
         {
           "id": "item-17",
