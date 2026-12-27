@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:44:11.572Z",
+  "updatedAt": "2026-12-27T06:44:19.477Z",
   "days": [
     {
       "id": "day-1",
@@ -334,7 +334,15 @@
           "number": 17,
           "ata": "ATA 21",
           "title": "17. [ATA 21] Operational Test of the Trim Air Check-Valves (45')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353858903_fibeu",
+              "name": "17. Operational Test of the Trim Air Check-Valves.pdf",
+              "path": "pdfs/item-17/17. Operational Test of the Trim Air Check-Valves.pdf",
+              "size": 66720,
+              "uploadedAt": "2026-12-27T06:44:18.903Z"
+            }
+          ]
         },
         {
           "id": "item-33",
