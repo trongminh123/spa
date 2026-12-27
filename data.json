@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:52:42.937Z",
+  "updatedAt": "2026-12-27T06:52:53.305Z",
   "days": [
     {
       "id": "day-1",
@@ -841,7 +841,15 @@
           "number": 82,
           "ata": "ATA 73 CFM56",
           "title": "82. [ATA 73 CFM56] Fuel and control system component location (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354372291_bhl65",
+              "name": "82 - CFM56_Fuel_Control_Component_Location_Tong_hop_Rev2.pdf",
+              "path": "pdfs/item-82/82 - CFM56_Fuel_Control_Component_Location_Tong_hop_Rev2.pdf",
+              "size": 1994612,
+              "uploadedAt": "2026-12-27T06:52:52.291Z"
+            }
+          ]
         },
         {
           "id": "item-83",
