@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:45:06.079Z",
+  "updatedAt": "2026-12-27T06:45:21.182Z",
   "days": [
     {
       "id": "day-1",
@@ -386,7 +386,15 @@
           "number": 39,
           "ata": "ATA 29",
           "title": "39. [ATA 29] Hydraulic system component location (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353920212_cz4au",
+              "name": "39. Hydraulic system component location.pdf",
+              "path": "pdfs/item-39/39. Hydraulic system component location.pdf",
+              "size": 2422012,
+              "uploadedAt": "2026-12-27T06:45:20.212Z"
+            }
+          ]
         },
         {
           "id": "item-40",
