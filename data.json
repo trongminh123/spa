@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:41:34.618Z",
+  "updatedAt": "2026-12-27T06:42:09.312Z",
   "days": [
     {
       "id": "day-1",
@@ -116,7 +116,15 @@
           "number": 6,
           "ata": "ATA 07",
           "title": "6. [ATA 07] Jacking location (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353728337_9g04p",
+              "name": "6. Jacking location.pdf",
+              "path": "pdfs/item-6/6. Jacking location.pdf",
+              "size": 1599965,
+              "uploadedAt": "2026-12-27T06:42:08.337Z"
+            }
+          ]
         },
         {
           "id": "item-7",
