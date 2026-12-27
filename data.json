@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:44:38.676Z",
+  "updatedAt": "2026-12-27T06:44:50.761Z",
   "days": [
     {
       "id": "day-1",
@@ -364,15 +364,7 @@
           "number": 34,
           "ata": "ATA 27",
           "title": "34. [ATA 27] Extension/Retraction of the Flaps on the Ground (45')",
-          "files": [
-            {
-              "id": "f_1798353878103_c0oog",
-              "name": "34. Retraction of the Flaps on the Ground.pdf",
-              "path": "pdfs/item-34/34. Retraction of the Flaps on the Ground.pdf",
-              "size": 71677,
-              "uploadedAt": "2026-12-27T06:44:38.103Z"
-            }
-          ]
+          "files": []
         },
         {
           "id": "item-39",
