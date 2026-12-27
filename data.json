@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:49:32.094Z",
+  "updatedAt": "2026-12-27T06:50:33.202Z",
   "days": [
     {
       "id": "day-1",
@@ -728,7 +728,15 @@
           "number": 75,
           "ata": "ATA 55",
           "title": "75. [ATA 55] General layout and major component location of Stabilizers (12')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354232157_s2uqq",
+              "name": "75. General layout and major component location of Stabilizers.pdf",
+              "path": "pdfs/item-75/75. General layout and major component location of Stabilizers.pdf",
+              "size": 198253,
+              "uploadedAt": "2026-12-27T06:50:32.157Z"
+            }
+          ]
         },
         {
           "id": "item-76",
