@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:52:53.305Z",
+  "updatedAt": "2026-12-27T06:53:02.301Z",
   "days": [
     {
       "id": "day-1",
@@ -856,7 +856,15 @@
           "number": 83,
           "ata": "ATA 74 CFM56",
           "title": "83. [ATA 74 CFM56] Ignition system component location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354381729_ayknb",
+              "name": "83 - CFM56_Ignition_Component_Location_Tong_hop.pdf",
+              "path": "pdfs/item-83/83 - CFM56_Ignition_Component_Location_Tong_hop.pdf",
+              "size": 1258163,
+              "uploadedAt": "2026-12-27T06:53:01.729Z"
+            }
+          ]
         },
         {
           "id": "item-84",
