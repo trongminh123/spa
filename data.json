@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:45:21.182Z",
+  "updatedAt": "2026-12-27T06:45:30.071Z",
   "days": [
     {
       "id": "day-1",
@@ -401,7 +401,15 @@
           "number": 40,
           "ata": "ATA 29",
           "title": "40. [ATA 29] Depressurization of the Hydraulic Reservoirs (35')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353929493_jile6",
+              "name": "40. Depressurization of the Hydraulic Reservoirs.pdf",
+              "path": "pdfs/item-40/40. Depressurization of the Hydraulic Reservoirs.pdf",
+              "size": 220841,
+              "uploadedAt": "2026-12-27T06:45:29.493Z"
+            }
+          ]
         },
         {
           "id": "item-41",
