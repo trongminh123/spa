@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:53:11.782Z",
+  "updatedAt": "2026-12-27T06:53:21.449Z",
   "days": [
     {
       "id": "day-1",
@@ -886,7 +886,15 @@
           "number": 85,
           "ata": "ATA 76 CFM56",
           "title": "85. [ATA 76 CFM56] Engine control component location (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354400676_xo2ln",
+              "name": "85 - CFM56_Engine_Control_Component_Location_Tong_hop.pdf",
+              "path": "pdfs/item-85/85 - CFM56_Engine_Control_Component_Location_Tong_hop.pdf",
+              "size": 1023712,
+              "uploadedAt": "2026-12-27T06:53:20.676Z"
+            }
+          ]
         },
         {
           "id": "item-86",
