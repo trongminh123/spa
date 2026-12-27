@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:48:42.763Z",
+  "updatedAt": "2026-12-27T06:48:55.426Z",
   "days": [
     {
       "id": "day-1",
@@ -654,7 +654,15 @@
           "number": 60,
           "ata": "ATA 35",
           "title": "60. [ATA 35] Special Precautions When Working on a Gaseous Oxygen System (25')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354134638_2g6zk",
+              "name": "60. Special Precautions When Working on a Gaseous Oxygen System.pdf",
+              "path": "pdfs/item-60/60. Special Precautions When Working on a Gaseous Oxygen System.pdf",
+              "size": 75041,
+              "uploadedAt": "2026-12-27T06:48:54.638Z"
+            }
+          ]
         },
         {
           "id": "item-63",
