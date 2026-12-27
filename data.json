@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:46:28.689Z",
+  "updatedAt": "2026-12-27T06:46:36.764Z",
   "days": [
     {
       "id": "day-1",
@@ -506,7 +506,15 @@
           "number": 68,
           "ata": "ATA 49",
           "title": "68. [ATA 49] APU Start by Batteries (35')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353996000_e5khz",
+              "name": "68. APU start by Batteries.pdf",
+              "path": "pdfs/item-68/68. APU start by Batteries.pdf",
+              "size": 82998,
+              "uploadedAt": "2026-12-27T06:46:36.000Z"
+            }
+          ]
         },
         {
           "id": "item-69",
