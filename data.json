@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:47:31.870Z",
+  "updatedAt": "2026-12-27T06:47:43.449Z",
   "days": [
     {
       "id": "day-1",
@@ -581,7 +581,15 @@
           "number": 37,
           "ata": "ATA 28",
           "title": "37. [ATA 28] Fuel Transfer (40')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354062846_wyx2l",
+              "name": "37. Fuel Transfer.pdf",
+              "path": "pdfs/item-37/37. Fuel Transfer.pdf",
+              "size": 250552,
+              "uploadedAt": "2026-12-27T06:47:42.846Z"
+            }
+          ]
         },
         {
           "id": "item-38",
