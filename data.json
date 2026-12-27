@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:55:26.304Z",
+  "updatedAt": "2026-12-27T06:55:35.720Z",
   "days": [
     {
       "id": "day-1",
@@ -1084,7 +1084,15 @@
           "number": 103,
           "ata": "ATA 79 LEAP 1A",
           "title": "103. [ATA 79 LEAP 1A] Oil Debris Monitoring System component location (10')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354535143_v0gmi",
+              "name": "103. Oil Debris Monitoring System component location LEAP-1A.pdf",
+              "path": "pdfs/item-103/103. Oil Debris Monitoring System component location LEAP-1A.pdf",
+              "size": 1235624,
+              "uploadedAt": "2026-12-27T06:55:35.143Z"
+            }
+          ]
         },
         {
           "id": "item-104",
