@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:58:23.140Z",
+  "updatedAt": "2026-12-27T06:59:01.742Z",
   "days": [
     {
       "id": "day-1",
@@ -273,6 +273,13 @@
               "path": "pdfs/item-71/52-10-00-010-001-A - Opening of the Passenger_Crew Door.pdf",
               "size": 916213,
               "uploadedAt": "2026-12-18T18:32:25.145Z"
+            },
+            {
+              "id": "f_1798354740776_4uo21",
+              "name": "71. Opening-Close of the Passenger-Crew Door.pdf",
+              "path": "pdfs/item-71/71. Opening-Close of the Passenger-Crew Door.pdf",
+              "size": 196656,
+              "uploadedAt": "2026-12-27T06:59:00.776Z"
             }
           ]
         },
