@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:55:05.085Z",
+  "updatedAt": "2026-12-27T06:55:15.469Z",
   "days": [
     {
       "id": "day-1",
@@ -1054,7 +1054,15 @@
           "number": 101,
           "ata": "ATA 78 LEAP 1A",
           "title": "101. [ATA 78 LEAP 1A] Engine exhaust system components (incl. Controls & Indications) location (15')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354514859_t3umn",
+              "name": "101. Engine exhaust system component location LEAP-1A.pdf",
+              "path": "pdfs/item-101/101. Engine exhaust system component location LEAP-1A.pdf",
+              "size": 2564788,
+              "uploadedAt": "2026-12-27T06:55:14.859Z"
+            }
+          ]
         },
         {
           "id": "item-102",
