@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:42:09.312Z",
+  "updatedAt": "2026-12-27T06:42:17.497Z",
   "days": [
     {
       "id": "day-1",
@@ -131,7 +131,15 @@
           "number": 7,
           "ata": "ATA 08",
           "title": "7. [ATA 08] Leveling the aircraft location (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353736305_hg22s",
+              "name": "7. Leveling the aircraft location - ADIRU Quick Leveling.pdf",
+              "path": "pdfs/item-7/7. Leveling the aircraft location - ADIRU Quick Leveling.pdf",
+              "size": 61438,
+              "uploadedAt": "2026-12-27T06:42:16.305Z"
+            }
+          ]
         },
         {
           "id": "item-8",
