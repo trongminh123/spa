@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:40:43.744Z",
+  "updatedAt": "2026-12-27T06:40:59.109Z",
   "days": [
     {
       "id": "day-1",
@@ -65,7 +65,15 @@
           "number": 4,
           "ata": "ATA 05",
           "title": "4. [ATA 05] Identify Aircraft Zones (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353658130_a9i9g",
+              "name": "4. Identify Aircraft Zones.pdf",
+              "path": "pdfs/item-4/4. Identify Aircraft Zones.pdf",
+              "size": 1853485,
+              "uploadedAt": "2026-12-27T06:40:58.130Z"
+            }
+          ]
         },
         {
           "id": "item-5",
