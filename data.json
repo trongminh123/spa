@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:45:37.681Z",
+  "updatedAt": "2026-12-27T06:45:46.280Z",
   "days": [
     {
       "id": "day-1",
@@ -431,7 +431,15 @@
           "number": 42,
           "ata": "ATA 29",
           "title": "42. [ATA 29] Drain the Water Separator (25')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798353945318_lrlj6",
+              "name": "42. Drain the Water Separator.pdf",
+              "path": "pdfs/item-42/42. Drain the Water Separator.pdf",
+              "size": 148694,
+              "uploadedAt": "2026-12-27T06:45:45.318Z"
+            }
+          ]
         },
         {
           "id": "item-45",
