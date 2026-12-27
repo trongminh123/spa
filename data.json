@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:53:02.301Z",
+  "updatedAt": "2026-12-27T06:53:11.782Z",
   "days": [
     {
       "id": "day-1",
@@ -871,7 +871,15 @@
           "number": 84,
           "ata": "ATA 75 CFM56",
           "title": "84. [ATA 75 CFM56] Engine air system component location (20')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354391199_z1llb",
+              "name": "84 - CFM56_Engine_Air_System_Component_Location_Tong_hop.pdf",
+              "path": "pdfs/item-84/84 - CFM56_Engine_Air_System_Component_Location_Tong_hop.pdf",
+              "size": 1578289,
+              "uploadedAt": "2026-12-27T06:53:11.199Z"
+            }
+          ]
         },
         {
           "id": "item-85",
