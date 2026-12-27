@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T06:47:43.449Z",
+  "updatedAt": "2026-12-27T06:47:54.732Z",
   "days": [
     {
       "id": "day-1",
@@ -596,7 +596,15 @@
           "number": 38,
           "ata": "ATA 28",
           "title": "38. [ATA 28] Visual Check of Vent Surge Tank Burst Disc (External) (25')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798354073763_plhfy",
+              "name": "38. Visual Check of Vent Surge Tank Burst Disc (EXTERNAL).pdf",
+              "path": "pdfs/item-38/38. Visual Check of Vent Surge Tank Burst Disc (EXTERNAL).pdf",
+              "size": 113619,
+              "uploadedAt": "2026-12-27T06:47:53.763Z"
+            }
+          ]
         },
         {
           "id": "item-50",
