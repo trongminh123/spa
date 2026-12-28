@@ -1,6 +1,6 @@
 {
   "title": "Tài Liệu OJT - Nhóm 3",
-  "updatedAt": "2026-12-27T19:30:27.254Z",
+  "updatedAt": "2026-12-28T16:32:45.931Z",
   "days": [
     {
       "id": "day-1",
@@ -618,7 +618,22 @@
           "number": 51,
           "ata": "ATA 32",
           "title": "51. [ATA 32] Removal/Installation of the MLG Wheel (70')",
-          "files": []
+          "files": [
+            {
+              "id": "f_1798475561368_fkv3f",
+              "name": "AMM - FSN_ 007 - 01-Nov-2026 - 32-41-11-000-006-A - Removal of the MLG Wheel.pdf",
+              "path": "pdfs/item-51/AMM - FSN_ 007 - 01-Nov-2026 - 32-41-11-000-006-A - Removal of the MLG Wheel.pdf",
+              "size": 686682,
+              "uploadedAt": "2026-12-28T16:32:41.368Z"
+            },
+            {
+              "id": "f_1798475565137_zwrqy",
+              "name": "AMM - FSN_ 007 - 01-Nov-2026 - 32-41-11-400-006-A - Installation of the MLG Wheel.pdf",
+              "path": "pdfs/item-51/AMM - FSN_ 007 - 01-Nov-2026 - 32-41-11-400-006-A - Installation of the MLG Wheel.pdf",
+              "size": 623099,
+              "uploadedAt": "2026-12-28T16:32:45.137Z"
+            }
+          ]
         },
         {
           "id": "item-52",
